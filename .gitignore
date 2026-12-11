@@ -1,0 +1,11 @@
+*.apk
+*.jks
+*.keystore
+build/
+app/build/
+.gradle/
+local.properties
+recuperado/
+inventario-partes/
+muestras/
+.secrets-local/

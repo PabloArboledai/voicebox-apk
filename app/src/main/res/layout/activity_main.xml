@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:fillViewport="true">
+  <LinearLayout android:orientation="vertical" android:layout_width="match_parent"
+      android:layout_height="wrap_content" android:padding="20dp">
+    <TextView android:text="🎙️ Voicebox" android:textSize="30sp" android:textStyle="bold"
+        android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+    <TextView android:text="Genera y clona voces con los servidores GPU de Kaggle"
+        android:textSize="14sp" android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:layout_marginBottom="18dp"/>
+
+    <TextView android:text="1 · Texto a decir" android:textStyle="bold" android:textSize="16sp"
+        android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+    <com.google.android.material.textfield.TextInputLayout
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:hint="Escribe aquí lo que quieres que diga la voz…">
+      <com.google.android.material.textfield.TextInputEditText android:id="@+id/etTexto"
+          android:layout_width="match_parent" android:layout_height="wrap_content"
+          android:minLines="3" android:gravity="top"/>
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <TextView android:text="2 · Voz" android:textStyle="bold" android:textSize="16sp"
+        android:layout_marginTop="14dp" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+    <Spinner android:id="@+id/spVoces" android:layout_width="match_parent" android:layout_height="52dp"/>
+    <Button android:id="@+id/btnRefrescar" android:text="↻ Actualizar lista de voces"
+        android:layout_width="match_parent" android:layout_height="wrap_content"/>
+
+    <com.google.android.material.button.MaterialButton android:id="@+id/btnGenerar"
+        android:text="▶ Generar voz" android:textSize="17sp"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"/>
+
+    <ProgressBar android:id="@+id/progreso" android:visibility="gone"
+        android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal" android:layout_marginTop="12dp"/>
+    <TextView android:id="@+id/tvEstado" android:text="Listo."
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"/>
+
+    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:layout_marginTop="10dp">
+      <Button android:id="@+id/btnEscuchar" android:text="🔊 Escuchar" android:enabled="false"
+          android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content"/>
+      <Button android:id="@+id/btnDescargar" android:text="⬇ Descargar" android:enabled="false"
+          android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content"/>
+      <Button android:id="@+id/btnCompartir" android:text="↗ Compartir" android:enabled="false"
+          android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content"/>
+    </LinearLayout>
+
+    <TextView android:text="3 · Crear voz clonada" android:textStyle="bold" android:textSize="16sp"
+        android:layout_marginTop="22dp" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+    <TextView android:text="Sube o graba una muestra de 10–30 segundos hablando claro."
+        android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    <com.google.android.material.textfield.TextInputLayout
+        android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Nombre de la voz (ej. Rubén)">
+      <com.google.android.material.textfield.TextInputEditText android:id="@+id/etNombreVoz"
+          android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    </com.google.android.material.textfield.TextInputLayout>
+    <TextView android:id="@+id/tvMuestra" android:text="Sin muestra elegida."
+        android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+      <Button android:id="@+id/btnSubir" android:text="📁 Subir audio"
+          android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content"/>
+      <Button android:id="@+id/btnGrabar" android:text="● Grabar"
+          android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content"/>
+    </LinearLayout>
+    <Button android:id="@+id/btnCrearVoz" android:text="✨ Crear voz clonada"
+        android:layout_width="match_parent" android:layout_height="wrap_content"/>
+
+    <TextView android:text="⚙ Ajustes" android:textStyle="bold" android:textSize="16sp"
+        android:layout_marginTop="22dp" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+    <com.google.android.material.textfield.TextInputLayout
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:hint="URL del servicio Voicebox (túnel Kaggle)">
+      <com.google.android.material.textfield.TextInputEditText android:id="@+id/etUrl"
+          android:layout_width="match_parent" android:layout_height="wrap_content"
+          android:inputType="textUri"/>
+    </com.google.android.material.textfield.TextInputLayout>
+    <Button android:id="@+id/btnGuardarUrl" android:text="Guardar URL y probar conexión"
+        android:layout_width="match_parent" android:layout_height="wrap_content"/>
+    <TextView android:text="La URL cambia cuando el kernel de Kaggle se re-lanza; pega aquí la nueva si deja de responder."
+        android:textSize="12sp" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"/>
+  </LinearLayout>
+</ScrollView>
