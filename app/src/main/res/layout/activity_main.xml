@@ -78,7 +78,19 @@
           android:layout_width="match_parent" android:layout_height="wrap_content"
           android:inputType="textUri"/>
     </com.google.android.material.textfield.TextInputLayout>
-    <Button android:id="@+id/btnGuardarUrl" android:text="Guardar URL y probar conexión"
+    <com.google.android.material.textfield.TextInputLayout
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:hint="URL de registro estable (descubre el túnel Kaggle actual)">
+      <com.google.android.material.textfield.TextInputEditText android:id="@+id/etRegistro"
+          android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="textUri"/>
+    </com.google.android.material.textfield.TextInputLayout>
+    <com.google.android.material.textfield.TextInputLayout
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:hint="Token de acceso (Bearer, opcional)">
+      <com.google.android.material.textfield.TextInputEditText android:id="@+id/etToken"
+          android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="textPassword"/>
+    </com.google.android.material.textfield.TextInputLayout>
+    <Button android:id="@+id/btnGuardarUrl" android:text="Guardar ajustes y probar conexión"
         android:layout_width="match_parent" android:layout_height="wrap_content"/>
     <TextView android:text="La URL cambia cuando el kernel de Kaggle se re-lanza; pega aquí la nueva si deja de responder."
         android:textSize="12sp" android:layout_width="match_parent" android:layout_height="wrap_content"

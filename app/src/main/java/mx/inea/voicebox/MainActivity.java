@@ -24,7 +24,8 @@ import java.util.concurrent.*;
 
 public class MainActivity extends AppCompatActivity {
     private static final String DEFAULT_URL = "https://voicebox.inea.mx";
-    private EditText etTexto, etNombreVoz, etUrl;
+    private static final String DEFAULT_REGISTRY = "https://voicebox.inea.mx/registro.json";
+    private EditText etTexto, etNombreVoz, etUrl, etRegistro, etToken;
     private Spinner spVoces;
     private TextView tvEstado, tvMuestra;
     private ProgressBar progreso;
@@ -49,12 +50,14 @@ public class MainActivity extends AppCompatActivity {
         super.onCreate(b);
         setContentView(R.layout.activity_main);
         etTexto = findViewById(R.id.etTexto); etNombreVoz = findViewById(R.id.etNombreVoz);
-        etUrl = findViewById(R.id.etUrl); spVoces = findViewById(R.id.spVoces);
+        etUrl = findViewById(R.id.etUrl); etRegistro = findViewById(R.id.etRegistro); etToken = findViewById(R.id.etToken); spVoces = findViewById(R.id.spVoces);
         tvEstado = findViewById(R.id.tvEstado); tvMuestra = findViewById(R.id.tvMuestra);
         progreso = findViewById(R.id.progreso);
         btnEscuchar = findViewById(R.id.btnEscuchar); btnDescargar = findViewById(R.id.btnDescargar);
         btnCompartir = findViewById(R.id.btnCompartir); btnGrabar = findViewById(R.id.btnGrabar);
         etUrl.setText(base());
+        etRegistro.setText(getSharedPreferences("voicebox", MODE_PRIVATE).getString("registry_url", DEFAULT_REGISTRY));
+        etToken.setText(getSharedPreferences("voicebox", MODE_PRIVATE).getString("bearer_token", ""));
         voces.add(new String[]{"default", "Voz por defecto"});
         pintarVoces();
 
@@ -64,8 +67,10 @@ public class MainActivity extends AppCompatActivity {
         findViewById(R.id.btnGuardarUrl).setOnClickListener(v -> {
             String u = etUrl.getText().toString().trim().replaceAll("/+$", "");
             if (!u.startsWith("http")) { estado("⚠ La URL debe empezar con https://"); return; }
-            getSharedPreferences("voicebox", MODE_PRIVATE).edit().putString("base_url", u).apply();
-            estado("URL guardada. Probando conexión…"); cargarVoces();
+            getSharedPreferences("voicebox", MODE_PRIVATE).edit().putString("base_url", u)
+                .putString("registry_url", etRegistro.getText().toString().trim())
+                .putString("bearer_token", etToken.getText().toString().trim()).apply();
+            estado("Ajustes guardados. Descubriendo servicio y probando conexión…"); descubrir();
         });
         findViewById(R.id.btnSubir).setOnClickListener(v -> {
             Intent i = new Intent(Intent.ACTION_OPEN_DOCUMENT);
@@ -76,7 +81,38 @@ public class MainActivity extends AppCompatActivity {
         btnEscuchar.setOnClickListener(v -> escuchar());
         btnDescargar.setOnClickListener(v -> descargar());
         btnCompartir.setOnClickListener(v -> compartir());
-        cargarVoces();
+        descubrir();
+    }
+
+    /** Registro estable (phone-home): GET -> {base_url}; fallback a URL manual. */
+    private void descubrir() {
+        io.execute(() -> {
+            String reg = getSharedPreferences("voicebox", MODE_PRIVATE)
+                .getString("registry_url", DEFAULT_REGISTRY);
+            if (reg != null && reg.startsWith("http")) {
+                try {
+                    HttpURLConnection c = (HttpURLConnection) new URL(reg).openConnection();
+                    c.setConnectTimeout(10000); c.setReadTimeout(15000);
+                    String r = leer(c);
+                    if (c.getResponseCode() < 400) {
+                        JSONObject o = new JSONObject(r);
+                        String nueva = o.optString("base_url",
+                            o.optString("url", o.optString("tunnel_url", "")));
+                        if (nueva.startsWith("http")) {
+                            nueva = nueva.replaceAll("/+$", "");
+                            getSharedPreferences("voicebox", MODE_PRIVATE).edit()
+                                .putString("base_url", nueva).apply();
+                            final String nn = nueva;
+                            ui.post(() -> etUrl.setText(nn));
+                            estado("🟢 Servicio descubierto vía registro: " + nueva);
+                        }
+                    }
+                } catch (Exception e) {
+                    estado("🟡 Registro no respondió (" + e.getMessage() + "); uso la URL manual de Ajustes.");
+                }
+            }
+            cargarVoces();
+        });
     }
 
     private void pintarVoces() {
@@ -90,6 +126,8 @@ public class MainActivity extends AppCompatActivity {
     private HttpURLConnection conn(String path, String method) throws Exception {
         HttpURLConnection c = (HttpURLConnection) new URL(base() + path).openConnection();
         c.setRequestMethod(method); c.setConnectTimeout(20000); c.setReadTimeout(120000);
+        String tok = getSharedPreferences("voicebox", MODE_PRIVATE).getString("bearer_token", "");
+        if (tok != null && !tok.isEmpty()) c.setRequestProperty("Authorization", "Bearer " + tok);
         return c;
     }
     private String leer(HttpURLConnection c) throws Exception {
@@ -171,6 +209,8 @@ public class MainActivity extends AppCompatActivity {
                 audioGenerado = new File(dir, "voicebox-" + System.currentTimeMillis() + ext);
                 HttpURLConnection c = (HttpURLConnection) new URL(url).openConnection();
                 c.setConnectTimeout(20000); c.setReadTimeout(120000);
+                String tok2 = getSharedPreferences("voicebox", MODE_PRIVATE).getString("bearer_token", "");
+                if (tok2 != null && !tok2.isEmpty()) c.setRequestProperty("Authorization", "Bearer " + tok2);
                 try (InputStream in = c.getInputStream(); FileOutputStream out = new FileOutputStream(audioGenerado)) {
                     byte[] buf = new byte[8192]; int n; while ((n = in.read(buf)) > 0) out.write(buf, 0, n);
                 }
