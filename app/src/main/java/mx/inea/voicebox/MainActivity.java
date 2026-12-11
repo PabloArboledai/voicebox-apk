@@ -24,7 +24,7 @@ import java.util.concurrent.*;
 
 public class MainActivity extends AppCompatActivity {
     private static final String DEFAULT_URL = "https://voicebox.inea.mx";
-    private static final String DEFAULT_REGISTRY = "https://voicebox.inea.mx/registro.json";
+    private static final String DEFAULT_REGISTRY = "https://voicebox.inea.mx/registro";
     private EditText etTexto, etNombreVoz, etUrl, etRegistro, etToken;
     private Spinner spVoces;
     private TextView tvEstado, tvMuestra;
@@ -56,7 +56,12 @@ public class MainActivity extends AppCompatActivity {
         btnEscuchar = findViewById(R.id.btnEscuchar); btnDescargar = findViewById(R.id.btnDescargar);
         btnCompartir = findViewById(R.id.btnCompartir); btnGrabar = findViewById(R.id.btnGrabar);
         etUrl.setText(base());
-        etRegistro.setText(getSharedPreferences("voicebox", MODE_PRIVATE).getString("registry_url", DEFAULT_REGISTRY));
+        String regGuardado = getSharedPreferences("voicebox", MODE_PRIVATE)
+            .getString("registry_url", DEFAULT_REGISTRY);
+        // Migración 1.0.2: el Worker sirve /registro, no /registro.json
+        if (regGuardado != null && regGuardado.endsWith("/registro.json"))
+            regGuardado = regGuardado.substring(0, regGuardado.length() - ".json".length());
+        etRegistro.setText(regGuardado);
         etToken.setText(getSharedPreferences("voicebox", MODE_PRIVATE).getString("bearer_token", ""));
         voces.add(new String[]{"default", "Voz por defecto"});
         pintarVoces();
@@ -89,6 +94,8 @@ public class MainActivity extends AppCompatActivity {
         io.execute(() -> {
             String reg = getSharedPreferences("voicebox", MODE_PRIVATE)
                 .getString("registry_url", DEFAULT_REGISTRY);
+            if (reg != null && reg.endsWith("/registro.json"))
+                reg = reg.substring(0, reg.length() - ".json".length());
             if (reg != null && reg.startsWith("http")) {
                 try {
                     HttpURLConnection c = (HttpURLConnection) new URL(reg).openConnection();
@@ -158,16 +165,21 @@ public class MainActivity extends AppCompatActivity {
                 JSONArray arr = r.trim().startsWith("[") ? new JSONArray(r)
                     : new JSONObject(r).optJSONArray("voices");
                 List<String[]> nuevas = new ArrayList<>();
-                nuevas.add(new String[]{"default", "Voz por defecto"});
+                Set<String> ids = new HashSet<>();
                 if (arr != null) for (int i = 0; i < arr.length(); i++) {
                     JSONObject o = arr.optJSONObject(i);
-                    if (o != null) nuevas.add(new String[]{
+                    String[] v = o != null ? new String[]{
                         o.optString("voice_id", o.optString("id", "default")),
-                        o.optString("name", o.optString("nombre", "Voz " + (i + 1)))});
-                    else nuevas.add(new String[]{arr.optString(i), arr.optString(i)});
+                        o.optString("name", o.optString("nombre", "Voz " + (i + 1)))}
+                        : new String[]{arr.optString(i), arr.optString(i)};
+                    if (ids.add(v[0])) nuevas.add(v); // sin duplicar ids (default incluida)
                 }
+                if (!ids.contains("default"))
+                    nuevas.add(0, new String[]{"default", "Voz por defecto"});
                 voces.clear(); voces.addAll(nuevas); pintarVoces();
-                estado("🟢 Conectado. " + (voces.size() - 1) + " voz(es) clonada(s) disponibles.");
+                int clonadas = 0;
+                for (String[] v : voces) if (!v[0].equals("default")) clonadas++;
+                estado("🟢 Conectado. " + clonadas + " voz(es) clonada(s) disponibles.");
             } catch (Exception e) {
                 estado("🔴 Sin conexión con " + base() + " (" + e.getMessage()
                     + "). Revisa la URL en Ajustes o espera a que el kernel de Kaggle esté vivo.");
@@ -199,7 +211,7 @@ public class MainActivity extends AppCompatActivity {
                         throw new Exception(j.optString("error", "el servidor reportó un error"));
                     audioUrl = j.optString("audio_url", "");
                     if (audioUrl.isEmpty() && (st.equalsIgnoreCase("done") || st.equalsIgnoreCase("completed")))
-                        audioUrl = "/jobs/" + jobId + "/audio";
+                        audioUrl = "/audio/" + jobId + ".wav";
                 }
                 if (audioUrl.isEmpty()) throw new Exception("respuesta sin audio");
                 String url = audioUrl.startsWith("http") ? audioUrl : base() + (audioUrl.startsWith("/") ? "" : "/") + audioUrl;
@@ -237,7 +249,7 @@ public class MainActivity extends AppCompatActivity {
                 try (OutputStream out = c.getOutputStream()) {
                     out.write(("--" + boundary + "\r\nContent-Disposition: form-data; name=\"name\"\r\n\r\n"
                         + nombre + "\r\n").getBytes(StandardCharsets.UTF_8));
-                    out.write(("--" + boundary + "\r\nContent-Disposition: form-data; name=\"audio\"; filename=\""
+                    out.write(("--" + boundary + "\r\nContent-Disposition: form-data; name=\"file\"; filename=\""
                         + muestraNombre + "\"\r\nContent-Type: audio/*\r\n\r\n").getBytes(StandardCharsets.UTF_8));
                     try (FileInputStream in = new FileInputStream(muestraArchivo)) {
                         byte[] buf = new byte[8192]; int n; while ((n = in.read(buf)) > 0) out.write(buf, 0, n);

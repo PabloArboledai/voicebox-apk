@@ -1,12 +1,12 @@
-# Voicebox APK 1.0.1 — instalación y uso (Rubén)
+# Voicebox APK 1.0.2 — instalación y uso (Rubén)
 
 ## Instalar
-1. Descarga `voicebox.apk` (4.562.965 bytes, sha256
-   `e1db96e0299655324ceb43dc80703019cd1ac087af77d9b9ba76e3186bee252a`).
+1. Descarga `voicebox.apk` (el sha256 de cada versión va en el artefacto
+   `voicebox.apk.sha256` del run de GitHub Actions que la compiló).
 2. Ábrelo en el teléfono Android y acepta "Instalar de todas formas" /
    permitir instalación desde esta fuente (es firma propia, no Play Store).
 3. Abre **Voicebox**. Al abrir consulta el registro estable
-   (`https://voicebox.inea.mx/registro.json`, configurable en Ajustes) para
+   (`https://voicebox.inea.mx/registro`, configurable en Ajustes) para
    descubrir la URL actual del túnel Kaggle; si no responde usa la URL manual.
 
 ## Usar
