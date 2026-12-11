@@ -25,3 +25,5 @@ Notas:
 JDK 17 + Gradle 8.7 en `ubuntu-latest`, `assembleRelease` firmada con keystore
 de secret, verificación `apksigner verify` en CI, artefacto `voicebox-apk`
 (.apk + .sha256, 90 días). Nada compilado en local.
+
+Medido 2026-12-11: run 48865563112 verde en 1m08s, APK 4.562.965 B sha256 e1db96e0…252a, firma verificada en CI (apksigner). Repo público por fallo instantáneo de Actions en privado (minutos/facturación); sin secretos en código.
