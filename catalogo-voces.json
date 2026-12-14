@@ -1,0 +1,296 @@
+[
+  {
+    "name": "Ale Javi Rivera [ES/EN]",
+    "id": "alejavirivera",
+    "source": "creador (youtube_curated_24khz) — conversación L19223",
+    "sample": "recuperado/Kaggle-Omni-AI-Cluster/storage/voicebox_presets/alejavirivera_sample_01.wav",
+    "ref_text": "Cámaras, todos esos datos están repartidos entre miles de fuentes, pero ¿Qué pasaría si la ella pudiera ver todo esta tiempo real y hacer lo que le pidamos?"
+  },
+  {
+    "name": "Alex — Locutor Juvenil [Perú]",
+    "id": "alex_peru_studio",
+    "source": "estudio (studio_master_24khz) — conversación L19223",
+    "sample": "recuperado/Kaggle-Omni-AI-Cluster/storage/voicebox_presets/alex_peru_studio.wav",
+    "ref_text": "Hola, soy Alex. Comparto esta muestra de audio de alta fidelidad con ritmo ágil, energía natural y pronunciación nítida para producciones modernas."
+  },
+  {
+    "name": "Alonso — Neutro Internacional [LATAM]",
+    "id": "alonso_latam_studio",
+    "source": "estudio (studio_master_24khz) — conversación L19223",
+    "sample": "recuperado/Kaggle-Omni-AI-Cluster/storage/voicebox_presets/alonso_latam_studio.wav",
+    "ref_text": "Hola, soy Alonso. Esta pista maestra fue sintetizada con cero compresión destructiva y respuesta plana para servir como referencia pura en modelos de voz."
+  },
+  {
+    "name": "Ana Bonassa - Nunca Vi 1 Cientista [PT]",
+    "id": "nunca_vi_cientista_pt",
+    "source": "creador (youtube_curated_24khz) — conversación L19223",
+    "sample": "recuperado/Kaggle-Omni-AI-Cluster/storage/voicebox_presets/nunca_vi_cientista_pt_ref.wav",
+    "ref_text": "Olá pessoal, bem-vindos ao canal! Hoje nós vamos desmistificar mais um boato científico e entender o que a ciência de verdade tem a dizer."
+  },
+  {
+    "name": "Beatrice Mautino (Scienza & Verità) [IT]",
+    "id": "beatrice_mautino_it",
+    "source": "creador (youtube_curated_24khz) — conversación L19223",
+    "sample": "recuperado/Kaggle-Omni-AI-Cluster/storage/voicebox_presets/beatrice_mautino_it_ref.wav",
+    "ref_text": "Ciao a tutti e benvenuti! Oggi analizziamo con metodo scientifico e trasparenza le ultime scoperte che stanno cambiando la nostra comprensione del mondo."
+  },
+  {
+    "name": "Camila — Locutora Neutra [Perú]",
+    "id": "camila_peru_studio",
+    "source": "estudio (studio_master_24khz) — conversación L19223",
+    "sample": "recuperado/Kaggle-Omni-AI-Cluster/storage/voicebox_presets/camila_peru_studio.wav",
+    "ref_text": "Hola, soy Camila. Esta pista de referencia ha sido capturada con estándar broadcast para asegurar máxima inteligibilidad y calidez en cualquier plataforma digital."
+  },
+  {
+    "name": "Catalina — Narradora Serena [Chile]",
+    "id": "catalina_chile_studio",
+    "source": "estudio (studio_master_24khz) — conversación L19223",
+    "sample": "recuperado/Kaggle-Omni-AI-Cluster/storage/voicebox_presets/catalina_chile_studio.wav",
+    "ref_text": "Hola, me llamo Catalina. Esta grabación de estudio mantiene un balance espectral perfecto, respiración cuidada y fonética neutra para narraciones de alta fidelidad."
+  },
+  {
+    "name": "Chika Yoshida - Bilingirl [JA]",
+    "id": "bilingirl_chika_ja",
+    "source": "creador (youtube_curated_24khz) — conversación L19223",
+    "sample": "recuperado/Kaggle-Omni-AI-Cluster/storage/voicebox_presets/bilingirl_chika_ja_ref.wav",
+    "ref_text": "皆さんこんにちは、チカです！今日の動画では、日常で本当に使える自然な表現と文化の違いについてお話しします。"
+  },
+  {
+    "name": "Cleo Abram (Huge If True) [EN]",
+    "id": "cleo_abram_en",
+    "source": "creador (youtube_curated_24khz) — conversación L19223",
+    "sample": "recuperado/Kaggle-Omni-AI-Cluster/storage/voicebox_presets/cleo_abram_en_ref.wav",
+    "ref_text": "Hey everyone! Welcome back to Huge If True, where we explore the most exciting technological breakthroughs happening right now."
+  },
+  {
+    "name": "Dalia — Locución Institucional [México]",
+    "id": "dalia_mexico_studio",
+    "source": "estudio (studio_master_24khz) — conversación L19223",
+    "sample": "recuperado/Kaggle-Omni-AI-Cluster/storage/voicebox_presets/dalia_mexico_studio.wav",
+    "ref_text": "Hola, soy Dalia. Esta es una muestra de audio grabada en calidad de estudio profesional con articulación precisa y modulación natural para locución institucional."
+  },
+  {
+    "name": "Daria - SciOne (Ciencia y Cosmos) [RU]",
+    "id": "daria_scione_ru",
+    "source": "creador (youtube_curated_24khz) — conversación L19223",
+    "sample": "recuperado/Kaggle-Omni-AI-Cluster/storage/voicebox_presets/daria_scione_ru_ref.wav",
+    "ref_text": "Всем привет, с вами Наука и факты. Сегодня мы погрузимся в самые глубокие тайны вселенной и узнаем, как устроен наш мир."
+  },
+  {
+    "name": "Diana Uribe [ES]",
+    "id": "diana_uribe_es",
+    "source": "creador (youtube_curated_24khz) — conversación L19223",
+    "sample": "recuperado/Kaggle-Omni-AI-Cluster/storage/voicebox_presets/diana_uribe_es_sample_01.wav",
+    "ref_text": "este universo, tienden a sentirse muy familiarizados ya con estas novedades, siempre cuando entramos en un punto nuevo."
+  },
+  {
+    "name": "Dot CSV (Carlos Santana) [ES]",
+    "id": "dotcsv",
+    "source": "creador (youtube_curated_24khz) — conversación L19223",
+    "sample": "recuperado/Kaggle-Omni-AI-Cluster/storage/voicebox_presets/dotcsv_sample_01.wav",
+    "ref_text": "No me refiero un mapa físico sino un mapa conceptual. Tener claro nuestra cabeza exactamente a que nos referimos cuando la moda inteligencia artificial, Machine Learning, Redes."
+  },
+  {
+    "name": "Dr. Mai Thi Nguyen-Kim (maiLab) [DE]",
+    "id": "mai_thi_de",
+    "source": "creador (youtube_curated_24khz) — conversación L19223",
+    "sample": "recuperado/Kaggle-Omni-AI-Cluster/storage/voicebox_presets/mai_thi_de_ref.wav",
+    "ref_text": "Hallo ihr Lieben, herzlich willkommen zu einem neuen Video. Heute schauen wir uns die wissenschaftlichen Fakten hinter diesem Thema ganz genau an."
+  },
+  {
+    "name": "EDteam (Álvaro Felipe) [ES]",
+    "id": "alvaro_felipe_es",
+    "source": "creador (youtube_curated_24khz) — conversación L19223",
+    "sample": "recuperado/Kaggle-Omni-AI-Cluster/storage/voicebox_presets/edteam.wav",
+    "ref_text": "escuelas online en tecnología referente en inteligencia artificial tengo el privilegio de haber capacitado a las mejores empresas del peru en"
+  },
+  {
+    "name": "EDteam (Álvaro Felipe) [ES]",
+    "id": "edteam",
+    "source": "creador (youtube_curated_24khz) — conversación L19223",
+    "sample": "recuperado/Kaggle-Omni-AI-Cluster/storage/voicebox_presets/edteam_sample_01.wav",
+    "ref_text": "escuelas online en tecnología referente en inteligencia artificial tengo el privilegio de haber capacitado a las mejores empresas del peru en."
+  },
+  {
+    "name": "Elena Herraiz (Linguriosa) [ES]",
+    "id": "linguriosa_es",
+    "source": "creador (youtube_curated_24khz) — conversación L19223",
+    "sample": "recuperado/Kaggle-Omni-AI-Cluster/storage/voicebox_presets/linguriosa_es_sample_01.wav",
+    "ref_text": "largo de toda esta entrevista en la galería de loí por ella. Pero lo primero que queremos conocer, porque es el carreña estú vínculo con la ciudad de Acoruña."
+  },
+  {
+    "name": "Elena — Locutora Expresiva [Argentina]",
+    "id": "elena_argentina_studio",
+    "source": "estudio (studio_master_24khz) — conversación L19223",
+    "sample": "recuperado/Kaggle-Omni-AI-Cluster/storage/voicebox_presets/elena_argentina_studio.wav",
+    "ref_text": "Hola, soy Elena. Les comparto este registro de locución profesional libre de ruido de fondo, diseñado para transmisiones de radio, audiolibros y presentaciones ejecutivas."
+  },
+  {
+    "name": "Gabriela Bailas - Física e Afins [PT]",
+    "id": "bibi_bailas_pt",
+    "source": "creador (youtube_curated_24khz) — conversación L19223",
+    "sample": "recuperado/Kaggle-Omni-AI-Cluster/storage/voicebox_presets/bibi_bailas_pt_ref.wav",
+    "ref_text": "Fala pessoal, tudo bem com vocês? Aqui é a Bibi Bailas e hoje nós vamos falar sobre física quântica sem misticismo e com dados concretos."
+  },
+  {
+    "name": "Gentleman Programming (Alan Buscaglia) [ES]",
+    "id": "gentleman_programming",
+    "source": "creador (youtube_curated_24khz) — conversación L19223",
+    "sample": "recuperado/Kaggle-Omni-AI-Cluster/storage/voicebox_presets/gentleman_programming_sample_01.wav",
+    "ref_text": "Esto, esto es lo que me devolvió, una gente ayer por pedirle una cosa que mi cabeza para tirar chiquitita, como la de mi editor."
+  },
+  {
+    "name": "Gonzalo — Locutor Culto [Colombia]",
+    "id": "gonzalo_colombia_studio",
+    "source": "estudio (studio_master_24khz) — conversación L19223",
+    "sample": "recuperado/Kaggle-Omni-AI-Cluster/storage/voicebox_presets/gonzalo_colombia_studio.wav",
+    "ref_text": "Hola, soy Gonzalo. Les presento una referencia acústica de alta definición con cadencia pausada y excelente articulación para narración educativa y divulgativa."
+  },
+  {
+    "name": "Ina Mihalache - SolangeTeParle [FR]",
+    "id": "solange_fr",
+    "source": "creador (youtube_curated_24khz) — conversación L19223",
+    "sample": "recuperado/Kaggle-Omni-AI-Cluster/storage/voicebox_presets/solange_fr_ref.wav",
+    "ref_text": "Bonjour, c'est Solange. Aujourd'hui je voudrais vous parler d'un sentiment très particulier que nous avons tous ressenti un jour."
+  },
+  {
+    "name": "Jefillysh (Ciencia Simplificada) [ES]",
+    "id": "jefillysh",
+    "source": "creador (youtube_curated_24khz) — conversación L19223",
+    "sample": "recuperado/Kaggle-Omni-AI-Cluster/storage/voicebox_presets/jefillysh_sample_01.wav",
+    "ref_text": "por escarolina bienvenidos a su podcast Concentido de Ciencia Ciencia Simplificada, el podcast número 1 de Ciencia en México."
+  },
+  {
+    "name": "Johanna (Geschichte & Wissen) [DE]",
+    "id": "johanna_de",
+    "source": "creador (youtube_curated_24khz) — conversación L19223",
+    "sample": "recuperado/Kaggle-Omni-AI-Cluster/storage/voicebox_presets/johanna_de_ref.wav",
+    "ref_text": "Guten Tag zusammen. In dieser Folge reisen wir zurück in die Vergangenheit, um die Entstehung unserer modernen Gesellschaft zu verstehen."
+  },
+  {
+    "name": "Jorge — Narrador Documental [México]",
+    "id": "jorge_mexico_studio",
+    "source": "estudio (studio_master_24khz) — conversación L19223",
+    "sample": "recuperado/Kaggle-Omni-AI-Cluster/storage/voicebox_presets/jorge_mexico_studio.wav",
+    "ref_text": "Hola, soy Jorge. Este registro vocal ha sido producido en entorno de estudio acústico con resonancia cálida y dicción neutra para proyectos documentales y corporativos."
+  },
+  {
+    "name": "Li Ziqi (Tradición y Gastronomía) [ZH]",
+    "id": "liziqi_zh",
+    "source": "creador (youtube_curated_24khz) — conversación L19223",
+    "sample": "recuperado/Kaggle-Omni-AI-Cluster/storage/voicebox_presets/liziqi_zh_ref.wav",
+    "ref_text": "大家好，欢迎来到我的频道。今天我们采摘新鲜的时令食材，用心制作一份蕴含自然之美的传统美食。"
+  },
+  {
+    "name": "Locutor QA Certifier",
+    "id": "locutor_qa_certifier",
+    "source": "creador (youtube_curated_24khz) — conversación L19223",
+    "sample": "recuperado/Kaggle-Omni-AI-Cluster/storage/voicebox_presets/locutor_qa_certifier.wav",
+    "ref_text": "Hola, esta es una muestra de voz oficial de alta fidelidad integrada en el ecosistema Voicebox para síntesis neural sin ruido."
+  },
+  {
+    "name": "Lorenzo — Locutor Institucional [Chile]",
+    "id": "lorenzo_chile_studio",
+    "source": "estudio (studio_master_24khz) — conversación L19223",
+    "sample": "recuperado/Kaggle-Omni-AI-Cluster/storage/voicebox_presets/lorenzo_chile_studio.wav",
+    "ref_text": "Hola, soy Lorenzo. Presento este testimonio acústico con tratamiento de dinámica profesional para doblaje, formación técnica y aplicaciones de voz inteligente."
+  },
+  {
+    "name": "Midudev (Miguel Ángel Durán) [ES]",
+    "id": "midudev",
+    "source": "creador (youtube_curated_24khz) — conversación L19223",
+    "sample": "recuperado/Kaggle-Omni-AI-Cluster/storage/voicebox_presets/midudev_sample_01.wav",
+    "ref_text": "desde cero, desde cero. Si no sabes nada de Villabas clip, no pasa nada. Si no sabe nada de información, tampoco pasa nada."
+  },
+  {
+    "name": "Nate Gentile [ES]",
+    "id": "nate_gentile",
+    "source": "creador (youtube_curated_24khz) — conversación L19223",
+    "sample": "recuperado/Kaggle-Omni-AI-Cluster/storage/voicebox_presets/nate_gentile_sample_01.wav",
+    "ref_text": "dentro del mensaje de responsor. Surfshark es un servicio de WebN, su funcionamiento es muy simple, el lugar de conectarte de forma directa a los servidores de Internet te conectas a Surfshark."
+  },
+  {
+    "name": "Paloma — Neutro Internacional [LATAM]",
+    "id": "paloma_latam_studio",
+    "source": "estudio (studio_master_24khz) — conversación L19223",
+    "sample": "recuperado/Kaggle-Omni-AI-Cluster/storage/voicebox_presets/paloma_latam_studio.wav",
+    "ref_text": "Hola, soy Paloma. Este audio representa el estándar de español neutro latinoamericano con ecualización balanceada y pureza tonal de grado audiófilo."
+  },
+  {
+    "name": "Paola (Venezuela — Voz Oficial de Estudio)",
+    "id": "paola_venezuela_studio",
+    "source": "estudio (studio_master_24khz) — conversación L19223",
+    "sample": "recuperado/Kaggle-Omni-AI-Cluster/storage/voicebox_presets/paola_venezuela_studio.wav",
+    "ref_text": "Hola, soy Paola desde Venezuela. Mi voz de estudio ha sido integrada y masterizada a través de la API Soberana de Voicebox."
+  },
+  {
+    "name": "Rodrigo Tech Master",
+    "id": "rodrigo_tech_master",
+    "source": "creador (youtube_curated_24khz) — conversación L19223",
+    "sample": "recuperado/Kaggle-Omni-AI-Cluster/storage/voicebox_presets/rodrigo_tech_master.wav",
+    "ref_text": "Hola, esta es una muestra de voz oficial de alta fidelidad integrada en el ecosistema Voicebox para síntesis neural sin ruido."
+  },
+  {
+    "name": "Salomé — Narradora Cálida [Colombia]",
+    "id": "salome_colombia_studio",
+    "source": "estudio (studio_master_24khz) — conversación L19223",
+    "sample": "recuperado/Kaggle-Omni-AI-Cluster/storage/voicebox_presets/salome_colombia_studio.wav",
+    "ref_text": "Hola, mi nombre es Salomé. Grabo esta prueba de voz en cabina insonorizada para ofrecer una entonación amigable, cercana y con claridad fonética insuperable."
+  },
+  {
+    "name": "Sebastián (Venezuela — Voz Oficial de Estudio)",
+    "id": "sebastian_venezuela_studio",
+    "source": "estudio (studio_master_24khz) — conversación L19223",
+    "sample": "recuperado/Kaggle-Omni-AI-Cluster/storage/voicebox_presets/sebastian_venezuela_studio.wav",
+    "ref_text": "Qué tal, soy Sebastián desde Venezuela. Esta referencia de estudio fue procesada sin ruido de fondo mediante nuestra API de ingesta remota."
+  },
+  {
+    "name": "Shi Yin (Cultura Hanfu & Moda) [ZH]",
+    "id": "shiyin_zh",
+    "source": "creador (youtube_curated_24khz) — conversación L19223",
+    "sample": "recuperado/Kaggle-Omni-AI-Cluster/storage/voicebox_presets/shiyin_zh_ref.wav",
+    "ref_text": "各位朋友好，今天我想和大家一起探寻中国传统服饰背后的美学意境与千年的文化传承。"
+  },
+  {
+    "name": "Simone Giertz (Robotics & DIY) [EN]",
+    "id": "simone_giertz_en",
+    "source": "creador (youtube_curated_24khz) — conversación L19223",
+    "sample": "recuperado/Kaggle-Omni-AI-Cluster/storage/voicebox_presets/simone_giertz_en_ref.wav",
+    "ref_text": "Hi everyone! In today's video I built a brand new machine that solves a problem nobody knew existed, and here is how it works."
+  },
+  {
+    "name": "Ter [ES]",
+    "id": "ter_es",
+    "source": "creador (youtube_curated_24khz) — conversación L19223",
+    "sample": "recuperado/Kaggle-Omni-AI-Cluster/storage/voicebox_presets/ter_es_sample_01.wav",
+    "ref_text": "No es por qué lo he hecho yo. Antes de nada vamos a partir de una base que creo que es fundamental y que la gente no la sabe y es que la gente se piensa que tú sales de la carrera y de altura."
+  },
+  {
+    "name": "Tomás — Locutor Moderno [Argentina]",
+    "id": "tomas_argentina_studio",
+    "source": "estudio (studio_master_24khz) — conversación L19223",
+    "sample": "recuperado/Kaggle-Omni-AI-Cluster/storage/voicebox_presets/tomas_argentina_studio.wav",
+    "ref_text": "Hola a todos, soy Tomás. Esta toma de referencia cuenta con una curva de respuesta limpia y dinámica para doblaje comercial y contenidos multimedia de vanguardia."
+  },
+  {
+    "name": "Vanessa Hill (BrainCraft) [EN]",
+    "id": "vanessa_hill_en",
+    "source": "creador (youtube_curated_24khz) — conversación L19223",
+    "sample": "recuperado/Kaggle-Omni-AI-Cluster/storage/voicebox_presets/vanessa_hill_en_ref.wav",
+    "ref_text": "Welcome to BrainCraft. Today we are looking into how our sleep cycles directly impact our cognitive performance and emotional well-being."
+  },
+  {
+    "name": "Viviane Lalande - Scilabus [FR]",
+    "id": "scilabus_fr",
+    "source": "creador (youtube_curated_24khz) — conversación L19223",
+    "sample": "recuperado/Kaggle-Omni-AI-Cluster/storage/voicebox_presets/scilabus_fr_ref.wav",
+    "ref_text": "Bonjour à tous et bienvenue sur Scilabus ! Aujourd'hui nous allons explorer une question scientifique fascinante qui touche notre quotidien."
+  },
+  {
+    "name": "Yuka Kinoshita (Lifestyle & Vlogs) [JA]",
+    "id": "yuka_kinoshita_ja",
+    "source": "creador (youtube_curated_24khz) — conversación L19223",
+    "sample": "recuperado/Kaggle-Omni-AI-Cluster/storage/voicebox_presets/yuka_kinoshita_ja_ref.wav",
+    "ref_text": "こんにちは、木下ゆうかです！今日も美味しくて楽しい時間を皆さんと一緒にシェアしていきたいと思います。"
+  }
+]
