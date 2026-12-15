@@ -1,0 +1,31 @@
+2026-12-15 01:08:07 BL2 ANTES {'wav': 840, 'bytes_wav': 912947296, 'markers': 31, 'part': 0, 'riff_wave': 840, 'espera_descarga': 0} candidatos 28
+2026-12-15 01:09:26 desintel voicebox-x-cpu STATUS 0 78.5 SDK status QUEUED {}
+2026-12-15 01:09:26 felipeoctavi0 voicebox-x-cpu STATUS 0 79.0 SDK status QUEUED {}
+2026-12-15 01:09:27 pabloalboreda voicebox-x-cpu STATUS 0 79.4 SDK status RUNNING {'status': 'RUNNING'}
+2026-12-15 01:09:31 descargaintelectual voicebox-x-cpu STATUS 0 83.9 SDK status RUNNING {'status': 'RUNNING'}
+2026-12-15 01:09:32 descargaintelectual7 voicebox-x-cpu STATUS 0 84.4 SDK status RUNNING {'status': 'RUNNING'}
+2026-12-15 01:09:33 eduardolicatero voicebox-x-cpu STATUS 0 86.1 SDK status RUNNING {'status': 'RUNNING'}
+2026-12-15 01:09:40 miguelmartinez119 voicebox-x-cpu STATUS 0 92.9 SDK status QUEUED {}
+2026-12-15 01:10:52 felipeoctavi0 voicebox-x-tpu STATUS 0 85.7 SDK status RUNNING {'status': 'RUNNING'}
+2026-12-15 01:10:55 desintel voicebox-x-tpu STATUS 0 89.5 SDK status RUNNING {'status': 'RUNNING'}
+2026-12-15 01:10:56 descargaintelectual7 voicebox-x-tpu STATUS 0 83.8 SDK status QUEUED {}
+2026-12-15 01:10:58 pabloalboreda voicebox-x-tpu STATUS 0 91.4 SDK status QUEUED {}
+2026-12-15 01:11:00 eduardolicatero voicebox-x-tpu STATUS 0 86.1 SDK status RUNNING {'status': 'RUNNING'}
+2026-12-15 01:11:00 descargaintelectual voicebox-x-tpu STATUS 0 88.4 SDK status QUEUED {}
+2026-12-15 01:11:02 miguelmartinez119 voicebox-x-tpu STATUS 0 82.0 SDK status RUNNING {'status': 'RUNNING'}
+2026-12-15 01:12:09 descargaintelectual7 voicebox-x-cpu2 STATUS 0 73.7 SDK status RUNNING {'status': 'RUNNING'}
+2026-12-15 01:12:12 eduardolicatero voicebox-x-cpu2 STATUS 0 72.0 SDK status RUNNING {'status': 'RUNNING'}
+2026-12-15 01:12:12 felipeoctavi0 voicebox-x-cpu2 STATUS 0 79.6 SDK status RUNNING {'status': 'RUNNING'}
+2026-12-15 01:12:12 desintel voicebox-x-cpu2 STATUS 0 76.5 SDK status QUEUED {}
+2026-12-15 01:12:14 pabloalboreda voicebox-x-cpu2 STATUS 0 75.4 SDK status QUEUED {}
+2026-12-15 01:12:31 descargaintelectual voicebox-x-cpu2 STATUS 0 91.5 SDK status QUEUED {}
+2026-12-15 01:12:33 miguelmartinez119 voicebox-x-cpu2 STATUS 0 90.7 SDK status RUNNING {'status': 'RUNNING'}
+2026-12-15 01:13:41 descargaintelectual7 voicebox-x-gpu STATUS 0 91.3 SDK status QUEUED {}
+2026-12-15 01:13:44 desintel voicebox-x-gpu STATUS 0 92.2 SDK status QUEUED {}
+2026-12-15 01:13:47 felipeoctavi0 voicebox-x-gpu STATUS 0 95.8 SDK status QUEUED {}
+2026-12-15 01:13:51 pabloalboreda voicebox-x-gpu STATUS 0 97.0 SDK status QUEUED {}
+2026-12-15 01:13:51 eduardolicatero voicebox-x-gpu STATUS 0 99.0 SDK status QUEUED {}
+2026-12-15 01:13:57 miguelmartinez119 voicebox-x-gpu STATUS 0 83.8 SDK status QUEUED {}
+2026-12-15 01:14:00 descargaintelectual voicebox-x-gpu STATUS 0 89.1 SDK status QUEUED {}
+2026-12-15 01:14:07 BL2 DESPUES {'wav': 840, 'bytes_wav': 912947296, 'markers': 31, 'part': 0, 'riff_wave': 840, 'espera_descarga': 0}
+BL2_DONE

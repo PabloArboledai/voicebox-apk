@@ -1,0 +1,34 @@
+2026-12-14 17:53:33 MST BL2_WATCH inicio markers=36 ventana ~35-40min barridos cada ~8min max4 elapsed=0min
+2026-12-14 17:53:33 MST loops: 2528 python3 x-kaggle-vigilante.py;2533 bash x-repush-loop.sh; elapsed=0min
+2026-12-14 17:53:33 MST BARRIDO 1 inicio markers=36 elapsed=0min
+2026-12-14 17:59:59 MST BARRIDO 1 fin rc=0 markers=31 2026-12-15 00:53:37 BL2 ANTES {'wav': 840, 'bytes_wav': 912947296, 'markers': 36, 'part': 0, 'riff_wave': 840, 'espera_descarga': 5} candidatos 28;2026-12-15 00:59:59 BL2 DESPUES {'wav': 840, 'bytes_wav': 912947296, 'markers': 31, 'part': 0, 'riff_wave': 840, 'espera_descarga': 0};BL2_DONE; elapsed=6min
+2026-12-15 00:53:37 felipeoctavi0 voicebox-x-cpu SKIP_marker_existe_no_duplicar
+2026-12-15 00:53:37 miguelmartinez119 voicebox-x-cpu SKIP_marker_existe_no_duplicar
+2026-12-15 00:55:14 descargaintelectual7 voicebox-x-tpu SKIP_marker_existe_no_duplicar
+2026-12-15 00:57:05 pabloalboreda voicebox-x-cpu2 SKIP_marker_existe_no_duplicar
+2026-12-15 00:57:05 desintel voicebox-x-cpu2 SKIP_marker_existe_no_duplicar
+2026-12-14 18:00:59 MST espera min 1/8 markers=31 elapsed=7min
+2026-12-14 18:01:59 MST espera min 2/8 markers=31 elapsed=8min
+2026-12-14 18:02:59 MST espera min 3/8 markers=31 elapsed=9min
+2026-12-14 18:04:00 MST espera min 4/8 markers=31 elapsed=10min
+2026-12-14 18:05:00 MST espera min 5/8 markers=31 elapsed=11min
+2026-12-14 18:06:00 MST espera min 6/8 markers=31 elapsed=12min
+2026-12-14 18:07:00 MST espera min 7/8 markers=31 elapsed=13min
+2026-12-14 18:08:00 MST espera min 8/8 markers=31 elapsed=14min
+2026-12-14 18:08:00 MST loops: 2528 python3 x-kaggle-vigilante.py;2533 bash x-repush-loop.sh; elapsed=14min
+2026-12-14 18:08:00 MST BARRIDO 2 inicio markers=31 elapsed=14min
+2026-12-14 18:14:07 MST BARRIDO 2 fin rc=0 markers=31 2026-12-15 01:08:07 BL2 ANTES {'wav': 840, 'bytes_wav': 912947296, 'markers': 31, 'part': 0, 'riff_wave': 840, 'espera_descarga': 0} candidatos 28;2026-12-15 01:14:07 BL2 DESPUES {'wav': 840, 'bytes_wav': 912947296, 'markers': 31, 'part': 0, 'riff_wave': 840, 'espera_descarga': 0};BL2_DONE; elapsed=20min
+2026-12-14 18:15:07 MST espera min 1/8 markers=31 elapsed=21min
+2026-12-14 18:16:08 MST espera min 2/8 markers=31 elapsed=22min
+2026-12-14 18:17:08 MST espera min 3/8 markers=31 elapsed=23min
+2026-12-14 18:18:08 MST espera min 4/8 markers=31 elapsed=24min
+2026-12-14 18:19:08 MST espera min 5/8 markers=31 elapsed=25min
+2026-12-14 18:20:08 MST espera min 6/8 markers=31 elapsed=26min
+2026-12-14 18:21:09 MST espera min 7/8 markers=31 elapsed=27min
+2026-12-14 18:22:09 MST espera min 8/8 markers=31 elapsed=28min
+2026-12-14 18:22:09 MST loops: 2528 python3 x-kaggle-vigilante.py;2533 bash x-repush-loop.sh; elapsed=28min
+2026-12-14 18:22:09 MST BARRIDO 3 inicio markers=31 elapsed=28min
+2026-12-14 18:26:32 MST BARRIDO 3 fin rc=0 markers=31 2026-12-15 01:22:17 BL2 ANTES {'wav': 840, 'bytes_wav': 912947296, 'markers': 31, 'part': 0, 'riff_wave': 840, 'espera_descarga': 0} candidatos 28;2026-12-15 01:26:31 BL2 DESPUES {'wav': 840, 'bytes_wav': 912947296, 'markers': 31, 'part': 0, 'riff_wave': 840, 'espera_descarga': 0};BL2_DONE; elapsed=32min
+2026-12-14 18:26:32 MST ventana cumplida elapsed=32min, no barrido 4 elapsed=32min
+2026-12-14 18:26:32 MST loops: 2528 python3 x-kaggle-vigilante.py;2533 bash x-repush-loop.sh; elapsed=32min
+2026-12-14 18:26:32 MST BL2_WATCH fin markers=31 elapsed=32min
