@@ -1,0 +1,14 @@
+# CY2 descarga VOICEBOX SOLO KAGGLE — cierre 21:36 MST Dec 15
+
+- Leídos ESTADO-CX.md, ESTADO-CX2.md, ESTADO-CY.md. Baseline CX: wav840, X16R+9Q+3C, Y fernandocarrerar cpu/cpu2/tpu RUNNING gpu QUEUED, markers31, .part0, espera2. Al arranque CY2 21:11 MST markers33 (vigilante restauró 2), wav840, bytes912,947,296.
+- Scripts adaptados de cx2-*: `cy2-download.py` / `cy2-watch.sh` (+ `cy2-watch-resume.sh`: el watch original fue cortado por timeout de exec en la espera tras el barrido 1; resume desacoplado hizo barridos 2/3 espaciados, sin duplicar nada). Sintaxis verificada (py_compile + bash -n).
+- Guarda: barridos Y4 (fernandocarrerar) + X28 = 32; descarga SOLO COMPLETE sin marker `.descargado` y sin wav previos esperados en destino (X=18, Y=12 jobs/kernel); anti-duplicado/anti-reintento: SKIP antes de status/DL si marker o wav previos, SKIP sin reintentar si el vigilante puso wav/marker tras status/antes/durante DL; staging `cy2-staging` + RIFF doble + sha256 staging/final (+sha de manifest si aplica), marker solo tras verificar. No se activó ninguna descarga, así que staging/marker no se ejercieron en CY2.
+- Barrido 1: 21:12:05–21:15:13 MST rc=0. 21 SKIP anti-duplicado (2 marker, 19 con 18 wav), 11 NO_COMPLETE: Y cpu/cpu2/tpu RUNNING, y-gpu QUEUED, X-gpu 7/7 QUEUED. Cero descargas. wav840, markers33, .part0, espera2.
+- Barrido 2: 21:22:50–21:24:51 MST rc=0. 21 SKIP anti-duplicado (2 marker, 19 con 18 wav), 11 NO_COMPLETE (Y igual: cpu/cpu2/tpu RUNNING, gpu QUEUED; X-gpu 7/7 QUEUED). Cero descargas. wav840, markers33→31 y espera2→1 durante el barrido (consumidos por vigilante/repush, no por CY2), .part0.
+- Barrido 3: 21:34:58–21:35:53 MST rc=0. 21 SKIP anti-duplicado (1 marker, 20 con 18 wav), 11 NO_COMPLETE (Y cpu/cpu2/tpu RUNNING, gpu QUEUED; X-gpu 7/7 QUEUED). Cero descargas. wav840, markers32, .part0, espera1.
+- Descargas reales CY2: 0 (ningún COMPLETE nuevo descargable; los 3 COMPLETE X de CX ya tenían wav/marker y se saltaron sin duplicar). Sin duplicados.
+- Conteo final verificado 21:36 MST: wav840, bytes912,947,296, RIFF840/840, markers32, .part0, espera1 (`felipeoctavi0-voicebox-x-tpu`).
+- Loops únicos vivos sin duplicar ni parar: vigilante pid316934 / repush pid316935 (verificados en cada barrido y al cierre). Oleadas solo vía repush existente bajo lock; cero push directo a Kaggle por CY2.
+- Reglas: cero cómputo en locales de Rubén, solo Kaggle, cero audios no-Kaggle, kmap intacto solo lectura (no tocado), credenciales solo por ruta (`~/.kaggle/testing-accounts.json`, `~/.kaggle/kaggle.json`) nunca valores, nada parado, nada en /tmp.
+- Evidencia: `cy2-watch.log`, `cy2-download-{1,2,3}.log/.json`, `cy2-download.py`, `cy2-watch.sh`, `cy2-watch-resume.sh`.
+- Relevo: descargar Y cpu/cpu2/tpu al COMPLETE y próximos COMPLETE X sin marker/wav previos; Y sigue RUNNING y X-gpu QUEUED al cierre CY2.
