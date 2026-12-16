@@ -1,0 +1,17 @@
+# DL2 descarga VOICEBOX SOLO KAGGLE — cierre 04:18 MST Dec 16
+
+**Novedad real: NO audios nuevos — cero COMPLETE descargable sin marker/18wav en Y4+X28 en los 3 barridos; wav894 sin cambio, cero descargas, cero duplicados. Los únicos sin descargar son los 8 gpu QUEUED (y-gpu + X-gpu 7/7).**
+
+- Baseline tarea DK: wav894, markers34, espera0. Al arranque DL2 03:55 MST verificado en vivo: wav894, bytes975,584,980, RIFF894, markers34, .part0, espera0, cero wav 0B, vigilante pid2038 / repush pid2983 únicos vivos, no duplicados ni parados por DL2.
+- Scripts adaptados de dk2-*: `dl2-download.py` / `dl2-watch.sh` vía sed `dk2->dl2`, `DK2->DL2` (+`dk->dl` en .py), diff contra la transformación limpio en ambos, sin referencias dk2/DK2. Sintaxis verificada (py_compile + bash -n OK). Watch desacoplado setsid pid207432, 03:56:03 MST.
+- Guarda: barridos Y4+X28=32; descarga SOLO COMPLETE sin marker `.descargado`; anti-duplicado estricta: 18 wav previos o marker → SKIP, nunca re-descargar; SKIP también si wav/marker aparece tras status/antes/durante DL. Timeout DL 3600, `--page-size 200`, staging `dl2-staging` reanudable. Marker solo tras RIFF doble + sha256 staging/final + sha256 manifest OK (`manifest_checked>0`, `manifest_sha_ok=True`).
+- Barrido 1: 03:56:03–03:58:10 MST rc=0. 21 SKIP_18wav, 3 SKIP_marker (y-cpu, y-cpu2, y-tpu), 8 NO_COMPLETE (y-gpu + X-gpu 7/7 QUEUED). Cero descargas. wav894, bytes975,584,980, RIFF894/894, markers34, .part0, espera0.
+- Barrido 2: 04:06:20–04:08:31 MST rc=0 (inicio min 10). 21 SKIP_18wav, 3 SKIP_marker (los mismos), 8 NO_COMPLETE (gpu QUEUED 8/8). Cero descargas, cero duplicados. wav894, markers34, espera1 (ciclo vigilante/repush entre barridos).
+- Interrupción: reinicio de runtime ~04:15 MST mató el watch pid207432 en espera min20 (último log 04:14:32) y los loops originales pid2038/2983; otro agente relanzó únicos vigilante pid1900 / repush pid2163 (04:15–04:16 MST), verificados por DL2 sin duplicar. Barrido 3 reanudado con `dl2-watch-resume.sh` (bash -n OK).
+- Barrido 3: 04:16:36–04:17:47 MST rc=0. 21 SKIP_18wav, 3 SKIP_marker (y-cpu, y-cpu2, y-tpu), 8 NO_COMPLETE (gpu QUEUED 8/8). Cero descargas, cero duplicados. wav894, markers34, espera1.
+- Descargas reales DL2: **0 kernels, +0 wav**. Sin COMPLETE sin marker y sin 18 wav previos en los 3 barridos.
+- Conteo final verificado doble lectura 04:18 MST Dec 16: wav**894**, bytes**975,584,980**, RIFF**894/894**, markers34, .part0, espera1, cero wav 0B, dl2-staging sin crear (sin DL, sin residuales).
+- Loops únicos vivos al cierre: vigilante pid1900 / repush pid2163 (relevo tras reinicio; originales pid2038/2983 muertos por reinicio, no por DL2). Oleadas solo vía repush existente bajo lock kaggle-testing; cero push directo a Kaggle por DL2.
+- Reglas: cero cómputo en locales de Rubén, solo Kaggle, cero audios no-Kaggle, kmap intacto (no tocado), credenciales solo por ruta (`~/.kaggle/testing-accounts.json`, `~/.kaggle/kaggle.json`) nunca valores, nada parado por DL2, nada en /tmp. Sin push GitHub (por tarea; coordinador DL).
+- Evidencia: `dl2-watch.log`, `dl2-watch-stdout.log`, `dl2-watch-resume.sh`, `dl2-watch-resume-stdout.log`, `dl2-download-{1,2,3}.log/.json`, `dl2-download.py`, `dl2-watch.sh`.
+- Relevo: y-gpu y X-gpu 7/7 siguen QUEUED; descargar próximos COMPLETE X/Y sin marker y sin 18 wav previos (mantener timeout DL 3600 + `--page-size 200` + staging reanudable + marker solo tras RIFF+sha256).
