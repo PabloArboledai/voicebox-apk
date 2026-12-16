@@ -1,0 +1,10 @@
+# CT2 descarga VOICEBOX SOLO KAGGLE
+- Adaptación: `sed CS2->CT2, cs2->ct2` de cs2-download.py/cs2-watch.sh a ct2-download.py/ct2-watch.sh (staging ct2-staging). Guarda anti-duplicado estricta SKIP si marker/wav previos (X18/Y12), solo COMPLETE sin marker, staging+RIFF doble+sha256 staging/final, marker tras verificar. Oleadas solo repush existente bajo lock, cero push directo. Credenciales por ruta (~/.kaggle/testing-accounts.json X, ~/.kaggle/kaggle.json fernandocarrerar Y), nunca valores. Cero locales Rubén, kmap no tocar, nada /tmp.
+- Baseline CS: wav840 markers31 espera0, X10R, Y QUEUED4/4 fernandocarrerar (vigilante X no cubre Y). Al arranque CT2 18:42 MST: wav840 bytes912947296 RIFF840/840 markers32 espera1 .part0 (vigilante restauró marker desintel-voicebox-x-tpu 18:40 MST sin wav nuevos). Vigilante pid132540/repush pid132844 vivos únicos en los 3 barridos, no duplicados ni parados.
+- Barrido 1 18:42:53-18:43:44 MST rc=0: ANTES/DESPUES wav840 bytes912947296 markers32 .part0 RIFF840 espera1, candidatos32. Acciones: NO_COMPLETE_sin_DL11 (Y4 QUEUED + X-gpu7 QUEUED), SKIP_18wav20, SKIP_marker1 (desintel x-tpu).
+- Barrido 2 18:53:49-18:54:53 MST rc=0: ANTES/DESPUES wav840 bytes912947296 markers32 .part0 RIFF840 espera1, candidatos32. Acciones: NO_COMPLETE11 (Y cpu RUNNING, cpu2/gpu/tpu QUEUED; X-gpu7 QUEUED), SKIP_18wav20, SKIP_marker1.
+- Entre barridos 2-3 (18:58-18:59 MST): markers32->31 espera1->0 (oleada repush consumió marker/espera desintel x-tpu), wav sin cambio.
+- Barrido 3 19:02:57-19:03:43 MST rc=0: ANTES/DESPUES wav840 bytes912947296 markers31 .part0 RIFF840 espera0, candidatos32. Acciones: NO_COMPLETE11 (Y cpu+cpu2 RUNNING, gpu/tpu QUEUED; X-gpu7 QUEUED), SKIP_18wav21.
+- Descargas nuevas CT2: 0. Duplicados: 0 (SKIP anti-duplicado en los 3 barridos). Ningún COMPLETE sin marker en Y4+X28.
+- Final verificado 19:03:58 MST: wav840 bytes912947296 markers31 .part0 espera0 RIFF840/840. Loops pid132540/132844 vivos únicos.
+- Evidencia: ct2-watch.log, ct2-download-{1,2,3}.log/.json, ct2-download.json.
