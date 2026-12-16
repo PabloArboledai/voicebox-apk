@@ -1,0 +1,15 @@
+# DA2 descarga VOICEBOX SOLO KAGGLE — cierre 22:32 MST Dec 15
+
+- Leídos ESTADO-CZ2.md, ESTADO-DA.md, cz2-download.py (+cz2-watch.sh). Baseline CZ2/DA: wav840, bytes912,947,296, markers32, .part0, espera1, X13R+13Q+2C, Y fernandocarrerar cpu/cpu2/tpu RUNNING gpu QUEUED. Al arranque DA2 22:08 MST: markers31, espera0 (marker/espera consumidos por vigilante/repush entre CZ2 y DA2, no por DA2).
+- Scripts adaptados de cz2-*: `da2-download.py` / `da2-watch.sh` (watch desacoplado setsid pid546581, terminó solo 22:31:44 MST). Sintaxis verificada (py_compile + bash -n).
+- Guarda: barridos Y4 (fernandocarrerar) + X28 = 32; descarga SOLO COMPLETE sin marker `.descargado` y sin wav previos esperados en destino (X=18, Y=12 jobs/kernel); anti-duplicado/anti-reintento estricta: SKIP antes de status/DL si marker o wav previos, SKIP sin reintentar si el vigilante puso wav/marker tras status/antes/durante DL; staging `da2-staging` + RIFF doble + sha256 staging/final (+sha de manifest si aplica), marker solo tras verificar. No se activó ninguna descarga, así que staging/marker no se ejercieron en DA2 (sin da2-staging).
+- Barrido 1: 22:08:47–22:12:26 MST rc=0. 21 SKIP anti-duplicado (0 marker, 21 con 18 wav), 11 NO_COMPLETE: Y cpu/cpu2/tpu RUNNING, y-gpu QUEUED, X-gpu 7/7 QUEUED. Cero descargas. wav840, bytes912,947,296, markers31, .part0, espera0.
+- Barrido 2: 22:19:45–22:20:22 MST rc=0. 21 SKIP anti-duplicado (0 marker, 21 con 18 wav), 11 NO_COMPLETE (Y igual: cpu/cpu2/tpu RUNNING, gpu QUEUED; X-gpu 7/7 QUEUED). Cero descargas. wav840, bytes912,947,296, markers31, .part0, espera0.
+- Barrido 3: 22:29:38–22:31:40 MST rc=0. 21 SKIP anti-duplicado (0 marker, 21 con 18 wav), 11 NO_COMPLETE (Y igual: cpu/cpu2/tpu RUNNING, gpu QUEUED; X-gpu 7/7 QUEUED). Cero descargas. wav840, bytes912,947,296, markers31, .part0, espera0.
+- Descargas reales DA2: 0 (ningún COMPLETE nuevo descargable; X cpu/tpu/cpu2 ya tenían 18 wav y se saltaron sin duplicar; Y sin COMPLETE). Sin duplicados.
+- Estado Y/X al cierre: Y fernandocarrerar voicebox-y-cpu RUNNING, voicebox-y-cpu2 RUNNING, voicebox-y-tpu RUNNING, voicebox-y-gpu QUEUED (los 3 barridos); X: 21 kernels cpu/tpu/cpu2 con 18 wav previos en destino (SKIP, sin status por guarda), X-gpu 7/7 QUEUED (los 3 barridos).
+- Conteo final verificado 22:32 MST: wav840, bytes912,947,296, RIFF840/840, markers31, .part0, espera0, cero wav 0B.
+- Loops únicos vivos sin duplicar ni parar: vigilante pid316934 / repush pid316935 (verificados en cada barrido y al cierre, etime 01:33:48; no murieron, no se relanzó ninguno). Oleadas solo vía repush existente bajo lock; cero push directo a Kaggle por DA2.
+- Reglas: cero cómputo en locales de Rubén, solo Kaggle, cero audios no-Kaggle, credenciales solo por ruta (`~/.kaggle/testing-accounts.json`, `~/.kaggle/kaggle.json`) nunca valores, nada parado, nada en /tmp.
+- Evidencia: `da2-watch.log`, `da2-download-{1,2,3}.log/.json`, `da2-download.py`, `da2-watch.sh`.
+- Relevo: descargar Y cpu/cpu2/tpu al COMPLETE y próximos COMPLETE X sin marker/wav previos; Y sigue RUNNING y X-gpu/y-gpu QUEUED al cierre DA2.
