@@ -1,0 +1,15 @@
+# CZ2 descarga VOICEBOX SOLO KAGGLE — cierre 22:05 MST Dec 15
+
+- Leídos ESTADO-CY.md, ESTADO-CY2.md, cy2-download.py, cy2-watch.sh. Baseline CY/CZ: wav840, bytes912,947,296, markers32, .part0, espera1 (`felipeoctavi0-voicebox-x-tpu`), Y fernandocarrerar cpu/cpu2/tpu RUNNING gpu QUEUED, X14R+11Q+3C según CY1.
+- Scripts adaptados de cy2-*: `cz2-download.py` / `cz2-watch.sh` (watch desacoplado setsid pid462853, terminó solo 22:04 MST). Sintaxis verificada (py_compile + bash -n).
+- Guarda: barridos Y4 (fernandocarrerar) + X28 = 32; descarga SOLO COMPLETE sin marker `.descargado` y sin wav previos esperados en destino (X=18, Y=12 jobs/kernel); anti-duplicado/anti-reintento estricto: SKIP antes de status/DL si marker o wav previos, SKIP sin reintentar si el vigilante puso wav/marker tras status/antes/durante DL; staging `cz2-staging` + RIFF doble + sha256 staging/final (+sha de manifest si aplica), marker solo tras verificar. No se activó ninguna descarga, así que staging/marker no se ejercieron en CZ2 (sin cz2-staging).
+- Barrido 1: 21:40:58–21:44:43 MST rc=0. 21 SKIP anti-duplicado (1 marker, 20 con 18 wav), 11 NO_COMPLETE: Y cpu/cpu2/tpu RUNNING, y-gpu QUEUED, X-gpu 7/7 QUEUED. Cero descargas. wav840, markers32, .part0, espera1.
+- Barrido 2: 21:52:01–21:52:43 MST rc=0. 21 SKIP anti-duplicado (0 marker, 21 con 18 wav), 11 NO_COMPLETE (Y igual: cpu/cpu2/tpu RUNNING, gpu QUEUED; X-gpu 7/7 QUEUED). Cero descargas. wav840, markers31 (32→31 en la espera previa, consumido por vigilante/repush, no por CZ2), .part0, espera1.
+- Barrido 3: 22:01:53–22:04:31 MST rc=0. 21 SKIP anti-duplicado (0 marker, 21 con 18 wav), 11 NO_COMPLETE (Y cpu/cpu2/tpu RUNNING, gpu QUEUED; X-gpu 7/7 QUEUED). Cero descargas. wav840, markers31→32 durante el barrido (restaurado por vigilante, no por CZ2), .part0, espera1.
+- Descargas reales CZ2: 0 (ningún COMPLETE nuevo descargable; X cpu/tpu/cpu2 ya tenían 18 wav/marker y se saltaron sin duplicar; Y sin COMPLETE). Sin duplicados.
+- Estado Y/X al cierre: Y fernandocarrerar voicebox-y-cpu RUNNING, voicebox-y-cpu2 RUNNING, voicebox-y-tpu RUNNING, voicebox-y-gpu QUEUED (los 3 barridos); X: 21 kernels cpu/tpu/cpu2 con 18 wav previos en destino (SKIP, sin status por guarda), X-gpu 7/7 QUEUED (los 3 barridos).
+- Conteo final verificado 22:05 MST: wav840, bytes912,947,296, RIFF840/840, markers32, .part0, espera1 (`eduardolicatero-voicebox-x-tpu`, cambió desde felipeoctavi0 por vigilante/repush), cero wav 0B.
+- Loops únicos vivos sin duplicar ni parar: vigilante pid316934 / repush pid316935 (verificados en cada barrido y al cierre; no murieron, no se relanzó ninguno). Oleadas solo vía repush existente bajo lock; cero push directo a Kaggle por CZ2.
+- Reglas: cero cómputo en locales de Rubén, solo Kaggle, cero audios no-Kaggle, credenciales solo por ruta (`~/.kaggle/testing-accounts.json`, `~/.kaggle/kaggle.json`) nunca valores, nada parado, nada en /tmp.
+- Evidencia: `cz2-watch.log`, `cz2-download-{1,2,3}.log/.json`, `cz2-download.py`, `cz2-watch.sh`.
+- Relevo: descargar Y cpu/cpu2/tpu al COMPLETE y próximos COMPLETE X sin marker/wav previos; Y sigue RUNNING y X-gpu/y-gpu QUEUED al cierre CZ2.
