@@ -1,0 +1,16 @@
+# DJ2 descarga VOICEBOX SOLO KAGGLE — cierre 03:21 MST Dec 16
+
+**Novedad real: NO audios nuevos — cero COMPLETE descargable sin marker/18wav en Y4+X28; wav894 sin cambio, cero duplicados. (DJ1: X3R+1C nuevo desintel x-cpu2 COMPLETE, ya con 18 wav en destino/marker del vigilante: SKIP anti-duplicado, no re-descargado.)**
+
+- Baseline DI: wav894 en `audios/continuo-kaggle/`, bytes975,584,980, RIFF894/894, markers35, .part0, espera1, X4R+23Q+1C, Y 3C+1Q (gpu QUEUED). Al arranque DJ2 02:58 MST markers34 (ciclo vigilante/repush en curso), vigilante pid2038 / repush pid2983 únicos vivos verificados por pgrep, no duplicados ni parados en todo el ciclo.
+- Scripts adaptados de di2-*: `dj2-download.py` / `dj2-watch.sh` (watch desacoplado setsid pid77561, 02:59:08–03:20:56 MST, terminó solo, 3 barridos rc=0). Sintaxis verificada (py_compile + bash -n).
+- Guarda: barridos Y4+X28=32; descarga SOLO COMPLETE sin marker `.descargado`; anti-duplicado estricta: 18 wav previos o marker → SKIP, nunca re-descargar; SKIP también si wav/marker aparece tras status/antes/durante DL. Timeout DL 3600, `--page-size 200`, staging `dj2-staging` reanudable. Marker solo tras RIFF doble + sha256 staging/final + sha256 manifest OK (`manifest_checked>0`, `manifest_sha_ok=True`).
+- Barrido 1: 02:59:09–03:00:58 MST rc=0. 21 SKIP_18wav (incl. desintel x-cpu2 COMPLETE nuevo DJ1, 18 wav ya en destino), 3 SKIP_marker (y-cpu, y-cpu2, y-tpu), 8 NO_COMPLETE (y-gpu + X-gpu 7/7 QUEUED). Cero descargas. wav894, bytes975,584,980, markers34, .part0, espera1.
+- Barrido 2: 03:10:05–03:11:11 MST rc=0 (inicio min 10). 20 SKIP_18wav, 4 SKIP_marker (y-cpu, y-cpu2, y-tpu, desintel x-cpu2 — marker restaurado por vigilante entre barridos), 8 NO_COMPLETE (gpu QUEUED 8/8). Cero descargas, cero duplicados. wav894, markers35, espera1.
+- Barrido 3: 03:19:18–03:20:55 MST rc=0 (inicio min 20). 20 SKIP_18wav, 4 SKIP_marker, 8 NO_COMPLETE (gpu QUEUED 8/8). Cero descargas, cero duplicados. wav894, markers34 (ciclo vigilante al cierre), espera1.
+- Descargas reales DJ2: **0 kernels, +0 wav**. Sin COMPLETE sin marker y sin 18 wav previos en los 3 barridos; los únicos sin descargar son los 8 gpu QUEUED.
+- Conteo final verificado doble lectura 03:21 MST Dec 16: wav**894**, bytes**975,584,980**, RIFF**894/894**, markers34, .part0, espera1 (`felipeoctavi0-voicebox-x-cpu/.espera-descarga`), cero wav 0B, dj2-staging sin archivos residuales (no creado, sin DL).
+- Loops únicos vivos sin duplicar ni parar al cierre: vigilante pid2038 / repush pid2983. Oleadas solo vía repush existente bajo lock kaggle-testing; cero push directo a Kaggle por DJ2.
+- Reglas: cero cómputo en locales de Rubén, solo Kaggle, cero audios no-Kaggle, kmap intacto (no tocado), credenciales solo por ruta (`~/.kaggle/testing-accounts.json`, `~/.kaggle/kaggle.json`) nunca valores, nada parado, nada en /tmp. Sin push GitHub (por tarea; coordinador DJ).
+- Evidencia: `dj2-watch.log`, `dj2-watch-stdout.log`, `dj2-download-{1,2,3}.log/.json`, `dj2-download.py`, `dj2-watch.sh`.
+- Relevo: y-gpu y X-gpu 7/7 siguen QUEUED; X3R restantes según DJ1; descargar próximos COMPLETE X/Y sin marker y sin 18 wav previos (mantener timeout DL 3600 + `--page-size 200` + staging reanudable).
