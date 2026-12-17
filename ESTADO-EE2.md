@@ -1,0 +1,8 @@
+# EE2 descarga VOICEBOX SOLO KAGGLE — 00:53–01:07 MST Dec 17
+
+- Adaptación: `sed ed2->ee2 / ED2->EE2` de `ed2-download.py`/`ed2-watch.sh` a `ee2-download.py`/`ee2-watch.sh` (hora de cabecera actualizada a 00:53 MST); `py_compile` OK, `bash -n` OK, sin referencias ed2.
+- 3 barridos Y4+X28=32, todos rc=0: #1 00:53:43–00:55:27, #2 01:01:08–01:03:04, #3 01:06:50–01:07:40 MST. Evidencia: `ee2-download-{1,2,3}.json/.log`, `ee2-watch.log`.
+- Descargas nuevas: 0. Sin COMPLETE nuevo descargable: en cada barrido 20 SKIP_18wav, 4 SKIP_marker (anti-duplicado), 8 NO_COMPLETE = los 8 GPU QUEUED (Y gpu + 7 X gpu). Cero duplicados, cero reintentos de DL (guarda anti-reintento intacta: marker/wav aparecido tras status/antes/durante DL => SKIP).
+- Conteo idéntico en los 3 barridos (antes=después): wav 894, bytes_wav 975,584,980, RIFF/WAVE 894/894, markers 35, .part 0, espera-descarga 0. Sin staging creado (nada que descargar).
+- Loops: vigilante pid2526 / repush pid3360 únicos vivos al inicio; el watch recibió SIGTERM durante la espera tras el barrido 1 (~00:57 MST, barrido 1 ya rc=0) y ambos loops aparecieron muertos al reanudar 01:00 MST. Se relanzó único cada uno por la guarda del propio watch (setsid, pgrep exacto previo): vigilante pid4929 / repush pid4990, únicos y vivos al cierre 01:07 MST. Nada parado por EE2, nada duplicado.
+- Oleadas solo vía repush existente bajo lock, cero push directo Kaggle. Cero cómputo locales Rubén, solo Kaggle, cero audios no-Kaggle, credenciales solo por ruta (`~/.kaggle/testing-accounts.json`, `~/.kaggle/kaggle.json`) nunca valores, nada en /tmp, kmap intacto, sin push GitHub.
