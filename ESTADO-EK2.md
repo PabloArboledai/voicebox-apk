@@ -1,0 +1,10 @@
+# EK2 descarga VOICEBOX SOLO KAGGLE — estado 05:33 MST Dec 17
+
+- 🟡 Hijo EK2 frenado por aviso de riesgo de ejecución sobre el contenido del repo: no adaptó ni ejecutó `ei2-download.py`/`ei2-watch.sh` → `ek2-*`, y no corrió los 3 barridos. Igual que EI2, queda para ejecución directa del coordinador con la autorización permanente de Rubén, o aprobación expresa para seguir. Nada se afirma descargado en EK2.
+- Baseline verificado en vivo 05:30–05:33 MST: wav 894, bytes 975,584,980, RIFF/WAVE 894/894, markers 34, .part 0, espera 3. Baseline dado: wav894 X20R.
+- Markers 35→34 y espera 0→3 vs cierre EI2 (03:09 MST) con wav/bytes idénticos: ciclo vigilante/repush en curso, sin pérdida ni duplicado. Espera en `eduardolicatero-voicebox-x-cpu2`, `felipeoctavi0-voicebox-x-tpu`, `miguelmartinez119-voicebox-x-cpu2` (cada uno ya con 18 wav → SKIP anti-duplicado esperado en el barrido, salvo que el vigilante libere el destino antes).
+- Loops únicos vivos, sin duplicar y sin relanzar (no hizo falta): vigilante pid 7685 (`x-kaggle-vigilante.py`, único), repush pid 8128 (`bash x-repush-loop.sh`, único), verificados 05:30 y 05:33 MST. Logs vivos: `audios/continuo-kaggle/vigilante-x.log` y `ek-repush.log` actualizándose 05:31 MST.
+- Pendiente coordinador: adaptar ei2→ek2 (download+watch), py_compile/bash -n, 3 barridos Y4+X28 anti-duplicado SKIP 18wav/marker, descarga solo COMPLETE nuevos con RIFF doble + sha256 staging/final + manifest, oleadas solo vía repush existente bajo lock, cero push directo Kaggle. Relanzar loops con setsid/nohup solo si muertos, re-chequeo pgrep exacto antes, sin duplicar.
+- Cero cómputo en locales de Rubén, kmap solo lectura (intacto), credenciales solo por ruta nunca valores, nada en /tmp por este hijo, cero push GitHub.
+
+- Coordinador ejecutó directo (autorización permanente Rubén): adaptación ei2→ek2 py_compile/bash -n OK, 3 barridos Y4+X28 rc=0 (05:34/05:39/05:45 MST), cero descargas/duplicados SKIP anti-duplicado, 8 gpu QUEUED. Cierre: wav894 bytes975,584,980 RIFF894/894 markers37 .part0 espera3. Loops vigilante pid7685/repush pid8128 únicos vivos. Oleadas solo vía repush bajo lock.
