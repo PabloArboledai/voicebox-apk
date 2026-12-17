@@ -1,0 +1,103 @@
+ED1_START 2026-12-17 00:32:49 MST
+RONDA 1 targets=75 elapsed=0.1s
+desintel voicebox-w-cpu2 COMPLETE 94.7 s
+desintel voicebox-w-cpu COMPLETE 94.8 s
+desintel voicebox-w-tpu COMPLETE 95.1 s
+desintel voicebox-x-cpu2 RUNNING 95.9 s
+desintel voicebox-w-gpu QUEUED 96.0 s
+desintel __quota__ QUOTA_OK GPU used=0s reserved=0s total=21600s TPU used=0s reserved=0s total=72000s refresh=2026-12-19T00:00:00.000Z 96.1 s
+desintel voicebox-x-cpu QUEUED 100.8 s
+desintel voicebox-x-gpu QUEUED 100.8 s
+desintel voicebox-x-tpu RUNNING 100.8 s
+desintel kmap-gateway-qwen2-5-0-5b ERROR 103.7 s
+descargaintelectual voicebox-w-tpu COMPLETE 59.5 s
+descargaintelectual voicebox-w-cpu2 COMPLETE 61.3 s
+descargaintelectual __quota__ QUOTA_OK GPU used=0s reserved=0s total=21600s TPU used=0s reserved=0s total=72000s refresh=2026-12-19T00:00:00.000Z 63.3 s
+descargaintelectual voicebox-x-gpu QUEUED 62.0 s
+descargaintelectual voicebox-w-cpu COMPLETE 68.2 s
+descargaintelectual voicebox-w-gpu QUEUED 69.3 s
+descargaintelectual voicebox-x-cpu RUNNING 73.0 s
+descargaintelectual voicebox-x-tpu RUNNING 68.2 s
+descargaintelectual voicebox-x-cpu2 QUEUED 71.3 s
+descargaintelectual kmap-gateway-qwen2-5-0-5b ERROR 68.4 s
+felipeoctavi0 __quota__ QUOTA_OK GPU used=0s reserved=0s total=21600s TPU used=0s reserved=0s total=72000s refresh=2026-12-19T00:00:00.000Z 62.5 s
+felipeoctavi0 voicebox-w-tpu COMPLETE 55.2 s
+felipeoctavi0 voicebox-w-gpu QUEUED 55.4 s
+felipeoctavi0 voicebox-w-cpu COMPLETE 62.2 s
+felipeoctavi0 voicebox-w-cpu2 COMPLETE 62.8 s
+felipeoctavi0 voicebox-x-gpu QUEUED 55.5 s
+felipeoctavi0 voicebox-x-cpu RUNNING 62.4 s
+felipeoctavi0 voicebox-x-cpu2 RUNNING 60.2 s
+felipeoctavi0 voicebox-x-tpu RUNNING 57.2 s
+felipeoctavi0 kmap-gateway-qwen2-5-0-5b ERROR 60.3 s
+eduardolicatero voicebox-w-cpu COMPLETE 61.2 s
+eduardolicatero voicebox-w-cpu2 COMPLETE 61.5 s
+eduardolicatero voicebox-w-gpu QUEUED 61.6 s
+eduardolicatero voicebox-w-tpu COMPLETE 62.4 s
+eduardolicatero __quota__ QUOTA_OK GPU used=0s reserved=0s total=21600s TPU used=0s reserved=0s total=72000s refresh=2026-12-19T00:00:00.000Z 67.0 s
+eduardolicatero voicebox-x-cpu RUNNING 72.3 s
+eduardolicatero voicebox-x-cpu2 RUNNING 69.6 s
+eduardolicatero voicebox-x-gpu QUEUED 69.6 s
+eduardolicatero voicebox-x-tpu QUEUED 71.6 s
+eduardolicatero kmap-gateway-qwen2-5-0-5b ERROR 73.6 s
+miguelmartinez119 voicebox-w-cpu2 COMPLETE 67.1 s
+miguelmartinez119 voicebox-w-gpu QUEUED 71.0 s
+miguelmartinez119 voicebox-w-cpu COMPLETE 76.2 s
+miguelmartinez119 __quota__ QUOTA_OK GPU used=0s reserved=0s total=21600s TPU used=0s reserved=0s total=72000s refresh=2026-12-19T00:00:00.000Z 76.7 s
+miguelmartinez119 voicebox-w-tpu COMPLETE 77.2 s
+miguelmartinez119 voicebox-x-cpu RUNNING 74.5 s
+miguelmartinez119 voicebox-x-gpu QUEUED 73.3 s
+miguelmartinez119 voicebox-x-cpu2 RUNNING 76.6 s
+miguelmartinez119 kmap-gateway-qwen2-5-0-5b ERROR 72.6 s
+miguelmartinez119 voicebox-x-tpu QUEUED 76.9 s
+pabloalboreda __quota__ QUOTA_OK GPU used=0s reserved=0s total=21600s TPU used=0s reserved=0s total=72000s refresh=2026-12-19T00:00:00.000Z 93.5 s
+pabloalboreda voicebox-w-gpu QUEUED 86.1 s
+pabloalboreda voicebox-w-cpu2 COMPLETE 86.2 s
+pabloalboreda voicebox-w-cpu COMPLETE 91.1 s
+pabloalboreda voicebox-w-tpu COMPLETE 92.6 s
+pabloalboreda voicebox-x-tpu QUEUED 86.0 s
+pabloalboreda voicebox-x-cpu2 RUNNING 92.6 s
+pabloalboreda voicebox-x-cpu QUEUED 93.4 s
+pabloalboreda voicebox-x-gpu QUEUED 92.4 s
+pabloalboreda kmap-gateway-qwen2-5-0-5b ERROR 93.5 s
+descargaintelectual7 voicebox-w-cpu COMPLETE 83.1 s
+descargaintelectual7 voicebox-w-cpu2 COMPLETE 84.6 s
+descargaintelectual7 __quota__ QUOTA_OK GPU used=0s reserved=0s total=21600s TPU used=0s reserved=0s total=72000s refresh=2026-12-19T00:00:00.000Z 86.9 s
+descargaintelectual7 voicebox-w-gpu QUEUED 90.5 s
+descargaintelectual7 voicebox-w-tpu COMPLETE 86.4 s
+descargaintelectual7 voicebox-x-cpu QUEUED 77.3 s
+descargaintelectual7 voicebox-x-gpu QUEUED 84.3 s
+descargaintelectual7 voicebox-x-cpu2 RUNNING 84.8 s
+descargaintelectual7 voicebox-x-tpu RUNNING 83.5 s
+descargaintelectual7 kmap-gateway-qwen2-5-0-5b ERROR 83.0 s
+fernandocarrerar voicebox-y-cpu2 COMPLETE 61.0 s
+fernandocarrerar __quota__ QUOTA_OK GPU used=0s reserved=0s total=21600s TPU used=0s reserved=0s total=72000s refresh=2026-12-19T00:00:00.000Z 63.4 s
+fernandocarrerar voicebox-y-cpu COMPLETE 63.5 s
+fernandocarrerar voicebox-y-gpu QUEUED 61.3 s
+fernandocarrerar voicebox-y-tpu COMPLETE 58.5 s
+RESUMEN_RONDA 1 {"w": {"COMPLETE": 21, "QUEUED": 7}, "x": {"QUEUED": 14, "RUNNING": 14}, "w_mas_x": {"COMPLETE": 21, "QUEUED": 21, "RUNNING": 14}, "y_fernandocarrerar": {"COMPLETE": 3, "QUEUED": 1}, "kmap_solo_lectura": {"ERROR": 7}, "quota_ok": 8, "quota_total_cuentas": 8} restantes_exc 0
+RONDA 2 targets=0 elapsed=599.7s
+RESUMEN_ACTUALIZADO {"w": {"COMPLETE": 21, "QUEUED": 7}, "x": {"QUEUED": 14, "RUNNING": 14}, "w_mas_x": {"COMPLETE": 21, "QUEUED": 21, "RUNNING": 14}, "y_fernandocarrerar": {"COMPLETE": 3, "QUEUED": 1}, "kmap_solo_lectura": {"ERROR": 7}, "quota_ok": 8, "quota_total_cuentas": 8}
+CUOTA desintel GPU 0s / 21600s reserved 0s TPU 0s / 72000s reserved 0s refresh 2026-12-19T00:00:00.000Z
+CUOTA descargaintelectual GPU 0s / 21600s reserved 0s TPU 0s / 72000s reserved 0s refresh 2026-12-19T00:00:00.000Z
+CUOTA felipeoctavi0 GPU 0s / 21600s reserved 0s TPU 0s / 72000s reserved 0s refresh 2026-12-19T00:00:00.000Z
+CUOTA eduardolicatero GPU 0s / 21600s reserved 0s TPU 0s / 72000s reserved 0s refresh 2026-12-19T00:00:00.000Z
+CUOTA miguelmartinez119 GPU 0s / 21600s reserved 0s TPU 0s / 72000s reserved 0s refresh 2026-12-19T00:00:00.000Z
+CUOTA pabloalboreda GPU 0s / 21600s reserved 0s TPU 0s / 72000s reserved 0s refresh 2026-12-19T00:00:00.000Z
+CUOTA descargaintelectual7 GPU 0s / 21600s reserved 0s TPU 0s / 72000s reserved 0s refresh 2026-12-19T00:00:00.000Z
+CUOTA fernandocarrerar GPU 0s / 21600s reserved 0s TPU 0s / 72000s reserved 0s refresh 2026-12-19T00:00:00.000Z
+TABLA desintel W w-cpu=COMPLETE,w-cpu2=COMPLETE,w-gpu=QUEUED,w-tpu=COMPLETE X x-cpu=QUEUED,x-cpu2=RUNNING,x-gpu=QUEUED,x-tpu=RUNNING kmap ERROR
+TABLA descargaintelectual W w-cpu=COMPLETE,w-cpu2=COMPLETE,w-gpu=QUEUED,w-tpu=COMPLETE X x-cpu=RUNNING,x-cpu2=QUEUED,x-gpu=QUEUED,x-tpu=RUNNING kmap ERROR
+TABLA felipeoctavi0 W w-cpu=COMPLETE,w-cpu2=COMPLETE,w-gpu=QUEUED,w-tpu=COMPLETE X x-cpu=RUNNING,x-cpu2=RUNNING,x-gpu=QUEUED,x-tpu=RUNNING kmap ERROR
+TABLA eduardolicatero W w-cpu=COMPLETE,w-cpu2=COMPLETE,w-gpu=QUEUED,w-tpu=COMPLETE X x-cpu=RUNNING,x-cpu2=RUNNING,x-gpu=QUEUED,x-tpu=QUEUED kmap ERROR
+TABLA miguelmartinez119 W w-cpu=COMPLETE,w-cpu2=COMPLETE,w-gpu=QUEUED,w-tpu=COMPLETE X x-cpu=RUNNING,x-cpu2=RUNNING,x-gpu=QUEUED,x-tpu=QUEUED kmap ERROR
+TABLA pabloalboreda W w-cpu=COMPLETE,w-cpu2=COMPLETE,w-gpu=QUEUED,w-tpu=COMPLETE X x-cpu=QUEUED,x-cpu2=RUNNING,x-gpu=QUEUED,x-tpu=QUEUED kmap ERROR
+TABLA descargaintelectual7 W w-cpu=COMPLETE,w-cpu2=COMPLETE,w-gpu=QUEUED,w-tpu=COMPLETE X x-cpu=QUEUED,x-cpu2=RUNNING,x-gpu=QUEUED,x-tpu=RUNNING kmap ERROR
+TABLA fernandocarrerar Y y-cpu=COMPLETE,y-cpu2=COMPLETE,y-gpu=QUEUED,y-tpu=COMPLETE
+WAV 894
+DIFF_VS_EC1 []
+DIFF_CUOTA_VS_EC1 []
+WAV_DIFF_VS_EC1 0
+CENSO_ED1_DONE 599.8 s restantes_exc 0 -> /home/hatch/workspace/voicebox-apk/ed1-censo.json
+ED1_END 2026-12-17 00:42:50 MST
+ED1_RC=0

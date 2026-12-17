@@ -1,0 +1,91 @@
+2026-12-17 00:33:33 MST ED2_WATCH inicio markers=35 3 barridos Y4+X28=32 inicios aprox 0/5/10min ciclo corto elapsed=0min
+2026-12-17 00:33:33 MST loops: 2526 /home/hatch/.venv-kaggle/bin/python x-kaggle-vigilante.py;3360 bash x-repush-loop.sh; elapsed=0min
+2026-12-17 00:33:33 MST BARRIDO 1 inicio markers=35 elapsed=0min
+2026-12-17 00:35:13 MST BARRIDO 1 fin rc=0 markers=35 2026-12-17 00:33:38 ED2 ANTES {'wav': 894, 'bytes_wav': 975584980, 'markers': 35, 'part': 0, 'riff_wave': 894, 'espera_descarga': 0} candidatos 32;2026-12-17 00:35:13 ED2 DESPUES {'wav': 894, 'bytes_wav': 975584980, 'markers': 35, 'part': 0, 'riff_wave': 894, 'espera_descarga': 0};ED2_DONE; elapsed=1min
+2026-12-17 00:33:38 fernandocarrerar voicebox-y-cpu SKIP_marker_existe_no_duplicar
+2026-12-17 00:33:38 fernandocarrerar voicebox-y-cpu2 SKIP_marker_existe_no_duplicar
+2026-12-17 00:33:38 desintel voicebox-x-cpu SKIP_18wav_ya_en_destino_no_duplicar 18
+2026-12-17 00:33:38 desintel voicebox-x-tpu SKIP_18wav_ya_en_destino_no_duplicar 18
+2026-12-17 00:33:38 desintel voicebox-x-cpu2 SKIP_18wav_ya_en_destino_no_duplicar 18
+2026-12-17 00:33:38 descargaintelectual voicebox-x-cpu SKIP_18wav_ya_en_destino_no_duplicar 18
+2026-12-17 00:33:38 descargaintelectual voicebox-x-tpu SKIP_18wav_ya_en_destino_no_duplicar 18
+2026-12-17 00:33:38 descargaintelectual voicebox-x-cpu2 SKIP_18wav_ya_en_destino_no_duplicar 18
+2026-12-17 00:33:38 felipeoctavi0 voicebox-x-cpu SKIP_18wav_ya_en_destino_no_duplicar 18
+2026-12-17 00:33:38 felipeoctavi0 voicebox-x-tpu SKIP_18wav_ya_en_destino_no_duplicar 18
+2026-12-17 00:33:38 felipeoctavi0 voicebox-x-cpu2 SKIP_marker_existe_no_duplicar
+2026-12-17 00:33:38 eduardolicatero voicebox-x-cpu SKIP_18wav_ya_en_destino_no_duplicar 18
+2026-12-17 00:33:38 eduardolicatero voicebox-x-tpu SKIP_18wav_ya_en_destino_no_duplicar 18
+2026-12-17 00:33:38 eduardolicatero voicebox-x-cpu2 SKIP_18wav_ya_en_destino_no_duplicar 18
+2026-12-17 00:33:38 miguelmartinez119 voicebox-x-cpu SKIP_18wav_ya_en_destino_no_duplicar 18
+2026-12-17 00:33:38 miguelmartinez119 voicebox-x-tpu SKIP_18wav_ya_en_destino_no_duplicar 18
+2026-12-17 00:33:38 miguelmartinez119 voicebox-x-cpu2 SKIP_18wav_ya_en_destino_no_duplicar 18
+2026-12-17 00:33:38 pabloalboreda voicebox-x-cpu SKIP_18wav_ya_en_destino_no_duplicar 18
+2026-12-17 00:33:38 pabloalboreda voicebox-x-tpu SKIP_18wav_ya_en_destino_no_duplicar 18
+2026-12-17 00:33:38 pabloalboreda voicebox-x-cpu2 SKIP_18wav_ya_en_destino_no_duplicar 18
+2026-12-17 00:33:38 descargaintelectual7 voicebox-x-cpu SKIP_18wav_ya_en_destino_no_duplicar 18
+2026-12-17 00:33:38 descargaintelectual7 voicebox-x-tpu SKIP_18wav_ya_en_destino_no_duplicar 18
+2026-12-17 00:33:38 descargaintelectual7 voicebox-x-cpu2 SKIP_18wav_ya_en_destino_no_duplicar 18
+2026-12-17 00:35:02 fernandocarrerar voicebox-y-tpu SKIP_marker_existe_no_duplicar
+2026-12-17 00:36:14 MST espera hasta min 5 markers=35 elapsed=2min
+2026-12-17 00:37:14 MST espera hasta min 5 markers=35 elapsed=3min
+2026-12-17 00:38:14 MST espera hasta min 5 markers=35 elapsed=4min
+2026-12-17 00:39:14 MST espera hasta min 5 markers=35 elapsed=5min
+2026-12-17 00:39:15 MST loops: 2526 /home/hatch/.venv-kaggle/bin/python x-kaggle-vigilante.py;3360 bash x-repush-loop.sh; elapsed=5min
+2026-12-17 00:39:15 MST BARRIDO 2 inicio markers=35 elapsed=5min
+2026-12-17 00:41:03 MST BARRIDO 2 fin rc=0 markers=35 2026-12-17 00:39:20 ED2 ANTES {'wav': 894, 'bytes_wav': 975584980, 'markers': 35, 'part': 0, 'riff_wave': 894, 'espera_descarga': 0} candidatos 32;2026-12-17 00:41:03 ED2 DESPUES {'wav': 894, 'bytes_wav': 975584980, 'markers': 35, 'part': 0, 'riff_wave': 894, 'espera_descarga': 0};ED2_DONE; elapsed=7min
+2026-12-17 00:39:20 fernandocarrerar voicebox-y-cpu SKIP_marker_existe_no_duplicar
+2026-12-17 00:39:20 fernandocarrerar voicebox-y-cpu2 SKIP_marker_existe_no_duplicar
+2026-12-17 00:39:20 desintel voicebox-x-cpu SKIP_18wav_ya_en_destino_no_duplicar 18
+2026-12-17 00:39:20 desintel voicebox-x-tpu SKIP_18wav_ya_en_destino_no_duplicar 18
+2026-12-17 00:39:20 desintel voicebox-x-cpu2 SKIP_18wav_ya_en_destino_no_duplicar 18
+2026-12-17 00:39:20 descargaintelectual voicebox-x-cpu SKIP_18wav_ya_en_destino_no_duplicar 18
+2026-12-17 00:39:20 descargaintelectual voicebox-x-tpu SKIP_18wav_ya_en_destino_no_duplicar 18
+2026-12-17 00:39:20 descargaintelectual voicebox-x-cpu2 SKIP_18wav_ya_en_destino_no_duplicar 18
+2026-12-17 00:39:20 felipeoctavi0 voicebox-x-cpu SKIP_18wav_ya_en_destino_no_duplicar 18
+2026-12-17 00:39:20 felipeoctavi0 voicebox-x-tpu SKIP_18wav_ya_en_destino_no_duplicar 18
+2026-12-17 00:39:20 felipeoctavi0 voicebox-x-cpu2 SKIP_marker_existe_no_duplicar
+2026-12-17 00:39:20 eduardolicatero voicebox-x-cpu SKIP_18wav_ya_en_destino_no_duplicar 18
+2026-12-17 00:39:20 eduardolicatero voicebox-x-tpu SKIP_18wav_ya_en_destino_no_duplicar 18
+2026-12-17 00:39:20 eduardolicatero voicebox-x-cpu2 SKIP_18wav_ya_en_destino_no_duplicar 18
+2026-12-17 00:39:20 pabloalboreda voicebox-x-cpu SKIP_18wav_ya_en_destino_no_duplicar 18
+2026-12-17 00:39:20 pabloalboreda voicebox-x-tpu SKIP_18wav_ya_en_destino_no_duplicar 18
+2026-12-17 00:39:20 descargaintelectual7 voicebox-x-cpu SKIP_18wav_ya_en_destino_no_duplicar 18
+2026-12-17 00:39:20 descargaintelectual7 voicebox-x-tpu SKIP_18wav_ya_en_destino_no_duplicar 18
+2026-12-17 00:39:20 miguelmartinez119 voicebox-x-cpu SKIP_18wav_ya_en_destino_no_duplicar 18
+2026-12-17 00:39:20 miguelmartinez119 voicebox-x-tpu SKIP_18wav_ya_en_destino_no_duplicar 18
+2026-12-17 00:39:20 miguelmartinez119 voicebox-x-cpu2 SKIP_18wav_ya_en_destino_no_duplicar 18
+2026-12-17 00:39:20 descargaintelectual7 voicebox-x-cpu2 SKIP_18wav_ya_en_destino_no_duplicar 18
+2026-12-17 00:39:20 pabloalboreda voicebox-x-cpu2 SKIP_18wav_ya_en_destino_no_duplicar 18
+2026-12-17 00:40:54 fernandocarrerar voicebox-y-tpu SKIP_marker_existe_no_duplicar
+2026-12-17 00:42:03 MST espera hasta min 10 markers=35 elapsed=8min
+2026-12-17 00:43:04 MST espera hasta min 10 markers=35 elapsed=9min
+2026-12-17 00:44:04 MST espera hasta min 10 markers=35 elapsed=10min
+2026-12-17 00:44:04 MST loops: 2526 /home/hatch/.venv-kaggle/bin/python x-kaggle-vigilante.py;3360 bash x-repush-loop.sh; elapsed=10min
+2026-12-17 00:44:04 MST BARRIDO 3 inicio markers=35 elapsed=10min
+2026-12-17 00:45:50 MST BARRIDO 3 fin rc=0 markers=35 2026-12-17 00:44:10 ED2 ANTES {'wav': 894, 'bytes_wav': 975584980, 'markers': 35, 'part': 0, 'riff_wave': 894, 'espera_descarga': 0} candidatos 32;2026-12-17 00:45:50 ED2 DESPUES {'wav': 894, 'bytes_wav': 975584980, 'markers': 35, 'part': 0, 'riff_wave': 894, 'espera_descarga': 0};ED2_DONE; elapsed=12min
+2026-12-17 00:44:10 fernandocarrerar voicebox-y-cpu SKIP_marker_existe_no_duplicar
+2026-12-17 00:44:10 fernandocarrerar voicebox-y-cpu2 SKIP_marker_existe_no_duplicar
+2026-12-17 00:44:10 desintel voicebox-x-cpu SKIP_18wav_ya_en_destino_no_duplicar 18
+2026-12-17 00:44:10 desintel voicebox-x-tpu SKIP_18wav_ya_en_destino_no_duplicar 18
+2026-12-17 00:44:10 desintel voicebox-x-cpu2 SKIP_18wav_ya_en_destino_no_duplicar 18
+2026-12-17 00:44:10 eduardolicatero voicebox-x-cpu SKIP_18wav_ya_en_destino_no_duplicar 18
+2026-12-17 00:44:10 felipeoctavi0 voicebox-x-cpu SKIP_18wav_ya_en_destino_no_duplicar 18
+2026-12-17 00:44:10 felipeoctavi0 voicebox-x-tpu SKIP_18wav_ya_en_destino_no_duplicar 18
+2026-12-17 00:44:10 felipeoctavi0 voicebox-x-cpu2 SKIP_marker_existe_no_duplicar
+2026-12-17 00:44:10 eduardolicatero voicebox-x-tpu SKIP_18wav_ya_en_destino_no_duplicar 18
+2026-12-17 00:44:10 eduardolicatero voicebox-x-cpu2 SKIP_18wav_ya_en_destino_no_duplicar 18
+2026-12-17 00:44:10 descargaintelectual voicebox-x-cpu SKIP_18wav_ya_en_destino_no_duplicar 18
+2026-12-17 00:44:10 miguelmartinez119 voicebox-x-cpu SKIP_18wav_ya_en_destino_no_duplicar 18
+2026-12-17 00:44:10 miguelmartinez119 voicebox-x-tpu SKIP_18wav_ya_en_destino_no_duplicar 18
+2026-12-17 00:44:10 pabloalboreda voicebox-x-cpu SKIP_18wav_ya_en_destino_no_duplicar 18
+2026-12-17 00:44:10 pabloalboreda voicebox-x-tpu SKIP_18wav_ya_en_destino_no_duplicar 18
+2026-12-17 00:44:10 descargaintelectual voicebox-x-tpu SKIP_18wav_ya_en_destino_no_duplicar 18
+2026-12-17 00:44:10 descargaintelectual voicebox-x-cpu2 SKIP_18wav_ya_en_destino_no_duplicar 18
+2026-12-17 00:44:10 miguelmartinez119 voicebox-x-cpu2 SKIP_18wav_ya_en_destino_no_duplicar 18
+2026-12-17 00:44:10 descargaintelectual7 voicebox-x-cpu SKIP_18wav_ya_en_destino_no_duplicar 18
+2026-12-17 00:44:10 descargaintelectual7 voicebox-x-tpu SKIP_18wav_ya_en_destino_no_duplicar 18
+2026-12-17 00:44:10 pabloalboreda voicebox-x-cpu2 SKIP_18wav_ya_en_destino_no_duplicar 18
+2026-12-17 00:44:10 descargaintelectual7 voicebox-x-cpu2 SKIP_18wav_ya_en_destino_no_duplicar 18
+2026-12-17 00:45:43 fernandocarrerar voicebox-y-tpu SKIP_marker_existe_no_duplicar
+2026-12-17 00:45:51 MST loops: 2526 /home/hatch/.venv-kaggle/bin/python x-kaggle-vigilante.py;3360 bash x-repush-loop.sh; elapsed=12min
+2026-12-17 00:45:51 MST ED2_WATCH fin markers=35 elapsed=12min
