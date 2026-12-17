@@ -30,3 +30,7 @@ Baseline EF: wav894, X15R+13Q+0C, Y fernandocarrerar cpu/cpu2/tpu COMPLETE+gpu Q
 | descargaintelectual7 | — | — | — | — | EG1 ERROR_EXC; baseline EF 0s/21600, 0s/72000, GPU 6h+TPU 20h, 2026-12-19 |
 
 Siguiente paso cuando vuelva egress: `EG1_RESUME=1 timeout -k 15 1500 ~/.venv-kaggle/bin/python eg1-censo.py` (reutiliza los 10 ok, rehace 65). Cero cómputo locales Rubén, solo Kaggle API lectura, credenciales solo por ruta (`~/.kaggle/testing-accounts.json`, `~/.kaggle/kaggle.json`) nunca valores, nada en /tmp, sin push Kaggle ni git, sin cancelar nada (kmap intacto), sin duplicar loops vigilante/repush.
+
+## Actualización cierre proceso 02:00:03 MST
+
+Ronda 2 terminó igual: restantes_exc 65, `CENSO_EG1_DONE 1327.4 s`, script rc=0 (rc del script, censo parcial 10/75). `DIFF_VS_EF1` del script lista 58 entradas estado→ERROR_EXC y `DIFF_CUOTA_VS_EF1` valores→null en 7 cuentas: son artefacto del egress caído, no cambios reales; diff real en targets ok sigue 0. `WAV_DIFF_VS_EF1 0`.
