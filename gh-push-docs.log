@@ -1,0 +1,23 @@
+parent dea6e9591108284c65276804df3882a0cce5aad2
+inline gg-push-docs.log 738
+inline ESTADO-GH.md 5520
+inline gh0-probe.py 1356
+inline gh0-probe.log 462
+inline gh0-probe.json 460
+inline gh1-censo.py 1637
+inline gh1-censo.log 1449
+inline gh1-censo.json 5406
+inline gh2-download.py 1646
+inline gh2-download.log 1689
+inline gh2-download.json 4849
+inline gh3-verify.py 2397
+inline gh3-verify.log 406
+inline gh3-verify.json 690
+inline gh4-status.log 721
+inline gh4-status.json 582
+inline gh-lsremote.txt 57
+inline gh-push-docs.py 2843
+commit 01e5e519548f36d3ee8d2a7a7a75fe6fcd6d2001
+ref_updated 01e5e519548f36d3ee8d2a7a7a75fe6fcd6d2001
+ref_verified 01e5e519548f36d3ee8d2a7a7a75fe6fcd6d2001
+GH_PUSH_DONE 01e5e519548f36d3ee8d2a7a7a75fe6fcd6d2001

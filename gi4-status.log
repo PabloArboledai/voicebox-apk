@@ -1,0 +1,6 @@
+GI4 estado puntual desde logs + probe GI0 (1 lectura 18:59:08 UTC, 6.7s, Permission kernels.get denied; API responde pero deniega, 401/403 desde 15:48 UTC):
+tokens solo por ruta ~/.kaggle/: testing-accounts.json 600 idx0-6 kgat KGAT_ 37 chars 7/7 unicos, kaggle.json 600 principal fernandocarrerar; valores nunca impresos
+loops vigilante pid23508 CICLO 3 18:58:04 UTC, ultima linea 18:59:09 UTC; repush pid24942 REPUSH 3 19:02:11 UTC PUSH_DONE 28, ambos vivos 19:04 UTC sin duplicar
+sin DL nuevos desde desintel x-cpu 15:34:51 UTC; X efectivo 19R+8Q+1C descargado; kmap 7 ERROR solo lectura intacto
+git ls-remote OK: 01e5e519548f36d3ee8d2a7a7a75fe6fcd6d2001 refs/heads/main (gi-lsremote.txt, recibo docs GH verificado); HEAD local e53fc02fadede72bbd22d36587f6df78bdc8b7e4 bad object, docs GI por API GitHub
+GI4_DONE_LOG_EVIDENCE

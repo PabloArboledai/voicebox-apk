@@ -1,0 +1,18 @@
+{
+ "probe_gi0": {
+  "ts_utc": "2026-12-18T18:59:08.791281+00:00",
+  "target": "desintel/voicebox-x-cpu",
+  "lecturas": 1,
+  "ok": false,
+  "s": 6.7,
+  "error": "ValueError: Cannot access kernel 'desintel/voicebox-x-cpu' (Permission 'kernels.get' was denied). The most likely cause is a wrong kernel slug. The benchmark_task_slug returned by get_benchmark_leaderboard differs from the actual kernel slug \u2014 use the slug from the notebook URL (kaggle.com/code/owner/KERNEL-SLU"
+ },
+ "loops": {
+  "vigilante_pid": 23508,
+  "repush_pid": 24942,
+  "vivos_utc": "2026-12-18T19:04Z"
+ },
+ "lsremote": "01e5e519548f36d3ee8d2a7a7a75fe6fcd6d2001",
+ "wav": 894,
+ "x": "19R+8Q+1C"
+}
