@@ -1,0 +1,35 @@
+{
+ "probe_gt0_s": 40.1,
+ "probe_gt0_ts_utc": "2026-12-18T22:53:16Z",
+ "api": "kernels.get denied",
+ "gs": "gs-voicebox-20261218 vacio, sin ESTADO-GS (error runtime DB)",
+ "loops_muertos_verificado": "vigilante log 22:13:10 UTC, repush 22:11:52 UTC, ps vacio 22:54:31 UTC",
+ "loops_relanzados_setsids_unicos": {
+  "vigilante_pid": 78285,
+  "repush_pid": 78284,
+  "inicio_utc": "2026-12-18T22:54:32Z",
+  "ps": [
+   "root       78284  0.0  0.0   4340  3568 ?        Ss   22:54   0:00 bash /home/hatch/workspace/voicebox-apk/fc-repush-loop.sh",
+   "root       78285  0.0  0.1 535048 14756 ?        Ssl  22:54   0:00 python3 /home/hatch/workspace/voicebox-apk/fc-vigilante.py"
+  ]
+ },
+ "vigilante_tail": [
+  "2026-12-18 23:02:11 pabloalboreda voicebox-w-cpu2 1 49.3  the slug from the notebook URL (kaggle.com/code/owner/KERNEL-SLUG), not from the leaderboard. It can also occur if the notebook is private.",
+  "2026-12-18 23:02:15 eduardolicatero voicebox-w-cpu2 1 42.9  the slug from the notebook URL (kaggle.com/code/owner/KERNEL-SLUG), not from the leaderboard. It can also occur if the notebook is private.",
+  "2026-12-18 23:02:16 desintel voicebox-w-cpu2 1 43.7  the slug from the notebook URL (kaggle.com/code/owner/KERNEL-SLUG), not from the leaderboard. It can also occur if the notebook is private."
+ ],
+ "repush_tail": [
+  "felipeoctavi0 voicebox-x-gpu PUSH {'ok': False, 's': 28.1, 'error': 'HTTPError: 401 Client Error: Unauthorized for url: https://api.kaggle.com/v1/kernels.KernelsApiService/SaveKernel'}",
+  "descargaintelectual7 voicebox-x-gpu PUSH {'ok': False, 's': 26.2, 'error': 'HTTPError: 401 Client Error: Unauthorized for url: https://api.kaggle.com/v1/kernels.KernelsApiService/SaveKernel'}",
+  "desintel voicebox-x-gpu POST {'ok': False, 's': 32.5, 'error': 'HTTPError: 403 Client Error: Forbidden for url: https://api.kaggle.com/v1/kernels.KernelsApiService/GetKernelSessionStatus'}",
+  "descargaintelectual7 voicebox-x-gpu POST {'ok': False, 's': 28.1, 'error': 'HTTPError: 403 Client Error: Forbidden for url: https://api.kaggle.com/v1/kernels.KernelsApiService/GetKernelSessionStatus'}",
+  "felipeoctavi0 voicebox-x-gpu POST {'ok': False, 's': 29.0, 'error': 'HTTPError: 403 Client Error: Forbidden for url: https://api.kaggle.com/v1/kernels.KernelsApiService/GetKernelSessionStatus'}",
+  "PUSH_DONE 28"
+ ],
+ "lsremote_main": "5f94f398b6ba74d26c1acd9d301b4e48766bf2fa",
+ "docs_gr": "5f94f398b6ba74d26c1acd9d301b4e48766bf2fa",
+ "wav": 894,
+ "x": "19R+8Q+1C",
+ "complete_pendientes": 0,
+ "kmap": "7 ERROR solo lectura"
+}
