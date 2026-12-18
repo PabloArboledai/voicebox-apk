@@ -1,0 +1,7 @@
+GD4 no ejecutado por SDK: API Kaggle 401/403 en las 7 cuentas testing desde REPUSH 6 2026-12-18T15:48:12Z (SaveKernel 401, GetKernelSessionStatus 403) y vigilante CICLO 5 15:49:55 UTC rc=1 en todas; relanzados loops 16:01 UTC repiten 401/403. Estado puntual desde logs propios, sin martillar la API:
+miguelmartinez119 voicebox-x-cpu2 RUNNING (DL 14:45:08 UTC, REPUSH 4 PUSH 15:04:49Z, censo GD1 RUNNING)
+descargaintelectual7 voicebox-x-tpu RUNNING (DL 14:45:21 UTC, REPUSH 4 PUSH, censo GD1 RUNNING)
+descargaintelectual voicebox-x-cpu2 QUEUED (DL 15:10:08 UTC, REPUSH 5 PUSH 15:26:19Z, censo GD1 QUEUED)
+desintel voicebox-x-cpu COMPLETE descargado marker (DL 15:34:51 UTC CICLO 4, sha 12/12; relanzamiento bloqueado por 401 en REPUSH 6)
+eduardolicatero voicebox-x-cpu RUNNING (relevo GC COMPLETE descargado, REPUSH 2 PUSH, censo GD1 RUNNING)
+GD4_DONE_LOG_EVIDENCE

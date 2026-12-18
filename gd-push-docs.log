@@ -1,0 +1,15 @@
+parent 683b1666f369ae9024ff28a47dd53b1bd3100ece
+blob ESTADO-GD.md 6178
+blob gd1-censo.py 7666
+blob gd1-censo.log 1222
+blob gd1-censo.json 10459
+blob gd1b-merge.py 3712
+blob gd2-download.py 1725
+blob gd2-download.log 1507
+blob gd2-download.json 4283
+blob gd3-verify.py 2380
+blob gd3-verify.log 406
+blob gd3-verify.json 690
+retry POST /git/blobs 0 RemoteDisconnected
+retry POST /git/blobs 1 RemoteDisconnected
+retry POST /git/blobs 2 HTTPError

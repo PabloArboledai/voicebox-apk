@@ -1,0 +1,10 @@
+{
+ "loops": {
+  "vigilante_pid": 20287,
+  "repush_pid": 20290,
+  "vivos": true
+ },
+ "x_efectivo": "19R+8Q+1C",
+ "api": "401/403 + probe timeout180",
+ "dl_nuevos_ge": 0
+}

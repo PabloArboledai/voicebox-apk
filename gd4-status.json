@@ -1,0 +1,8 @@
+{
+ "miguelmartinez119/voicebox-x-cpu2": "RUNNING",
+ "descargaintelectual7/voicebox-x-tpu": "RUNNING",
+ "descargaintelectual/voicebox-x-cpu2": "QUEUED",
+ "desintel/voicebox-x-cpu": "COMPLETE_DESCARGADO_MARKER",
+ "eduardolicatero/voicebox-x-cpu": "RUNNING",
+ "_nota": "evidencia de logs GD, SDK no ejecutado por API Kaggle 401/403 desde 15:48 UTC"
+}

@@ -1,0 +1,4 @@
+GE4 estado puntual desde logs, sin SDK (probe GE0 timeout 180s; API 401/403 desde 15:48 UTC):
+loops vigilante pid20287 CICLO 2 16:45:52 UTC rc=1, repush pid20290 PUSH_DONE 28 con 401/403, ambos vivos
+sin DL nuevos desde desintel x-cpu 15:34:51 UTC; X efectivo 19R+8Q+1C descargado
+GE4_DONE_LOG_EVIDENCE

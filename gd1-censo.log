@@ -1,0 +1,14 @@
+cuenta 0 TIMEOUT900 killed
+cuenta 0 TIMEOUT600 reintento, sin datos
+GD1 ts=2026-12-18T15:41:41.327519+00:00 dur=1500.3s targets=65 ok=65
+RESUMEN {"w": {"COMPLETE": 18, "QUEUED": 6}, "x": {"RUNNING": 17, "QUEUED": 7}, "y": {"COMPLETE": 3, "QUEUED": 1}, "kmap": {"ERROR": 6}, "quota_ok": 7}
+WAV {"count": 894, "bytes": 975584980, "riff": 894, "markers": 35, "espera": ["desintel-voicebox-x-cpu"], "part": 0, "zero": 0}
+DIFF_vs_gc1 ["descargaintelectual voicebox-x-cpu2 RUNNING -> QUEUED", "eduardolicatero voicebox-x-cpu COMPLETE -> RUNNING", "eduardolicatero voicebox-x-cpu2 COMPLETE -> RUNNING"]
+descargaintelectual quota_ok True gpu_used 0s tpu_used 0s refresh 2026-12-19T00:00:00.000Z
+felipeoctavi0 quota_ok True gpu_used 0s tpu_used 0s refresh 2026-12-19T00:00:00.000Z
+eduardolicatero quota_ok True gpu_used 0s tpu_used 0s refresh 2026-12-19T00:00:00.000Z
+miguelmartinez119 quota_ok True gpu_used 0s tpu_used 0s refresh 2026-12-19T00:00:00.000Z
+pabloalboreda quota_ok True gpu_used 0s tpu_used 0s refresh 2026-12-19T00:00:00.000Z
+descargaintelectual7 quota_ok True gpu_used 0s tpu_used 0s refresh 2026-12-19T00:00:00.000Z
+fernandocarrerar quota_ok True gpu_used 0s tpu_used 0s refresh 2026-12-19T00:00:00.000Z
+GD1_DONE
