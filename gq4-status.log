@@ -1,0 +1,6 @@
+GQ4 estado puntual desde logs + probe GQ0 (1 lectura 21:50:46 UTC, 30.7s, Permission kernels.get denied; API responde pero deniega, 401/403 desde 15:48 UTC):
+sin permiso: no censo 75 SDK ni relanzamiento desintel x-cpu (regla relevo GP); no se martilla
+loops vigilante pid7767 CICLO 6 21:43:26 UTC; repush pid10278 REPUSH 5 21:50:27 UTC PUSH_DONE 28 (401 SaveKernel / 403 GetKernelSessionStatus), ambos vivos unicos 21:52 UTC sin duplicar
+sin DL nuevos desde desintel x-cpu 15:34:51 UTC; X efectivo 19R+8Q+1C descargado sha12/12; 0 COMPLETE pendientes; kmap 7 ERROR solo lectura intacto
+git ls-remote OK: 71c05ca00fc3473691326cdd8062c7892d2618c9 refs/heads/main (gq-lsremote.txt, recibo docs GP verificado); HEAD local bad object, docs GQ por API GitHub
+GQ4_DONE_LOG_EVIDENCE

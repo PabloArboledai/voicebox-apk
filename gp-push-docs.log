@@ -1,0 +1,23 @@
+parent cdd845b9d7846a3b2ed1fa6470798c7899eef303
+inline go-push-docs.log 737
+inline ESTADO-GP.md 5554
+inline gp0-probe.py 1356
+inline gp0-probe.log 462
+inline gp0-probe.json 460
+inline gp1-censo.py 2529
+inline gp1-censo.log 1450
+inline gp1-censo.json 5625
+inline gp2-download.py 1646
+inline gp2-download.log 1689
+inline gp2-download.json 4849
+inline gp3-verify.py 2397
+inline gp3-verify.log 406
+inline gp3-verify.json 690
+inline gp4-status.log 805
+inline gp4-status.json 293
+inline gp-lsremote.txt 57
+inline gp-push-docs.py 2862
+commit 71c05ca00fc3473691326cdd8062c7892d2618c9
+ref_updated 71c05ca00fc3473691326cdd8062c7892d2618c9
+ref_verified 71c05ca00fc3473691326cdd8062c7892d2618c9
+GP_PUSH_DONE 71c05ca00fc3473691326cdd8062c7892d2618c9
