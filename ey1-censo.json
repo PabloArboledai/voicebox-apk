@@ -1,0 +1,709 @@
+{
+  "ts_utc": "2026-12-18T02:51:08.682946+00:00",
+  "duracion_s": 128.8,
+  "targets": 75,
+  "ok": 75,
+  "cuentas": [
+    {
+      "cuenta": "desintel",
+      "quota": {
+        "ok": true,
+        "s": 33.8,
+        "data": {
+          "quotaRefreshTime": "2026-12-19T00:00:00.000Z",
+          "gpuQuota": {
+            "timeUsed": "0s",
+            "timeReserved": "0s",
+            "totalTimeAllowed": "21600s",
+            "minimumTimeAllowed": "21600s",
+            "hasEverRun": true
+          },
+          "tpuQuota": {
+            "timeUsed": "0s",
+            "timeReserved": "0s",
+            "totalTimeAllowed": "72000s",
+            "minimumTimeAllowed": "72000s"
+          }
+        }
+      },
+      "kernels_w": {
+        "voicebox-w-cpu": {
+          "ok": true,
+          "s": 31.8,
+          "data": {
+            "status": "COMPLETE"
+          }
+        },
+        "voicebox-w-cpu2": {
+          "ok": true,
+          "s": 32.3,
+          "data": {
+            "status": "COMPLETE"
+          }
+        },
+        "voicebox-w-gpu": {
+          "ok": true,
+          "s": 57.6,
+          "data": {}
+        },
+        "voicebox-w-tpu": {
+          "ok": true,
+          "s": 57.6,
+          "data": {
+            "status": "COMPLETE"
+          }
+        }
+      },
+      "kernels_x": {
+        "voicebox-x-cpu": {
+          "ok": true,
+          "s": 43.5,
+          "data": {
+            "status": "RUNNING"
+          }
+        },
+        "voicebox-x-cpu2": {
+          "ok": true,
+          "s": 43.0,
+          "data": {
+            "status": "RUNNING"
+          }
+        },
+        "voicebox-x-gpu": {
+          "ok": true,
+          "s": 39.8,
+          "data": {}
+        },
+        "voicebox-x-tpu": {
+          "ok": true,
+          "s": 44.9,
+          "data": {
+            "status": "RUNNING"
+          }
+        }
+      },
+      "kmap_solo_lectura": {
+        "ok": true,
+        "s": 42.7,
+        "data": {
+          "status": "ERROR"
+        }
+      }
+    },
+    {
+      "cuenta": "descargaintelectual",
+      "quota": {
+        "ok": true,
+        "s": 57.6,
+        "data": {
+          "quotaRefreshTime": "2026-12-19T00:00:00.000Z",
+          "gpuQuota": {
+            "timeUsed": "0s",
+            "timeReserved": "0s",
+            "totalTimeAllowed": "21600s",
+            "minimumTimeAllowed": "21600s",
+            "hasEverRun": true
+          },
+          "tpuQuota": {
+            "timeUsed": "0s",
+            "timeReserved": "0s",
+            "totalTimeAllowed": "72000s",
+            "minimumTimeAllowed": "72000s"
+          }
+        }
+      },
+      "kernels_w": {
+        "voicebox-w-cpu": {
+          "ok": true,
+          "s": 44.6,
+          "data": {
+            "status": "COMPLETE"
+          }
+        },
+        "voicebox-w-cpu2": {
+          "ok": true,
+          "s": 56.2,
+          "data": {
+            "status": "COMPLETE"
+          }
+        },
+        "voicebox-w-gpu": {
+          "ok": true,
+          "s": 41.3,
+          "data": {}
+        },
+        "voicebox-w-tpu": {
+          "ok": true,
+          "s": 32.9,
+          "data": {
+            "status": "COMPLETE"
+          }
+        }
+      },
+      "kernels_x": {
+        "voicebox-x-cpu": {
+          "ok": true,
+          "s": 52.7,
+          "data": {
+            "status": "RUNNING"
+          }
+        },
+        "voicebox-x-cpu2": {
+          "ok": true,
+          "s": 56.2,
+          "data": {
+            "status": "RUNNING"
+          }
+        },
+        "voicebox-x-gpu": {
+          "ok": true,
+          "s": 61.5,
+          "data": {}
+        },
+        "voicebox-x-tpu": {
+          "ok": true,
+          "s": 44.6,
+          "data": {
+            "status": "RUNNING"
+          }
+        }
+      },
+      "kmap_solo_lectura": {
+        "ok": true,
+        "s": 54.4,
+        "data": {
+          "status": "ERROR"
+        }
+      }
+    },
+    {
+      "cuenta": "felipeoctavi0",
+      "quota": {
+        "ok": true,
+        "s": 51.0,
+        "data": {
+          "quotaRefreshTime": "2026-12-19T00:00:00.000Z",
+          "gpuQuota": {
+            "timeUsed": "0s",
+            "timeReserved": "0s",
+            "totalTimeAllowed": "21600s",
+            "minimumTimeAllowed": "21600s",
+            "hasEverRun": true
+          },
+          "tpuQuota": {
+            "timeUsed": "0s",
+            "timeReserved": "0s",
+            "totalTimeAllowed": "72000s",
+            "minimumTimeAllowed": "72000s"
+          }
+        }
+      },
+      "kernels_w": {
+        "voicebox-w-cpu": {
+          "ok": true,
+          "s": 47.6,
+          "data": {
+            "status": "COMPLETE"
+          }
+        },
+        "voicebox-w-cpu2": {
+          "ok": true,
+          "s": 62.1,
+          "data": {
+            "status": "COMPLETE"
+          }
+        },
+        "voicebox-w-gpu": {
+          "ok": true,
+          "s": 53.0,
+          "data": {}
+        },
+        "voicebox-w-tpu": {
+          "ok": true,
+          "s": 56.2,
+          "data": {
+            "status": "COMPLETE"
+          }
+        }
+      },
+      "kernels_x": {
+        "voicebox-x-cpu": {
+          "ok": true,
+          "s": 44.0,
+          "data": {
+            "status": "RUNNING"
+          }
+        },
+        "voicebox-x-cpu2": {
+          "ok": true,
+          "s": 42.6,
+          "data": {
+            "status": "RUNNING"
+          }
+        },
+        "voicebox-x-gpu": {
+          "ok": true,
+          "s": 42.9,
+          "data": {}
+        },
+        "voicebox-x-tpu": {
+          "ok": true,
+          "s": 43.1,
+          "data": {
+            "status": "RUNNING"
+          }
+        }
+      },
+      "kmap_solo_lectura": {
+        "ok": true,
+        "s": 39.1,
+        "data": {
+          "status": "ERROR"
+        }
+      }
+    },
+    {
+      "cuenta": "eduardolicatero",
+      "quota": {
+        "ok": true,
+        "s": 40.7,
+        "data": {
+          "quotaRefreshTime": "2026-12-19T00:00:00.000Z",
+          "gpuQuota": {
+            "timeUsed": "0s",
+            "timeReserved": "0s",
+            "totalTimeAllowed": "21600s",
+            "minimumTimeAllowed": "21600s",
+            "hasEverRun": true
+          },
+          "tpuQuota": {
+            "timeUsed": "0s",
+            "timeReserved": "0s",
+            "totalTimeAllowed": "72000s",
+            "minimumTimeAllowed": "72000s"
+          }
+        }
+      },
+      "kernels_w": {
+        "voicebox-w-cpu": {
+          "ok": true,
+          "s": 41.5,
+          "data": {
+            "status": "COMPLETE"
+          }
+        },
+        "voicebox-w-cpu2": {
+          "ok": true,
+          "s": 40.1,
+          "data": {
+            "status": "COMPLETE"
+          }
+        },
+        "voicebox-w-gpu": {
+          "ok": true,
+          "s": 37.4,
+          "data": {}
+        },
+        "voicebox-w-tpu": {
+          "ok": true,
+          "s": 40.4,
+          "data": {
+            "status": "COMPLETE"
+          }
+        }
+      },
+      "kernels_x": {
+        "voicebox-x-cpu": {
+          "ok": true,
+          "s": 44.5,
+          "data": {
+            "status": "RUNNING"
+          }
+        },
+        "voicebox-x-cpu2": {
+          "ok": true,
+          "s": 38.7,
+          "data": {
+            "status": "RUNNING"
+          }
+        },
+        "voicebox-x-gpu": {
+          "ok": true,
+          "s": 45.2,
+          "data": {}
+        },
+        "voicebox-x-tpu": {
+          "ok": true,
+          "s": 45.3,
+          "data": {
+            "status": "RUNNING"
+          }
+        }
+      },
+      "kmap_solo_lectura": {
+        "ok": true,
+        "s": 37.5,
+        "data": {
+          "status": "ERROR"
+        }
+      }
+    },
+    {
+      "cuenta": "miguelmartinez119",
+      "quota": {
+        "ok": true,
+        "s": 44.2,
+        "data": {
+          "quotaRefreshTime": "2026-12-19T00:00:00.000Z",
+          "gpuQuota": {
+            "timeUsed": "0s",
+            "timeReserved": "0s",
+            "totalTimeAllowed": "21600s",
+            "minimumTimeAllowed": "21600s",
+            "hasEverRun": true
+          },
+          "tpuQuota": {
+            "timeUsed": "0s",
+            "timeReserved": "0s",
+            "totalTimeAllowed": "72000s",
+            "minimumTimeAllowed": "72000s"
+          }
+        }
+      },
+      "kernels_w": {
+        "voicebox-w-cpu": {
+          "ok": true,
+          "s": 43.1,
+          "data": {
+            "status": "COMPLETE"
+          }
+        },
+        "voicebox-w-cpu2": {
+          "ok": true,
+          "s": 40.8,
+          "data": {
+            "status": "COMPLETE"
+          }
+        },
+        "voicebox-w-gpu": {
+          "ok": true,
+          "s": 43.5,
+          "data": {}
+        },
+        "voicebox-w-tpu": {
+          "ok": true,
+          "s": 39.9,
+          "data": {
+            "status": "COMPLETE"
+          }
+        }
+      },
+      "kernels_x": {
+        "voicebox-x-cpu": {
+          "ok": true,
+          "s": 42.3,
+          "data": {
+            "status": "RUNNING"
+          }
+        },
+        "voicebox-x-cpu2": {
+          "ok": true,
+          "s": 41.0,
+          "data": {
+            "status": "RUNNING"
+          }
+        },
+        "voicebox-x-gpu": {
+          "ok": true,
+          "s": 45.7,
+          "data": {}
+        },
+        "voicebox-x-tpu": {
+          "ok": true,
+          "s": 42.3,
+          "data": {
+            "status": "COMPLETE"
+          }
+        }
+      },
+      "kmap_solo_lectura": {
+        "ok": true,
+        "s": 43.3,
+        "data": {
+          "status": "ERROR"
+        }
+      }
+    },
+    {
+      "cuenta": "pabloalboreda",
+      "quota": {
+        "ok": true,
+        "s": 41.2,
+        "data": {
+          "quotaRefreshTime": "2026-12-19T00:00:00.000Z",
+          "gpuQuota": {
+            "timeUsed": "0s",
+            "timeReserved": "0s",
+            "totalTimeAllowed": "21600s",
+            "minimumTimeAllowed": "21600s",
+            "hasEverRun": true
+          },
+          "tpuQuota": {
+            "timeUsed": "0s",
+            "timeReserved": "0s",
+            "totalTimeAllowed": "72000s",
+            "minimumTimeAllowed": "72000s"
+          }
+        }
+      },
+      "kernels_w": {
+        "voicebox-w-cpu": {
+          "ok": true,
+          "s": 41.4,
+          "data": {
+            "status": "COMPLETE"
+          }
+        },
+        "voicebox-w-cpu2": {
+          "ok": true,
+          "s": 41.4,
+          "data": {
+            "status": "COMPLETE"
+          }
+        },
+        "voicebox-w-gpu": {
+          "ok": true,
+          "s": 40.6,
+          "data": {}
+        },
+        "voicebox-w-tpu": {
+          "ok": true,
+          "s": 41.8,
+          "data": {
+            "status": "COMPLETE"
+          }
+        }
+      },
+      "kernels_x": {
+        "voicebox-x-cpu": {
+          "ok": true,
+          "s": 38.2,
+          "data": {
+            "status": "RUNNING"
+          }
+        },
+        "voicebox-x-cpu2": {
+          "ok": true,
+          "s": 37.6,
+          "data": {
+            "status": "RUNNING"
+          }
+        },
+        "voicebox-x-gpu": {
+          "ok": true,
+          "s": 37.0,
+          "data": {}
+        },
+        "voicebox-x-tpu": {
+          "ok": true,
+          "s": 37.7,
+          "data": {
+            "status": "RUNNING"
+          }
+        }
+      },
+      "kmap_solo_lectura": {
+        "ok": true,
+        "s": 38.5,
+        "data": {
+          "status": "ERROR"
+        }
+      }
+    },
+    {
+      "cuenta": "descargaintelectual7",
+      "quota": {
+        "ok": true,
+        "s": 38.0,
+        "data": {
+          "quotaRefreshTime": "2026-12-19T00:00:00.000Z",
+          "gpuQuota": {
+            "timeUsed": "0s",
+            "timeReserved": "0s",
+            "totalTimeAllowed": "21600s",
+            "minimumTimeAllowed": "21600s",
+            "hasEverRun": true
+          },
+          "tpuQuota": {
+            "timeUsed": "0s",
+            "timeReserved": "0s",
+            "totalTimeAllowed": "72000s",
+            "minimumTimeAllowed": "72000s"
+          }
+        }
+      },
+      "kernels_w": {
+        "voicebox-w-cpu": {
+          "ok": true,
+          "s": 34.6,
+          "data": {
+            "status": "COMPLETE"
+          }
+        },
+        "voicebox-w-cpu2": {
+          "ok": true,
+          "s": 34.4,
+          "data": {
+            "status": "COMPLETE"
+          }
+        },
+        "voicebox-w-gpu": {
+          "ok": true,
+          "s": 33.5,
+          "data": {}
+        },
+        "voicebox-w-tpu": {
+          "ok": true,
+          "s": 30.2,
+          "data": {
+            "status": "COMPLETE"
+          }
+        }
+      },
+      "kernels_x": {
+        "voicebox-x-cpu": {
+          "ok": true,
+          "s": 29.9,
+          "data": {
+            "status": "COMPLETE"
+          }
+        },
+        "voicebox-x-cpu2": {
+          "ok": true,
+          "s": 28.3,
+          "data": {
+            "status": "RUNNING"
+          }
+        },
+        "voicebox-x-gpu": {
+          "ok": true,
+          "s": 29.3,
+          "data": {}
+        },
+        "voicebox-x-tpu": {
+          "ok": true,
+          "s": 29.3,
+          "data": {
+            "status": "RUNNING"
+          }
+        }
+      },
+      "kmap_solo_lectura": {
+        "ok": true,
+        "s": 28.8,
+        "data": {
+          "status": "ERROR"
+        }
+      }
+    }
+  ],
+  "principal": {
+    "cuenta": "fernandocarrerar",
+    "quota": {
+      "ok": true,
+      "s": 27.7,
+      "data": {
+        "quotaRefreshTime": "2026-12-19T00:00:00.000Z",
+        "gpuQuota": {
+          "timeUsed": "0s",
+          "timeReserved": "0s",
+          "totalTimeAllowed": "21600s",
+          "minimumTimeAllowed": "21600s",
+          "hasEverRun": true
+        },
+        "tpuQuota": {
+          "timeUsed": "0s",
+          "timeReserved": "0s",
+          "totalTimeAllowed": "72000s",
+          "minimumTimeAllowed": "72000s"
+        }
+      }
+    },
+    "kernels_y": {
+      "voicebox-y-cpu": {
+        "ok": true,
+        "s": 28.9,
+        "data": {
+          "status": "COMPLETE"
+        }
+      },
+      "voicebox-y-cpu2": {
+        "ok": true,
+        "s": 24.9,
+        "data": {
+          "status": "COMPLETE"
+        }
+      },
+      "voicebox-y-gpu": {
+        "ok": true,
+        "s": 24.2,
+        "data": {}
+      },
+      "voicebox-y-tpu": {
+        "ok": true,
+        "s": 23.3,
+        "data": {
+          "status": "COMPLETE"
+        }
+      }
+    }
+  },
+  "resumen": {
+    "w": {
+      "COMPLETE": 21,
+      "QUEUED": 7
+    },
+    "x": {
+      "RUNNING": 19,
+      "QUEUED": 7,
+      "COMPLETE": 2
+    },
+    "y": {
+      "COMPLETE": 3,
+      "QUEUED": 1
+    },
+    "kmap": {
+      "ERROR": 7
+    },
+    "quota_ok": 8
+  },
+  "wav": {
+    "count": 894,
+    "bytes": 975584980,
+    "riff": 894,
+    "espera": [
+      "descargaintelectual7-voicebox-x-cpu"
+    ],
+    "part": 0
+  },
+  "diff_vs_ex1": [
+    [
+      "desintel",
+      "voicebox-x-cpu2",
+      "COMPLETE",
+      "RUNNING"
+    ],
+    [
+      "miguelmartinez119",
+      "voicebox-x-tpu",
+      "RUNNING",
+      "COMPLETE"
+    ],
+    [
+      "descargaintelectual7",
+      "voicebox-x-cpu",
+      "RUNNING",
+      "COMPLETE"
+    ]
+  ]
+}
