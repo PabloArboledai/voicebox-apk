@@ -1,0 +1,6 @@
+GO4 estado puntual desde logs + probe GO0 (1 lectura 20:56:40 UTC, 43.9s, Permission kernels.get denied; API responde pero deniega, 401/403 desde 15:48 UTC):
+sin permiso: no censo 75 SDK ni relanzamiento desintel x-cpu (regla relevo GN); no se martilla
+loops vigilante pid7767 CICLO 3 21:04:06 UTC; repush pid10278 REPUSH 2 20:47:56 UTC PUSH_DONE 28 (401 SaveKernel / 403 GetKernelSessionStatus), ambos vivos unicos 21:07 UTC sin duplicar
+sin DL nuevos desde desintel x-cpu 15:34:51 UTC; X efectivo 19R+8Q+1C descargado sha12/12; 0 COMPLETE pendientes; kmap 7 ERROR solo lectura intacto
+git ls-remote OK: 3bf23fa4f7d3b64db062e112a75301ea97d01bc4 refs/heads/main (go-lsremote.txt, recibo docs GN verificado); HEAD local bad object, docs GO por API GitHub
+GO4_DONE_LOG_EVIDENCE
