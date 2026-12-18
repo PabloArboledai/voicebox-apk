@@ -1,0 +1,11 @@
+{
+  "pabloalboreda/voicebox-x-tpu": {
+    "status": "COMPLETE"
+  },
+  "felipeoctavi0/voicebox-x-cpu": {
+    "status": "RUNNING"
+  },
+  "desintel/voicebox-x-cpu2": {
+    "status": "RUNNING"
+  }
+}
