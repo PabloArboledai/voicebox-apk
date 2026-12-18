@@ -1,0 +1,39 @@
+#!/usr/bin/env python3
+"""GR3 sha256 contra manifest-x.json, 4 COMPLETE ventana GD + totales wav."""
+import hashlib, json
+from pathlib import Path
+BASE = Path.home() / "workspace/voicebox-apk"
+OUT = Path.home() / "workspace/gr-voicebox-20261218"
+AUDIO = BASE / "audios/continuo-kaggle"
+TARGETS = ["miguelmartinez119-voicebox-x-cpu2", "descargaintelectual7-voicebox-x-tpu",
+           "descargaintelectual-voicebox-x-cpu2", "desintel-voicebox-x-cpu"]
+results = {}
+for name in TARGETS:
+    d = AUDIO / name
+    manifest = json.loads((d / "manifest-x.json").read_text())
+    entries = manifest if isinstance(manifest, list) else manifest.get("jobs", manifest.get("files", manifest))
+    ok = total = 0; bad = []
+    items = entries.items() if isinstance(entries, dict) else (
+        (e.get("file") or e.get("name") or e.get("path"), e) for e in entries)
+    for fname, meta in items:
+        if not fname: continue
+        sha = meta.get("sha256") or meta.get("sha") if isinstance(meta, dict) else meta
+        if not sha: continue
+        total += 1
+        if not Path(fname).suffix: fname = fname + ".wav"
+        p = d / Path(fname).name
+        if p.exists() and hashlib.sha256(p.read_bytes()).hexdigest() == sha: ok += 1
+        else: bad.append(Path(fname).name)
+    wav = len(list(d.glob("*.wav"))); marker = (d / ".descargado").exists()
+    print(name, ok, "/", total, "marker", marker, "wav", wav, "bad", bad)
+    results[name] = {"sha_ok": ok, "sha_total": total, "marker": marker, "wav": wav, "bad": bad}
+wavs = sorted(AUDIO.glob("*/*.wav"))
+totals = {"wav": len(wavs), "bytes": sum(w.stat().st_size for w in wavs),
+          "riff": sum(1 for w in wavs if open(w, "rb").read(12)[8:12] == b"WAVE"),
+          "markers": len(list(AUDIO.glob("*/.descargado"))),
+          "espera": sorted(p.parent.name for p in AUDIO.glob("*/.espera-descarga")),
+          "part": len(list(AUDIO.glob("*/*.part"))),
+          "zero": sum(1 for w in wavs if w.stat().st_size == 0)}
+print("TOTAL", json.dumps(totals))
+(OUT / "gr3-verify.json").write_text(json.dumps({"targets": results, "totals": totals}, indent=1))
+print("GR3_DONE")
