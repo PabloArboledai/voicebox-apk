@@ -1,0 +1,23 @@
+parent 01e5e519548f36d3ee8d2a7a7a75fe6fcd6d2001
+inline gh-push-docs.log 737
+inline ESTADO-GI.md 5887
+inline gi0-probe.py 1356
+inline gi0-probe.log 461
+inline gi0-probe.json 459
+inline gi1-censo.py 1945
+inline gi1-censo.log 1448
+inline gi1-censo.json 5579
+inline gi2-download.py 1646
+inline gi2-download.log 1689
+inline gi2-download.json 4849
+inline gi3-verify.py 2397
+inline gi3-verify.log 406
+inline gi3-verify.json 690
+inline gi4-status.log 829
+inline gi4-status.json 673
+inline gi-lsremote.txt 57
+inline gi-push-docs.py 2859
+commit d3784fbc8f92dd195bcb21b50edd7ff6aa09b1d4
+ref_updated d3784fbc8f92dd195bcb21b50edd7ff6aa09b1d4
+ref_verified d3784fbc8f92dd195bcb21b50edd7ff6aa09b1d4
+GI_PUSH_DONE d3784fbc8f92dd195bcb21b50edd7ff6aa09b1d4
