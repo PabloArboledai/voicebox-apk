@@ -1,0 +1,8 @@
+{
+  "miguelmartinez119/voicebox-x-tpu": {
+    "status": "RUNNING"
+  },
+  "desintel/voicebox-x-cpu": {
+    "status": "COMPLETE"
+  }
+}
