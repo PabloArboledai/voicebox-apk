@@ -1,0 +1,4 @@
+{'cuenta': 'felipeoctavi0', 'slug': 'voicebox-x-cpu2', 'status': 'RUNNING', 's': 16.9}
+{'cuenta': 'pabloalboreda', 'slug': 'voicebox-x-cpu', 'status': 'QUEUED', 's': 15.1}
+{'cuenta': 'pabloalboreda', 'slug': 'voicebox-x-tpu', 'status': 'QUEUED', 's': 15.8}
+FI4_DONE

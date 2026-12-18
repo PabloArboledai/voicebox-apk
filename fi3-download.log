@@ -1,0 +1,4 @@
+2026-12-18 05:48:54 FI3 ANTES {'wav': 894, 'bytes_wav': 975584980, 'markers': 35, 'part': 0, 'riff_wave': 894, 'espera_descarga': 2} sha_destino (1, 11)
+2026-12-18 05:50:03 pabloalboreda voicebox-x-tpu DL {'intento': 1, 'dl_rc': 0, 'dl_s': 69.6, 'n_files': 27, 'n_wav': 18, 'riff_wave': 18, 'bytes_wav': 16129820, 'manifest_sha_ok': 12, 'manifest_sha_bad': 0, 'bad_names': [], 'dl_out_tail': '/s]\n\n  0%|          | 0.00/744k [00:00<?, ?B/s]\n100%|██████████| 744k/744k [00:00<00:00, 1.60MB/s]\n100%|██████████| 744k/744k [00:00<00:00, 1.60MB/s]\n\n  0%|          | 0.00/1.02M [00:00<?, ?B/s]\n 98%|█████████▊| 1.00M/1.02M [00:00<00:00, 1.97MB/s]\n100%|██████████| 1.02M/1.02M [00:00<00:00, 2.02MB/s]'}
+2026-12-18 05:50:08 FI3 MOVIDO_Y_MARKER_ESCRITO_TRAS_RIFF_SHA256 {'wav': 894, 'bytes_wav': 975584980, 'markers': 36, 'part': 0, 'riff_wave': 894, 'espera_descarga': 2}
+FI3_DONE

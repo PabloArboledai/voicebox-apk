@@ -1,0 +1,76 @@
+{
+  "ts_inicio": "2026-12-18 05:48:49",
+  "antes": {
+    "wav": 894,
+    "bytes_wav": 975584980,
+    "markers": 35,
+    "part": 0,
+    "riff_wave": 894,
+    "espera_descarga": 2
+  },
+  "destino_sha_antes": [
+    1,
+    11
+  ],
+  "intentos": [
+    {
+      "intento": 1,
+      "dl_rc": 0,
+      "dl_s": 69.6,
+      "n_files": 27,
+      "n_wav": 18,
+      "riff_wave": 18,
+      "bytes_wav": 16129820,
+      "manifest_sha_ok": 12,
+      "manifest_sha_bad": 0,
+      "bad_names": [],
+      "dl_out_tail": "/s]\n\n  0%|          | 0.00/744k [00:00<?, ?B/s]\n100%|██████████| 744k/744k [00:00<00:00, 1.60MB/s]\n100%|██████████| 744k/744k [00:00<00:00, 1.60MB/s]\n\n  0%|          | 0.00/1.02M [00:00<?, ?B/s]\n 98%|█████████▊| 1.00M/1.02M [00:00<00:00, 1.97MB/s]\n100%|██████████| 1.02M/1.02M [00:00<00:00, 2.02MB/s]"
+    }
+  ],
+  "final": {
+    "manifest_sha_ok": 12,
+    "manifest_sha_bad": 0,
+    "bad_names": [],
+    "files": [
+      ".espera-descarga",
+      ".ultimo-push",
+      "evidence-x.json",
+      "manifest-x.json",
+      "ref-bilingirl_chika_ja.opus",
+      "ref-bilingirl_chika_ja.wav",
+      "ref-catalina_chile_studio.opus",
+      "ref-catalina_chile_studio.wav",
+      "ref-edteam.opus",
+      "ref-edteam.wav",
+      "ref-johanna_de.opus",
+      "ref-johanna_de.wav",
+      "ref-rodrigo_tech_master.opus",
+      "ref-rodrigo_tech_master.wav",
+      "ref-scilabus_fr.opus",
+      "ref-scilabus_fr.wav",
+      "voicebox-x-tpu.log",
+      "x-tpu-x-motivadora-bilingirl_chika_ja.wav",
+      "x-tpu-x-motivadora-catalina_chile_studio.wav",
+      "x-tpu-x-motivadora-edteam.wav",
+      "x-tpu-x-motivadora-johanna_de.wav",
+      "x-tpu-x-motivadora-rodrigo_tech_master.wav",
+      "x-tpu-x-motivadora-scilabus_fr.wav",
+      "x-tpu-x-resumen-bilingirl_chika_ja.wav",
+      "x-tpu-x-resumen-catalina_chile_studio.wav",
+      "x-tpu-x-resumen-edteam.wav",
+      "x-tpu-x-resumen-johanna_de.wav",
+      "x-tpu-x-resumen-rodrigo_tech_master.wav",
+      "x-tpu-x-resumen-scilabus_fr.wav"
+    ]
+  },
+  "accion": "MOVIDO_Y_MARKER_ESCRITO_TRAS_RIFF_SHA256",
+  "despues": {
+    "wav": 894,
+    "bytes_wav": 975584980,
+    "markers": 36,
+    "part": 0,
+    "riff_wave": 894,
+    "espera_descarga": 2
+  },
+  "ts_fin": "2026-12-18 05:50:08"
+}
