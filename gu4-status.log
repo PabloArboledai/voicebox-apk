@@ -1,0 +1,6 @@
+GU4 estado puntual desde logs + probe GU0 (1 lectura 23:14:03 UTC, 76.3s, Permission kernels.get denied; API responde pero deniega, 401/403 desde 15:48 UTC):
+sin permiso: no censo 75 SDK ni relanzamiento desintel x-cpu (regla relevo GT); no se martilla
+loops vigilante pid78285 CICLO 1 23:14:10 UTC (relanzado 22:54:32 UTC CICLO 0); repush pid78284 REPUSH 1 22:54:32 UTC PUSH_DONE 28 (401 SaveKernel / 403 GetKernelSessionStatus), ambos vivos unicos 23:17 UTC sin duplicar
+sin DL nuevos desde desintel x-cpu 15:34:51 UTC; X efectivo 19R+8Q+1C descargado sha12/12; 0 COMPLETE pendientes; kmap 7 ERROR solo lectura intacto
+git ls-remote OK: d8cff6da86d091a45dfc3ef1df0a70a86b50acce refs/heads/main (gu-lsremote.txt, recibo docs GT verificado); HEAD local bad object, docs GU por API GitHub
+GU4_DONE_LOG_EVIDENCE
