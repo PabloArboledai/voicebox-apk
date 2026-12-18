@@ -1,0 +1,17 @@
+{
+ "probe_gv0_s": 54.0,
+ "probe_gv0_ts": "2026-12-18T23:31:02.384533+00:00",
+ "api": "kernels.get denied",
+ "censo75": false,
+ "relanza_desintel_x_cpu": false,
+ "vigilante_pid": 78285,
+ "repush_pid": 78284,
+ "x": {
+  "RUNNING": 19,
+  "QUEUED": 8,
+  "COMPLETE": 1
+ },
+ "complete_pendientes": 0,
+ "kmap_error": 7,
+ "remote_main": "f7211fdf8de6714e4bd286f486690476d8e8c651"
+}
