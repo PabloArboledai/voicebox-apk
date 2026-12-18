@@ -1,0 +1,87 @@
+desintel voicebox-w-cpu2 COMPLETE 43.0
+descargaintelectual voicebox-w-cpu COMPLETE 44.7
+desintel voicebox-w-tpu COMPLETE 46.3
+desintel voicebox-x-cpu RUNNING 46.3
+desintel voicebox-x-tpu RUNNING 57.5
+descargaintelectual voicebox-w-cpu2 COMPLETE 57.5
+felipeoctavi0 voicebox-w-tpu COMPLETE 58.1
+desintel voicebox-w-gpu QUEUED 58.5
+desintel voicebox-w-cpu COMPLETE 59.6
+felipeoctavi0 voicebox-w-cpu COMPLETE 61.9
+descargaintelectual voicebox-x-cpu2 RUNNING 61.9
+desintel kmap-gateway-qwen2-5-0-5b ERROR 61.9
+descargaintelectual voicebox-x-gpu QUEUED 64.1
+desintel __quota__ QUOTA_OK 64.1
+felipeoctavi0 voicebox-w-gpu QUEUED 65.5
+descargaintelectual voicebox-w-tpu COMPLETE 65.8
+descargaintelectual voicebox-x-cpu RUNNING 66.3
+desintel voicebox-x-gpu QUEUED 67.7
+felipeoctavi0 __quota__ QUOTA_OK 69.6
+felipeoctavi0 voicebox-w-cpu2 COMPLETE 69.6
+descargaintelectual voicebox-w-gpu QUEUED 72.6
+desintel voicebox-x-cpu2 RUNNING 72.7
+descargaintelectual __quota__ QUOTA_OK 73.7
+descargaintelectual kmap-gateway-qwen2-5-0-5b ERROR 74.5
+descargaintelectual voicebox-x-tpu RUNNING 77.3
+felipeoctavi0 voicebox-x-cpu2 RUNNING 54.7
+felipeoctavi0 voicebox-x-cpu RUNNING 59.8
+felipeoctavi0 voicebox-x-gpu QUEUED 58.9
+felipeoctavi0 voicebox-x-tpu RUNNING 58.9
+eduardolicatero voicebox-w-cpu COMPLETE 47.7
+eduardolicatero __quota__ QUOTA_OK 50.7
+eduardolicatero voicebox-w-gpu QUEUED 50.3
+felipeoctavi0 kmap-gateway-qwen2-5-0-5b ERROR 54.3
+eduardolicatero voicebox-w-cpu2 COMPLETE 54.5
+eduardolicatero voicebox-x-tpu COMPLETE 49.7
+eduardolicatero kmap-gateway-qwen2-5-0-5b ERROR 48.6
+eduardolicatero voicebox-x-cpu2 RUNNING 53.8
+eduardolicatero voicebox-x-cpu RUNNING 53.8
+eduardolicatero voicebox-w-tpu COMPLETE 53.8
+eduardolicatero voicebox-x-gpu QUEUED 51.6
+miguelmartinez119 voicebox-w-cpu COMPLETE 51.0
+miguelmartinez119 __quota__ QUOTA_OK 54.3
+miguelmartinez119 voicebox-w-cpu2 COMPLETE 54.9
+miguelmartinez119 voicebox-x-cpu2 RUNNING 52.4
+miguelmartinez119 voicebox-w-tpu COMPLETE 55.7
+miguelmartinez119 voicebox-w-gpu QUEUED 62.1
+miguelmartinez119 voicebox-x-cpu RUNNING 59.9
+miguelmartinez119 voicebox-x-tpu RUNNING 58.3
+miguelmartinez119 voicebox-x-gpu QUEUED 59.7
+miguelmartinez119 kmap-gateway-qwen2-5-0-5b ERROR 57.2
+pabloalboreda voicebox-w-cpu COMPLETE 48.1
+pabloalboreda __quota__ QUOTA_OK 51.6
+pabloalboreda voicebox-w-cpu2 COMPLETE 48.2
+pabloalboreda voicebox-w-tpu COMPLETE 47.9
+pabloalboreda voicebox-w-gpu QUEUED 49.3
+pabloalboreda voicebox-x-cpu RUNNING 49.4
+pabloalboreda voicebox-x-gpu QUEUED 46.6
+pabloalboreda voicebox-x-cpu2 RUNNING 48.6
+pabloalboreda voicebox-x-tpu RUNNING 45.8
+descargaintelectual7 voicebox-w-gpu QUEUED 44.2
+descargaintelectual7 __quota__ QUOTA_OK 45.9
+descargaintelectual7 voicebox-w-cpu COMPLETE 45.0
+descargaintelectual7 voicebox-w-cpu2 COMPLETE 45.3
+descargaintelectual7 voicebox-w-tpu COMPLETE 45.8
+descargaintelectual7 voicebox-x-cpu RUNNING 44.7
+pabloalboreda kmap-gateway-qwen2-5-0-5b ERROR 49.1
+descargaintelectual7 voicebox-x-gpu QUEUED 41.4
+descargaintelectual7 voicebox-x-cpu2 RUNNING 44.6
+descargaintelectual7 kmap-gateway-qwen2-5-0-5b ERROR 40.0
+descargaintelectual7 voicebox-x-tpu RUNNING 40.5
+fernandocarrerar __quota__ QUOTA_OK 34.4
+fernandocarrerar voicebox-y-cpu COMPLETE 34.4
+fernandocarrerar voicebox-y-cpu2 COMPLETE 34.1
+fernandocarrerar voicebox-y-gpu QUEUED 34.6
+fernandocarrerar voicebox-y-tpu COMPLETE 34.1
+RESUMEN {"w": {"COMPLETE": 21, "QUEUED": 7}, "x": {"RUNNING": 20, "QUEUED": 7, "COMPLETE": 1}, "y": {"COMPLETE": 3, "QUEUED": 1}, "kmap": {"ERROR": 7}, "quota_ok": 8}
+WAV {"count": 894, "bytes": 975584980, "riff": 894, "markers": 34, "espera": ["eduardolicatero-voicebox-x-tpu"], "part": 0}
+DIFF [["eduardolicatero", "voicebox-x-tpu", "RUNNING", "COMPLETE"]]
+CUOTA desintel {'timeUsed': '0s', 'timeReserved': '0s', 'totalTimeAllowed': '21600s', 'minimumTimeAllowed': '21600s', 'hasEverRun': True} {'timeUsed': '0s', 'timeReserved': '0s', 'totalTimeAllowed': '72000s', 'minimumTimeAllowed': '72000s'} 2026-12-19T00:00:00.000Z
+CUOTA descargaintelectual {'timeUsed': '0s', 'timeReserved': '0s', 'totalTimeAllowed': '21600s', 'minimumTimeAllowed': '21600s', 'hasEverRun': True} {'timeUsed': '0s', 'timeReserved': '0s', 'totalTimeAllowed': '72000s', 'minimumTimeAllowed': '72000s'} 2026-12-19T00:00:00.000Z
+CUOTA felipeoctavi0 {'timeUsed': '0s', 'timeReserved': '0s', 'totalTimeAllowed': '21600s', 'minimumTimeAllowed': '21600s', 'hasEverRun': True} {'timeUsed': '0s', 'timeReserved': '0s', 'totalTimeAllowed': '72000s', 'minimumTimeAllowed': '72000s'} 2026-12-19T00:00:00.000Z
+CUOTA eduardolicatero {'timeUsed': '0s', 'timeReserved': '0s', 'totalTimeAllowed': '21600s', 'minimumTimeAllowed': '21600s', 'hasEverRun': True} {'timeUsed': '0s', 'timeReserved': '0s', 'totalTimeAllowed': '72000s', 'minimumTimeAllowed': '72000s'} 2026-12-19T00:00:00.000Z
+CUOTA miguelmartinez119 {'timeUsed': '0s', 'timeReserved': '0s', 'totalTimeAllowed': '21600s', 'minimumTimeAllowed': '21600s', 'hasEverRun': True} {'timeUsed': '0s', 'timeReserved': '0s', 'totalTimeAllowed': '72000s', 'minimumTimeAllowed': '72000s'} 2026-12-19T00:00:00.000Z
+CUOTA pabloalboreda {'timeUsed': '0s', 'timeReserved': '0s', 'totalTimeAllowed': '21600s', 'minimumTimeAllowed': '21600s', 'hasEverRun': True} {'timeUsed': '0s', 'timeReserved': '0s', 'totalTimeAllowed': '72000s', 'minimumTimeAllowed': '72000s'} 2026-12-19T00:00:00.000Z
+CUOTA descargaintelectual7 {'timeUsed': '0s', 'timeReserved': '0s', 'totalTimeAllowed': '21600s', 'minimumTimeAllowed': '21600s', 'hasEverRun': True} {'timeUsed': '0s', 'timeReserved': '0s', 'totalTimeAllowed': '72000s', 'minimumTimeAllowed': '72000s'} 2026-12-19T00:00:00.000Z
+CUOTA fernandocarrerar {'timeUsed': '0s', 'timeReserved': '0s', 'totalTimeAllowed': '21600s', 'minimumTimeAllowed': '21600s', 'hasEverRun': True} {'timeUsed': '0s', 'timeReserved': '0s', 'totalTimeAllowed': '72000s', 'minimumTimeAllowed': '72000s'} 2026-12-19T00:00:00.000Z
+FC1_DONE 168.6 75 / 75
