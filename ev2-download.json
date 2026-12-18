@@ -1,0 +1,271 @@
+{
+  "ts_utc": "2026-12-18T01:00:31.601907+00:00",
+  "candidatos": [
+    {
+      "cuenta": "desintel",
+      "slug": "voicebox-x-cpu",
+      "status": "RUNNING",
+      "wav_destino": 18,
+      "espera": false,
+      "accion": "SKIP_18wav_no_duplicar"
+    },
+    {
+      "cuenta": "desintel",
+      "slug": "voicebox-x-cpu2",
+      "status": "RUNNING",
+      "wav_destino": 18,
+      "espera": false,
+      "accion": "SKIP_18wav_no_duplicar"
+    },
+    {
+      "cuenta": "desintel",
+      "slug": "voicebox-x-gpu",
+      "status": "QUEUED",
+      "wav_destino": 0,
+      "espera": false,
+      "accion": "QUEUED_sin_descarga"
+    },
+    {
+      "cuenta": "desintel",
+      "slug": "voicebox-x-tpu",
+      "status": "RUNNING",
+      "wav_destino": 18,
+      "espera": false,
+      "accion": "SKIP_18wav_no_duplicar"
+    },
+    {
+      "cuenta": "descargaintelectual",
+      "slug": "voicebox-x-cpu",
+      "status": "RUNNING",
+      "wav_destino": 18,
+      "espera": false,
+      "accion": "SKIP_18wav_no_duplicar"
+    },
+    {
+      "cuenta": "descargaintelectual",
+      "slug": "voicebox-x-cpu2",
+      "status": "COMPLETE",
+      "wav_destino": 18,
+      "espera": true,
+      "accion": "SKIP_18wav_no_duplicar"
+    },
+    {
+      "cuenta": "descargaintelectual",
+      "slug": "voicebox-x-gpu",
+      "status": "QUEUED",
+      "wav_destino": 0,
+      "espera": false,
+      "accion": "QUEUED_sin_descarga"
+    },
+    {
+      "cuenta": "descargaintelectual",
+      "slug": "voicebox-x-tpu",
+      "status": "RUNNING",
+      "wav_destino": 18,
+      "espera": false,
+      "accion": "SKIP_18wav_no_duplicar"
+    },
+    {
+      "cuenta": "felipeoctavi0",
+      "slug": "voicebox-x-cpu",
+      "status": "RUNNING",
+      "wav_destino": 18,
+      "espera": false,
+      "accion": "SKIP_18wav_no_duplicar"
+    },
+    {
+      "cuenta": "felipeoctavi0",
+      "slug": "voicebox-x-cpu2",
+      "status": "RUNNING",
+      "wav_destino": 18,
+      "espera": false,
+      "accion": "SKIP_18wav_no_duplicar"
+    },
+    {
+      "cuenta": "felipeoctavi0",
+      "slug": "voicebox-x-gpu",
+      "status": "QUEUED",
+      "wav_destino": 0,
+      "espera": false,
+      "accion": "QUEUED_sin_descarga"
+    },
+    {
+      "cuenta": "felipeoctavi0",
+      "slug": "voicebox-x-tpu",
+      "status": "RUNNING",
+      "wav_destino": 18,
+      "espera": false,
+      "accion": "SKIP_18wav_no_duplicar"
+    },
+    {
+      "cuenta": "eduardolicatero",
+      "slug": "voicebox-x-cpu",
+      "status": "RUNNING",
+      "wav_destino": 18,
+      "espera": false,
+      "accion": "SKIP_18wav_no_duplicar"
+    },
+    {
+      "cuenta": "eduardolicatero",
+      "slug": "voicebox-x-cpu2",
+      "status": "COMPLETE",
+      "wav_destino": 18,
+      "espera": true,
+      "accion": "SKIP_18wav_no_duplicar"
+    },
+    {
+      "cuenta": "eduardolicatero",
+      "slug": "voicebox-x-gpu",
+      "status": "QUEUED",
+      "wav_destino": 0,
+      "espera": false,
+      "accion": "QUEUED_sin_descarga"
+    },
+    {
+      "cuenta": "eduardolicatero",
+      "slug": "voicebox-x-tpu",
+      "status": "RUNNING",
+      "wav_destino": 18,
+      "espera": false,
+      "accion": "SKIP_18wav_no_duplicar"
+    },
+    {
+      "cuenta": "miguelmartinez119",
+      "slug": "voicebox-x-cpu",
+      "status": "RUNNING",
+      "wav_destino": 18,
+      "espera": false,
+      "accion": "SKIP_18wav_no_duplicar"
+    },
+    {
+      "cuenta": "miguelmartinez119",
+      "slug": "voicebox-x-cpu2",
+      "status": "RUNNING",
+      "wav_destino": 18,
+      "espera": false,
+      "accion": "SKIP_18wav_no_duplicar"
+    },
+    {
+      "cuenta": "miguelmartinez119",
+      "slug": "voicebox-x-gpu",
+      "status": "QUEUED",
+      "wav_destino": 0,
+      "espera": false,
+      "accion": "QUEUED_sin_descarga"
+    },
+    {
+      "cuenta": "miguelmartinez119",
+      "slug": "voicebox-x-tpu",
+      "status": "RUNNING",
+      "wav_destino": 18,
+      "espera": false,
+      "accion": "SKIP_18wav_no_duplicar"
+    },
+    {
+      "cuenta": "pabloalboreda",
+      "slug": "voicebox-x-cpu",
+      "status": "RUNNING",
+      "wav_destino": 18,
+      "espera": false,
+      "accion": "SKIP_18wav_no_duplicar"
+    },
+    {
+      "cuenta": "pabloalboreda",
+      "slug": "voicebox-x-cpu2",
+      "status": "RUNNING",
+      "wav_destino": 18,
+      "espera": false,
+      "accion": "SKIP_18wav_no_duplicar"
+    },
+    {
+      "cuenta": "pabloalboreda",
+      "slug": "voicebox-x-gpu",
+      "status": "QUEUED",
+      "wav_destino": 0,
+      "espera": false,
+      "accion": "QUEUED_sin_descarga"
+    },
+    {
+      "cuenta": "pabloalboreda",
+      "slug": "voicebox-x-tpu",
+      "status": "RUNNING",
+      "wav_destino": 18,
+      "espera": false,
+      "accion": "SKIP_18wav_no_duplicar"
+    },
+    {
+      "cuenta": "descargaintelectual7",
+      "slug": "voicebox-x-cpu",
+      "status": "RUNNING",
+      "wav_destino": 18,
+      "espera": false,
+      "accion": "SKIP_18wav_no_duplicar"
+    },
+    {
+      "cuenta": "descargaintelectual7",
+      "slug": "voicebox-x-cpu2",
+      "status": "COMPLETE",
+      "wav_destino": 18,
+      "espera": true,
+      "accion": "SKIP_18wav_no_duplicar"
+    },
+    {
+      "cuenta": "descargaintelectual7",
+      "slug": "voicebox-x-gpu",
+      "status": "QUEUED",
+      "wav_destino": 0,
+      "espera": false,
+      "accion": "QUEUED_sin_descarga"
+    },
+    {
+      "cuenta": "descargaintelectual7",
+      "slug": "voicebox-x-tpu",
+      "status": "RUNNING",
+      "wav_destino": 18,
+      "espera": false,
+      "accion": "SKIP_18wav_no_duplicar"
+    },
+    {
+      "cuenta": "fernandocarrerar",
+      "slug": "voicebox-y-cpu",
+      "status": "COMPLETE",
+      "wav_destino": 18,
+      "espera": false,
+      "accion": "SKIP_18wav_no_duplicar"
+    },
+    {
+      "cuenta": "fernandocarrerar",
+      "slug": "voicebox-y-cpu2",
+      "status": "COMPLETE",
+      "wav_destino": 18,
+      "espera": false,
+      "accion": "SKIP_18wav_no_duplicar"
+    },
+    {
+      "cuenta": "fernandocarrerar",
+      "slug": "voicebox-y-gpu",
+      "status": "QUEUED",
+      "wav_destino": 0,
+      "espera": false,
+      "accion": "QUEUED_sin_descarga"
+    },
+    {
+      "cuenta": "fernandocarrerar",
+      "slug": "voicebox-y-tpu",
+      "status": "COMPLETE",
+      "wav_destino": 18,
+      "espera": false,
+      "accion": "SKIP_18wav_no_duplicar"
+    }
+  ],
+  "descargas_nuevas": 0,
+  "wav": 894,
+  "bytes": 975584980,
+  "riff": 894,
+  "espera": [
+    "descargaintelectual-voicebox-x-cpu2",
+    "descargaintelectual7-voicebox-x-cpu2",
+    "eduardolicatero-voicebox-x-cpu2"
+  ],
+  "part": 0
+}
