@@ -1,0 +1,6 @@
+GM4 estado puntual desde logs + probe GM0 (1 lectura 20:15:46 UTC, 8.0s, Permission kernels.get denied; API responde pero deniega, 401/403 desde 15:48 UTC):
+tokens solo por ruta ~/.kaggle/: testing-accounts.json 600 idx0-6 kgat KGAT_ 37 chars 7/7 unicos, kaggle.json 600 principal fernandocarrerar; valores nunca impresos
+loops vigilante pid23508 CICLO 9 20:06:02 UTC; repush pid24942 REPUSH 6 20:02:53 UTC PUSH_DONE 28 (401 SaveKernel / 403 GetKernelSessionStatus), ambos vivos 20:16 UTC sin duplicar
+sin DL nuevos desde desintel x-cpu 15:34:51 UTC; X efectivo 19R+8Q+1C descargado; kmap 7 ERROR solo lectura intacto
+git ls-remote OK: d7efa61cecde0c165a9df9f9d980b87d50e72440 refs/heads/main (gm-lsremote.txt, recibo docs GL verificado); HEAD local bad object, docs GM por API GitHub
+GM4_DONE_LOG_EVIDENCE
