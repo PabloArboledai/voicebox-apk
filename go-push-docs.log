@@ -1,0 +1,23 @@
+parent 3bf23fa4f7d3b64db062e112a75301ea97d01bc4
+inline gn-push-docs.log 738
+inline ESTADO-GO.md 5517
+inline go0-probe.py 1356
+inline go0-probe.log 462
+inline go0-probe.json 460
+inline go1-censo.py 2529
+inline go1-censo.log 1450
+inline go1-censo.json 5625
+inline go2-download.py 1646
+inline go2-download.log 1689
+inline go2-download.json 4849
+inline go3-verify.py 2397
+inline go3-verify.log 406
+inline go3-verify.json 690
+inline go4-status.log 776
+inline go4-status.json 293
+inline go-lsremote.txt 57
+inline go-push-docs.py 2862
+commit cdd845b9d7846a3b2ed1fa6470798c7899eef303
+ref_updated cdd845b9d7846a3b2ed1fa6470798c7899eef303
+ref_verified cdd845b9d7846a3b2ed1fa6470798c7899eef303
+GO_PUSH_DONE cdd845b9d7846a3b2ed1fa6470798c7899eef303

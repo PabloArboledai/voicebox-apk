@@ -1,0 +1,6 @@
+GP4 estado puntual desde logs + probe GP0 (1 lectura 21:25:40 UTC, 81.7s, Permission kernels.get denied; API responde pero deniega, 401/403 desde 15:48 UTC):
+sin permiso: no censo 75 SDK ni relanzamiento desintel x-cpu (regla relevo GO); no se martilla
+loops vigilante pid7767 CICLO 4 21:16:57 UTC; repush pid10278 REPUSH 3 21:09:06 UTC PUSH_DONE 28 (401 SaveKernel / 403 GetKernelSessionStatus), ambos vivos unicos 21:30 UTC sin duplicar
+sin DL nuevos desde desintel x-cpu 15:34:51 UTC; X efectivo 19R+8Q+1C descargado sha12/12; 0 COMPLETE pendientes; kmap 7 ERROR solo lectura intacto
+git ls-remote OK tras timeout 60s y reintento: cdd845b9d7846a3b2ed1fa6470798c7899eef303 refs/heads/main (gp-lsremote.txt, recibo docs GO verificado); HEAD local bad object, docs GP por API GitHub
+GP4_DONE_LOG_EVIDENCE
