@@ -1,0 +1,11 @@
+{
+ "loops": {"vigilante_pid": 23508, "repush_pid": 24942, "vivos": true,
+           "vigilante_ciclo": "CICLO 1 2026-12-18 18:32:37 UTC, ultima linea 18:35:38 UTC",
+           "repush": "REPUSH 1 2026-12-18T18:18:31Z PUSH_DONE 28 401/403"},
+ "x_efectivo": "19R+8Q+1C",
+ "api": "probe GH0 1 lectura 29.0s Permission kernels.get denied; 401/403 desde 15:48 UTC",
+ "dl_nuevos_gh": 0,
+ "kmap": "7 ERROR solo lectura intacto",
+ "git_local": "HEAD e53fc02 bad object; ls-remote OK dea6e9591108284c65276804df3882a0cce5aad2",
+ "docs_gg_remoto": "dea6e9591108284c65276804df3882a0cce5aad2"
+}

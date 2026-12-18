@@ -1,0 +1,27 @@
+# Coordinador GH VOICEBOX SOLO KAGGLE — cierre 11:41 MST Dec 18 (relevo 11:24 MST)
+
+**894 wav (sin netos nuevos, anti-duplicado). X 19 RUNNING + 8 QUEUED (7 x-gpu + descargaintelectual x-cpu2) + 1 COMPLETE descargado (desintel x-cpu, sha 12/12), 0 COMPLETE pendientes de descarga. 🔴 API Kaggle responde pero deniega: probe GH0 de una sola lectura 29,0 s, Permission `kernels.get` denied; 401/403 desde 15:48 UTC. Loops vivos sin duplicar: vigilante pid23508, repush pid24942. Docs GG verificados en remoto `dea6e9591108284c65276804df3882a0cce5aad2` (`gg-push-docs.log` ref_verified + `gh-lsremote.txt` ls-remote OK).**
+
+- Relevo GG verificado GH: `ESTADO-GG.md` en disco y docs GG pusheados por API GitHub en commit `dea6e95` con recibo (parent `09307d7dcbf5adfb4b3b57850c61c45d66f623b1`, ref_updated = ref_verified). `git ls-remote origin refs/heads/main` GH OK en segundos: `dea6e9591108284c65276804df3882a0cce5aad2` (`gh-lsremote.txt`), recibo independiente. Git local sigue roto: HEAD `e53fc02fadede72bbd22d36587f6df78bdc8b7e4` bad object (`git cat-file -t HEAD` fatal); por eso el push de docs GH va por API GitHub, no git local.
+- Loops vivos, sin duplicar ni parar: vigilante pid23508 (CICLO 1 18:32:37 UTC, última línea 18:35:38 UTC, rc=1 kernels.get denied por kernel) y repush pid24942 (REPUSH 1 18:18:31 UTC, PUSH_DONE 28 con SaveKernel 401 + GetKernelSessionStatus 403), verificados vivos 18:36 UTC. Sin DL nuevos desde desintel x-cpu 15:34:51 UTC.
+- 🔴 API Kaggle: GH0 una sola lectura (`gh0-probe.py/.log/.json`, desintel/voicebox-x-cpu, credencial solo por ruta `~/.kaggle/`): respondió en 29,0 s (18:34:00 UTC) con `Permission 'kernels.get' was denied`, ya no timeout como GF0/GG0 (120 s rc=124). No se martilló más: sin censo SDK fresco ni relanzamiento de desintel x-cpu COMPLETE descargado; los kernels RUNNING/QUEUED en Kaggle no dependen de esta VM, lo bloqueado es descargar COMPLETE nuevos y relanzar. Siguiente medida: una lectura de prueba en el relevo; si responde con permiso, censo 75 y repush relanza desintel x-cpu; si persiste el denied/401, revisar tokens por ruta `~/.kaggle/` (valores nunca en reporte).
+- Censo GH1 efectivo sin API (`gh1-censo.py/.log/.json`): base gg1 efectivo (gd1 65/65 targets 15:41 UTC + desintel por vigilante + cuota desintel gc1). Efectivo sin cambio: W 21 COMPLETE + 7 QUEUED, X 19 RUNNING + 8 QUEUED + 1 COMPLETE, Y fernandocarrerar cpu/cpu2/tpu COMPLETE + gpu QUEUED; kmap 7 ERROR solo lectura intacto, nunca tocado/cancelado.
+- Descarga/sha: barrido GH2 (`gh2-download.py/.log/.json`) 32 candidatos X28+Y4, 0 COMPLETE sin marker, 0 pendientes reales. Verificación GH3 propia (`gh3-verify.py/.log/.json`): sha256 contra `manifest-x.json` 12/12 OK en los 4 COMPLETE de la ventana GD (miguelmartinez119 x-cpu2, descargaintelectual7 x-tpu, descargaintelectual x-cpu2, desintel x-cpu marker presente), 18 wav por carpeta. Wav 894 en `audios/continuo-kaggle`, bytes 975.584.980, RIFF/WAVE 894/894, .part 0, markers 35, espera-descarga 1 (desintel-voicebox-x-cpu), cero wav de 0 bytes.
+- Oleadas: W cerrada salvo gpu en cola (21C+7Q); X en curso (19R+8Q+1C descargado; repush relanza cada COMPLETE tras descarga del vigilante, bloqueado por API al cierre); Y solo gpu QUEUED (3C+1Q). Sin push directo a Kaggle fuera del repush existente bajo lock `kaggle-testing`.
+- Cero cómputo en locales de Rubén, solo Kaggle, cero audios no-Kaggle, credenciales solo por ruta nunca valores, nada en /tmp.
+
+| Cuenta | GPU usada | GPU saldo (SDK) | TPU usada | TPU saldo | Refresh | Fuente |
+|---|---|---|---|---|---|---|
+| fernandocarrerar | 0s | 21600s/21600s (6h) | 0s | 72000s/72000s (20h) | 2026-12-19 | gd1 15:41 UTC |
+| desintel | 0s | 21600s/21600s (6h) | 0s | 72000s/72000s (20h) | 2026-12-19 | gc1 13:51 UTC (gd1 sin lectura) |
+| descargaintelectual | 0s | 21600s/21600s (6h) | 0s | 72000s/72000s (20h) | 2026-12-19 | gd1 15:41 UTC |
+| felipeoctavi0 | 0s | 21600s/21600s (6h) | 0s | 72000s/72000s (20h) | 2026-12-19 | gd1 15:41 UTC |
+| eduardolicatero | 0s | 21600s/21600s (6h) | 0s | 72000s/72000s (20h) | 2026-12-19 | gd1 15:41 UTC |
+| miguelmartinez119 | 0s | 21600s/21600s (6h) | 0s | 72000s/72000s (20h) | 2026-12-19 | gd1 15:41 UTC |
+| pabloalboreda | 0s | 21600s/21600s (6h) | 0s | 72000s/72000s (20h) | 2026-12-19 | gd1 15:41 UTC |
+| descargaintelectual7 | 0s | 21600s/21600s (6h) | 0s | 72000s/72000s (20h) | 2026-12-19 | gd1 15:41 UTC |
+
+- Nota cuota: 8/8 cuentas, definición SDK (GPU total 21600s=6h, TPU 72000s=20h); usada=0, reserved=0. w/x/y-gpu QUEUED, Kaggle sigue sin ceder GPU; cuota 0 no es ahorro, es cola sin asignar. Sin lectura fresca GH por API denegada; no se inventa.
+- Docs: ESTADO-GH.md + gh0/gh1/gh2/gh3/gh4 scripts/logs/json + gh-lsremote.txt + gh-push-docs.py en este commit, push por API GitHub con recibo (hash en el reporte del coordinador).
+
+Relevo GI: primero una sola lectura API Kaggle (401/403 desde 15:48 UTC; GH0 ya responde en 29 s pero `kernels.get` denied); si responde con permiso, censo completo 75 y relanzar desintel x-cpu COMPLETE descargado vía repush. Próximos COMPLETE entre los 19 X RUNNING / 8 X QUEUED; 0 COMPLETE pendientes de descarga, loops vigilante pid23508 / repush pid24942 sin duplicar (si muertos, relanzar setsid únicos; log repush en `~/fc-repush.log`). Ojo: si un COMPLETE tiene 18 wav previos sin marker, dejar que el vigilante descargue y verificar sha manifest 12/12 antes de darlo por cerrado. Y solo queda gpu QUEUED. Git local bad object e53fc02 pero ls-remote ya responde: docs por API GitHub.

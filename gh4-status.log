@@ -1,0 +1,5 @@
+GH4 estado puntual desde logs + probe GH0 (1 lectura 18:34:00 UTC, 29.0s, Permission kernels.get denied; API responde pero deniega, 401/403 desde 15:48 UTC):
+loops vigilante pid23508 CICLO 1 18:32:37 UTC, ultima linea 18:35:38 UTC; repush pid24942 REPUSH 1 18:18:31 UTC PUSH_DONE 28 (SaveKernel 401 + GetKernelSessionStatus 403), ambos vivos 18:36 UTC sin duplicar
+sin DL nuevos desde desintel x-cpu 15:34:51 UTC; X efectivo 19R+8Q+1C descargado; kmap 7 ERROR solo lectura intacto
+git ls-remote OK 18:36 UTC: dea6e9591108284c65276804df3882a0cce5aad2 refs/heads/main (gh-lsremote.txt, recibo docs GG verificado); HEAD local e53fc02fadede72bbd22d36587f6df78bdc8b7e4 bad object, docs GH por API GitHub
+GH4_DONE_LOG_EVIDENCE
