@@ -1,0 +1,263 @@
+{
+ "candidatos": 32,
+ "complete_sin_marker": 1,
+ "pendientes_reales": 0,
+ "rows": [
+  {
+   "cuenta": "desintel",
+   "kernel": "voicebox-x-cpu",
+   "status": "RUNNING",
+   "marker": false,
+   "wav": 18,
+   "espera": false
+  },
+  {
+   "cuenta": "desintel",
+   "kernel": "voicebox-x-cpu2",
+   "status": "RUNNING",
+   "marker": false,
+   "wav": 18,
+   "espera": false
+  },
+  {
+   "cuenta": "desintel",
+   "kernel": "voicebox-x-gpu",
+   "status": "QUEUED",
+   "marker": false,
+   "wav": 0,
+   "espera": false
+  },
+  {
+   "cuenta": "desintel",
+   "kernel": "voicebox-x-tpu",
+   "status": "RUNNING",
+   "marker": false,
+   "wav": 18,
+   "espera": false
+  },
+  {
+   "cuenta": "descargaintelectual",
+   "kernel": "voicebox-x-cpu",
+   "status": "QUEUED",
+   "marker": false,
+   "wav": 18,
+   "espera": false
+  },
+  {
+   "cuenta": "descargaintelectual",
+   "kernel": "voicebox-x-cpu2",
+   "status": "RUNNING",
+   "marker": false,
+   "wav": 18,
+   "espera": false
+  },
+  {
+   "cuenta": "descargaintelectual",
+   "kernel": "voicebox-x-gpu",
+   "status": "QUEUED",
+   "marker": false,
+   "wav": 0,
+   "espera": false
+  },
+  {
+   "cuenta": "descargaintelectual",
+   "kernel": "voicebox-x-tpu",
+   "status": "RUNNING",
+   "marker": false,
+   "wav": 18,
+   "espera": false
+  },
+  {
+   "cuenta": "felipeoctavi0",
+   "kernel": "voicebox-x-cpu",
+   "status": "RUNNING",
+   "marker": false,
+   "wav": 18,
+   "espera": false
+  },
+  {
+   "cuenta": "felipeoctavi0",
+   "kernel": "voicebox-x-cpu2",
+   "status": "RUNNING",
+   "marker": false,
+   "wav": 18,
+   "espera": false
+  },
+  {
+   "cuenta": "felipeoctavi0",
+   "kernel": "voicebox-x-gpu",
+   "status": "QUEUED",
+   "marker": false,
+   "wav": 0,
+   "espera": false
+  },
+  {
+   "cuenta": "felipeoctavi0",
+   "kernel": "voicebox-x-tpu",
+   "status": "QUEUED",
+   "marker": false,
+   "wav": 18,
+   "espera": false
+  },
+  {
+   "cuenta": "eduardolicatero",
+   "kernel": "voicebox-x-cpu",
+   "status": "RUNNING",
+   "marker": false,
+   "wav": 18,
+   "espera": false
+  },
+  {
+   "cuenta": "eduardolicatero",
+   "kernel": "voicebox-x-cpu2",
+   "status": "RUNNING",
+   "marker": false,
+   "wav": 18,
+   "espera": false
+  },
+  {
+   "cuenta": "eduardolicatero",
+   "kernel": "voicebox-x-gpu",
+   "status": "QUEUED",
+   "marker": false,
+   "wav": 0,
+   "espera": false
+  },
+  {
+   "cuenta": "eduardolicatero",
+   "kernel": "voicebox-x-tpu",
+   "status": "RUNNING",
+   "marker": false,
+   "wav": 18,
+   "espera": false
+  },
+  {
+   "cuenta": "miguelmartinez119",
+   "kernel": "voicebox-x-cpu",
+   "status": "RUNNING",
+   "marker": false,
+   "wav": 18,
+   "espera": false
+  },
+  {
+   "cuenta": "miguelmartinez119",
+   "kernel": "voicebox-x-cpu2",
+   "status": "RUNNING",
+   "marker": false,
+   "wav": 18,
+   "espera": false
+  },
+  {
+   "cuenta": "miguelmartinez119",
+   "kernel": "voicebox-x-gpu",
+   "status": "QUEUED",
+   "marker": false,
+   "wav": 0,
+   "espera": false
+  },
+  {
+   "cuenta": "miguelmartinez119",
+   "kernel": "voicebox-x-tpu",
+   "status": "RUNNING",
+   "marker": false,
+   "wav": 18,
+   "espera": false
+  },
+  {
+   "cuenta": "pabloalboreda",
+   "kernel": "voicebox-x-cpu",
+   "status": "RUNNING",
+   "marker": false,
+   "wav": 18,
+   "espera": false
+  },
+  {
+   "cuenta": "pabloalboreda",
+   "kernel": "voicebox-x-cpu2",
+   "status": "COMPLETE",
+   "marker": false,
+   "wav": 18,
+   "espera": false
+  },
+  {
+   "cuenta": "pabloalboreda",
+   "kernel": "voicebox-x-gpu",
+   "status": "QUEUED",
+   "marker": false,
+   "wav": 0,
+   "espera": false
+  },
+  {
+   "cuenta": "pabloalboreda",
+   "kernel": "voicebox-x-tpu",
+   "status": "RUNNING",
+   "marker": false,
+   "wav": 18,
+   "espera": false
+  },
+  {
+   "cuenta": "descargaintelectual7",
+   "kernel": "voicebox-x-cpu",
+   "status": "RUNNING",
+   "marker": false,
+   "wav": 18,
+   "espera": false
+  },
+  {
+   "cuenta": "descargaintelectual7",
+   "kernel": "voicebox-x-cpu2",
+   "status": "RUNNING",
+   "marker": false,
+   "wav": 18,
+   "espera": false
+  },
+  {
+   "cuenta": "descargaintelectual7",
+   "kernel": "voicebox-x-gpu",
+   "status": "QUEUED",
+   "marker": false,
+   "wav": 0,
+   "espera": false
+  },
+  {
+   "cuenta": "descargaintelectual7",
+   "kernel": "voicebox-x-tpu",
+   "status": "RUNNING",
+   "marker": false,
+   "wav": 18,
+   "espera": false
+  },
+  {
+   "cuenta": "fernandocarrerar",
+   "kernel": "voicebox-y-cpu",
+   "status": "COMPLETE",
+   "marker": true,
+   "wav": 18,
+   "espera": false
+  },
+  {
+   "cuenta": "fernandocarrerar",
+   "kernel": "voicebox-y-cpu2",
+   "status": "COMPLETE",
+   "marker": true,
+   "wav": 18,
+   "espera": false
+  },
+  {
+   "cuenta": "fernandocarrerar",
+   "kernel": "voicebox-y-gpu",
+   "status": "QUEUED",
+   "marker": false,
+   "wav": 0,
+   "espera": false
+  },
+  {
+   "cuenta": "fernandocarrerar",
+   "kernel": "voicebox-y-tpu",
+   "status": "COMPLETE",
+   "marker": true,
+   "wav": 18,
+   "espera": false
+  }
+ ]
+}

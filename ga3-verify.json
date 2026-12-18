@@ -1,0 +1,34 @@
+{
+ "targets": {
+  "descargaintelectual-voicebox-x-cpu": {
+   "sha_ok": 12,
+   "sha_total": 12,
+   "marker": false,
+   "wav": 18,
+   "bad": []
+  },
+  "felipeoctavi0-voicebox-x-tpu": {
+   "sha_ok": 12,
+   "sha_total": 12,
+   "marker": false,
+   "wav": 18,
+   "bad": []
+  },
+  "pabloalboreda-voicebox-x-cpu2": {
+   "sha_ok": 12,
+   "sha_total": 12,
+   "marker": true,
+   "wav": 18,
+   "bad": []
+  }
+ },
+ "totals": {
+  "wav": 894,
+  "bytes": 975584980,
+  "riff": 894,
+  "markers": 35,
+  "espera": [],
+  "part": 0,
+  "zero": 0
+ }
+}
