@@ -1,0 +1,271 @@
+{
+  "candidatos": [
+    {
+      "cuenta": "desintel",
+      "slug": "voicebox-x-cpu",
+      "status": "RUNNING",
+      "marker": false,
+      "wav_destino": 18,
+      "espera": false
+    },
+    {
+      "cuenta": "desintel",
+      "slug": "voicebox-x-cpu2",
+      "status": "RUNNING",
+      "marker": false,
+      "wav_destino": 18,
+      "espera": false
+    },
+    {
+      "cuenta": "desintel",
+      "slug": "voicebox-x-gpu",
+      "status": "QUEUED",
+      "marker": false,
+      "wav_destino": 0,
+      "espera": false
+    },
+    {
+      "cuenta": "desintel",
+      "slug": "voicebox-x-tpu",
+      "status": "RUNNING",
+      "marker": false,
+      "wav_destino": 18,
+      "espera": false
+    },
+    {
+      "cuenta": "descargaintelectual",
+      "slug": "voicebox-x-cpu",
+      "status": "RUNNING",
+      "marker": false,
+      "wav_destino": 18,
+      "espera": false
+    },
+    {
+      "cuenta": "descargaintelectual",
+      "slug": "voicebox-x-cpu2",
+      "status": "RUNNING",
+      "marker": false,
+      "wav_destino": 18,
+      "espera": false
+    },
+    {
+      "cuenta": "descargaintelectual",
+      "slug": "voicebox-x-gpu",
+      "status": "QUEUED",
+      "marker": false,
+      "wav_destino": 0,
+      "espera": false
+    },
+    {
+      "cuenta": "descargaintelectual",
+      "slug": "voicebox-x-tpu",
+      "status": "COMPLETE",
+      "marker": false,
+      "wav_destino": 18,
+      "espera": false
+    },
+    {
+      "cuenta": "felipeoctavi0",
+      "slug": "voicebox-x-cpu",
+      "status": "RUNNING",
+      "marker": false,
+      "wav_destino": 18,
+      "espera": false
+    },
+    {
+      "cuenta": "felipeoctavi0",
+      "slug": "voicebox-x-cpu2",
+      "status": "RUNNING",
+      "marker": false,
+      "wav_destino": 18,
+      "espera": false
+    },
+    {
+      "cuenta": "felipeoctavi0",
+      "slug": "voicebox-x-gpu",
+      "status": "QUEUED",
+      "marker": false,
+      "wav_destino": 0,
+      "espera": false
+    },
+    {
+      "cuenta": "felipeoctavi0",
+      "slug": "voicebox-x-tpu",
+      "status": "RUNNING",
+      "marker": false,
+      "wav_destino": 18,
+      "espera": false
+    },
+    {
+      "cuenta": "eduardolicatero",
+      "slug": "voicebox-x-cpu",
+      "status": "RUNNING",
+      "marker": false,
+      "wav_destino": 18,
+      "espera": false
+    },
+    {
+      "cuenta": "eduardolicatero",
+      "slug": "voicebox-x-cpu2",
+      "status": "RUNNING",
+      "marker": false,
+      "wav_destino": 18,
+      "espera": false
+    },
+    {
+      "cuenta": "eduardolicatero",
+      "slug": "voicebox-x-gpu",
+      "status": "QUEUED",
+      "marker": false,
+      "wav_destino": 0,
+      "espera": false
+    },
+    {
+      "cuenta": "eduardolicatero",
+      "slug": "voicebox-x-tpu",
+      "status": "RUNNING",
+      "marker": false,
+      "wav_destino": 18,
+      "espera": false
+    },
+    {
+      "cuenta": "miguelmartinez119",
+      "slug": "voicebox-x-cpu",
+      "status": "RUNNING",
+      "marker": false,
+      "wav_destino": 18,
+      "espera": false
+    },
+    {
+      "cuenta": "miguelmartinez119",
+      "slug": "voicebox-x-cpu2",
+      "status": "RUNNING",
+      "marker": false,
+      "wav_destino": 18,
+      "espera": false
+    },
+    {
+      "cuenta": "miguelmartinez119",
+      "slug": "voicebox-x-gpu",
+      "status": "QUEUED",
+      "marker": false,
+      "wav_destino": 0,
+      "espera": false
+    },
+    {
+      "cuenta": "miguelmartinez119",
+      "slug": "voicebox-x-tpu",
+      "status": "RUNNING",
+      "marker": false,
+      "wav_destino": 18,
+      "espera": false
+    },
+    {
+      "cuenta": "pabloalboreda",
+      "slug": "voicebox-x-cpu",
+      "status": "RUNNING",
+      "marker": false,
+      "wav_destino": 18,
+      "espera": false
+    },
+    {
+      "cuenta": "pabloalboreda",
+      "slug": "voicebox-x-cpu2",
+      "status": "RUNNING",
+      "marker": false,
+      "wav_destino": 18,
+      "espera": false
+    },
+    {
+      "cuenta": "pabloalboreda",
+      "slug": "voicebox-x-gpu",
+      "status": "QUEUED",
+      "marker": false,
+      "wav_destino": 0,
+      "espera": false
+    },
+    {
+      "cuenta": "pabloalboreda",
+      "slug": "voicebox-x-tpu",
+      "status": "RUNNING",
+      "marker": false,
+      "wav_destino": 18,
+      "espera": false
+    },
+    {
+      "cuenta": "descargaintelectual7",
+      "slug": "voicebox-x-cpu",
+      "status": "RUNNING",
+      "marker": false,
+      "wav_destino": 18,
+      "espera": false
+    },
+    {
+      "cuenta": "descargaintelectual7",
+      "slug": "voicebox-x-cpu2",
+      "status": "RUNNING",
+      "marker": false,
+      "wav_destino": 18,
+      "espera": false
+    },
+    {
+      "cuenta": "descargaintelectual7",
+      "slug": "voicebox-x-gpu",
+      "status": "QUEUED",
+      "marker": false,
+      "wav_destino": 0,
+      "espera": false
+    },
+    {
+      "cuenta": "descargaintelectual7",
+      "slug": "voicebox-x-tpu",
+      "status": "RUNNING",
+      "marker": false,
+      "wav_destino": 18,
+      "espera": false
+    },
+    {
+      "cuenta": "fernandocarrerar",
+      "slug": "voicebox-y-cpu",
+      "status": "COMPLETE",
+      "marker": true,
+      "wav_destino": 18,
+      "espera": false
+    },
+    {
+      "cuenta": "fernandocarrerar",
+      "slug": "voicebox-y-cpu2",
+      "status": "COMPLETE",
+      "marker": true,
+      "wav_destino": 18,
+      "espera": false
+    },
+    {
+      "cuenta": "fernandocarrerar",
+      "slug": "voicebox-y-gpu",
+      "status": "QUEUED",
+      "marker": false,
+      "wav_destino": 0,
+      "espera": false
+    },
+    {
+      "cuenta": "fernandocarrerar",
+      "slug": "voicebox-y-tpu",
+      "status": "COMPLETE",
+      "marker": true,
+      "wav_destino": 18,
+      "espera": false
+    }
+  ],
+  "complete_sin_marker": [
+    {
+      "cuenta": "descargaintelectual",
+      "slug": "voicebox-x-tpu",
+      "status": "COMPLETE",
+      "marker": false,
+      "wav_destino": 18,
+      "espera": false
+    }
+  ],
+  "total": 32
+}
