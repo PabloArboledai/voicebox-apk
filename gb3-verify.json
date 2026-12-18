@@ -1,0 +1,20 @@
+{
+ "targets": {
+  "desintel-voicebox-x-tpu": {
+   "sha_ok": 12,
+   "sha_total": 12,
+   "marker": false,
+   "wav": 18,
+   "bad": []
+  }
+ },
+ "totals": {
+  "wav": 894,
+  "bytes": 975584980,
+  "riff": 894,
+  "markers": 34,
+  "espera": [],
+  "part": 0,
+  "zero": 0
+ }
+}
