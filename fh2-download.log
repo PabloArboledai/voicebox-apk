@@ -1,0 +1,35 @@
+2026-12-18 05:27:37 FH2 ANTES {'wav': 894, 'bytes_wav': 975584980, 'markers': 34, 'part': 0, 'riff_wave': 894, 'espera_descarga': 1} candidatos 32
+2026-12-18 05:27:37 fernandocarrerar voicebox-y-cpu SKIP_marker_existe_no_duplicar
+2026-12-18 05:27:37 fernandocarrerar voicebox-y-cpu2 SKIP_marker_existe_no_duplicar
+2026-12-18 05:27:37 descargaintelectual voicebox-x-cpu SKIP_18wav_ya_en_destino_no_duplicar 18
+2026-12-18 05:27:37 eduardolicatero voicebox-x-cpu SKIP_18wav_ya_en_destino_no_duplicar 18
+2026-12-18 05:27:37 desintel voicebox-x-cpu SKIP_18wav_ya_en_destino_no_duplicar 18
+2026-12-18 05:27:37 felipeoctavi0 voicebox-x-cpu SKIP_18wav_ya_en_destino_no_duplicar 18
+2026-12-18 05:27:37 descargaintelectual voicebox-x-tpu SKIP_18wav_ya_en_destino_no_duplicar 18
+2026-12-18 05:27:37 pabloalboreda voicebox-x-cpu SKIP_18wav_ya_en_destino_no_duplicar 18
+2026-12-18 05:27:37 eduardolicatero voicebox-x-tpu SKIP_18wav_ya_en_destino_no_duplicar 18
+2026-12-18 05:27:37 desintel voicebox-x-tpu SKIP_18wav_ya_en_destino_no_duplicar 18
+2026-12-18 05:27:37 descargaintelectual voicebox-x-cpu2 SKIP_18wav_ya_en_destino_no_duplicar 18
+2026-12-18 05:27:37 felipeoctavi0 voicebox-x-tpu SKIP_18wav_ya_en_destino_no_duplicar 18
+2026-12-18 05:27:37 miguelmartinez119 voicebox-x-cpu SKIP_18wav_ya_en_destino_no_duplicar 18
+2026-12-18 05:27:37 eduardolicatero voicebox-x-cpu2 SKIP_18wav_ya_en_destino_no_duplicar 18
+2026-12-18 05:27:37 descargaintelectual7 voicebox-x-cpu SKIP_18wav_ya_en_destino_no_duplicar 18
+2026-12-18 05:27:37 pabloalboreda voicebox-x-tpu SKIP_18wav_ya_en_destino_no_duplicar 18
+2026-12-18 05:27:37 pabloalboreda voicebox-x-cpu2 SKIP_18wav_ya_en_destino_no_duplicar 18
+2026-12-18 05:27:37 miguelmartinez119 voicebox-x-tpu SKIP_18wav_ya_en_destino_no_duplicar 18
+2026-12-18 05:27:37 felipeoctavi0 voicebox-x-cpu2 SKIP_18wav_ya_en_destino_no_duplicar 18
+2026-12-18 05:27:37 desintel voicebox-x-cpu2 SKIP_18wav_ya_en_destino_no_duplicar 18
+2026-12-18 05:27:37 descargaintelectual7 voicebox-x-tpu SKIP_18wav_ya_en_destino_no_duplicar 18
+2026-12-18 05:27:37 miguelmartinez119 voicebox-x-cpu2 SKIP_18wav_ya_en_destino_no_duplicar 18
+2026-12-18 05:27:37 descargaintelectual7 voicebox-x-cpu2 SKIP_18wav_ya_en_destino_no_duplicar 18
+2026-12-18 05:27:55 fernandocarrerar voicebox-y-gpu STATUS 0 18.5 SDK status QUEUED {}
+2026-12-18 05:27:55 fernandocarrerar voicebox-y-tpu SKIP_marker_existe_no_duplicar
+2026-12-18 05:27:57 desintel voicebox-x-gpu STATUS 0 20.3 SDK status QUEUED {}
+2026-12-18 05:27:58 felipeoctavi0 voicebox-x-gpu STATUS 0 20.6 SDK status QUEUED {}
+2026-12-18 05:27:58 eduardolicatero voicebox-x-gpu STATUS 0 21.0 SDK status QUEUED {}
+2026-12-18 05:27:58 descargaintelectual voicebox-x-gpu STATUS 0 21.3 SDK status QUEUED {}
+2026-12-18 05:27:59 descargaintelectual7 voicebox-x-gpu STATUS 0 21.6 SDK status QUEUED {}
+2026-12-18 05:27:59 pabloalboreda voicebox-x-gpu STATUS 0 21.9 SDK status QUEUED {}
+2026-12-18 05:28:00 miguelmartinez119 voicebox-x-gpu STATUS 0 22.7 SDK status QUEUED {}
+2026-12-18 05:28:04 FH2 DESPUES {'wav': 894, 'bytes_wav': 975584980, 'markers': 34, 'part': 0, 'riff_wave': 894, 'espera_descarga': 1}
+FH2_DONE
