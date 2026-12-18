@@ -1,0 +1,4 @@
+GF4 estado puntual desde logs, sin SDK (probe GF0 timeout 120s rc=124; API 401/403 desde 15:48 UTC):
+loops vigilante pid20287 CICLO 5 17:34:09 UTC rc=1 (~25-40s/lectura), repush pid20290 ultimo ciclo PUSH_DONE 28 17:16:13 UTC con SaveKernel 401 + GetKernelSessionStatus 403, ambos vivos 93 min sin duplicados
+sin DL nuevos desde desintel x-cpu 15:34:51 UTC; X efectivo 19R+8Q+1C descargado; kmap 7 ERROR solo lectura intacto
+GF4_DONE_LOG_EVIDENCE

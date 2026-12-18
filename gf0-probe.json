@@ -1,0 +1,7 @@
+{
+ "lecturas": 1,
+ "ok": false,
+ "resultado": "timeout 120s rc=124, sin respuesta; gf0-probe.py no alcanzo a escribir json y este registro lo documenta",
+ "target": "desintel/voicebox-x-cpu",
+ "ventana_utc": "2026-12-18T17:28Z-17:30Z aprox"
+}

@@ -1,0 +1,40 @@
+parent 683b1666f369ae9024ff28a47dd53b1bd3100ece
+inline ESTADO-GD.md 6142
+inline gd1-censo.py 7666
+inline gd1-censo.log 1222
+inline gd1-censo.json 10459
+inline gd1b-merge.py 3712
+inline gd2-download.py 1725
+inline gd2-download.log 1507
+inline gd2-download.json 4283
+inline gd3-verify.py 2380
+inline gd3-verify.log 406
+inline gd3-verify.json 690
+inline gd4-status.py 1373
+inline gd4-status.log 864
+inline gd4-status.json 348
+inline gd-lsremote.txt 57
+inline gd-push-docs.py 2527
+inline gd-push-docs.log 442
+inline ESTADO-GE.md 5703
+inline ge0-probe.py 1356
+inline ge0-probe.log 114
+inline ge0-probe.json 226
+inline ge1-censo.py 2422
+inline ge1-censo.log 1441
+inline ge1-censo.json 4989
+inline ge2-download.py 1646
+inline ge2-download.log 1689
+inline ge2-download.json 4849
+inline ge3-verify.py 2397
+inline ge3-verify.log 406
+inline ge3-verify.json 690
+inline ge4-status.log 303
+inline ge4-status.json 169
+inline ge-lsremote.txt 57
+inline ge-push-docs.py 3182
+inline ge-push-docs-blobs-intento1.log 137
+commit 7161d6bbc80c1ae32a9396242ba8a44cfb4b43a2
+ref_updated 7161d6bbc80c1ae32a9396242ba8a44cfb4b43a2
+ref_verified 7161d6bbc80c1ae32a9396242ba8a44cfb4b43a2
+GE_PUSH_DONE 7161d6bbc80c1ae32a9396242ba8a44cfb4b43a2

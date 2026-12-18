@@ -1,0 +1,12 @@
+{
+ "loops": {
+  "vigilante_pid": 20287,
+  "repush_pid": 20290,
+  "vivos": true,
+  "elapsed_min": 93
+ },
+ "x_efectivo": "19R+8Q+1C",
+ "api": "401/403 + probe GF0 timeout120 rc124",
+ "dl_nuevos_gf": 0,
+ "kmap": "7 ERROR solo lectura intacto"
+}
