@@ -1,0 +1,2 @@
+git ls-remote origin refs/heads/main: timeout 60s rc=124 sin salida (git local roto, HEAD e53fc02fadede72bbd22d36587f6df78bdc8b7e4)
+docs GF verificados por API GitHub: 09307d7dcbf5adfb4b3b57850c61c45d66f623b1	refs/heads/main (gf-push-docs.log ref_verified)

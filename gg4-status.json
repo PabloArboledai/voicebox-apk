@@ -1,0 +1,14 @@
+{
+ "loops": {
+  "vigilante_pid": 23508,
+  "repush_pid": 24942,
+  "vivos": true,
+  "relanzados_utc": "2026-12-18T18:18Z tras muerte de pid20287/20290"
+ },
+ "x_efectivo": "19R+8Q+1C",
+ "api": "401/403 + probe GG0 timeout120 rc124",
+ "dl_nuevos_gg": 0,
+ "kmap": "7 ERROR solo lectura intacto",
+ "git_local": "HEAD e53fc02 bad object, ls-remote timeout60 rc124",
+ "docs_gf_remoto": "09307d7dcbf5adfb4b3b57850c61c45d66f623b1"
+}

@@ -1,0 +1,5 @@
+GG4 estado puntual desde logs, sin SDK (probe GG0 timeout 120s rc=124; API 401/403 desde 15:48 UTC):
+loops GF vigilante pid20287 CICLO 6 17:50:52 UTC (ultima linea 18:09:02 UTC) y repush pid20290 REPUSH 6 17:57:56 UTC PUSH_DONE 28 401/403 muertos al verificar 18:13 UTC; relanzados setsid unicos vigilante pid23508 CICLO 0 18:18:10 UTC, repush pid24942 REPUSH 1 18:18:31 UTC
+sin DL nuevos desde desintel x-cpu 15:34:51 UTC; X efectivo 19R+8Q+1C descargado; kmap 7 ERROR solo lectura intacto
+git ls-remote timeout 60s rc=124, HEAD local e53fc02fadede72bbd22d36587f6df78bdc8b7e4 bad object; docs GF en remoto 09307d7dcbf5adfb4b3b57850c61c45d66f623b1 (gf-push-docs.log ref_verified)
+GG4_DONE_LOG_EVIDENCE
