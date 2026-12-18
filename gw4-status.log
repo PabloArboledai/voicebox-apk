@@ -1,0 +1,6 @@
+GW4 estado puntual desde logs + probe GW0 (1 lectura 23:45:07 UTC, 81.2s, Permission kernels.get denied; API responde pero deniega, 401/403 desde 15:48 UTC):
+sin permiso: no censo 75 SDK ni relanzamiento desintel x-cpu (regla relevo GV); no se martilla
+loops vigilante pid78285 CICLO 2 23:35:20 UTC (ultima linea 23:38:39 UTC); repush pid78284 REPUSH 3 23:45:28 UTC PUSH_DONE 28 (28x401 SaveKernel / 28x403 GetKernelSessionStatus), ambos vivos unicos 23:47 UTC elapsed 53:22 sin duplicar
+sin DL nuevos desde desintel x-cpu 15:34:51 UTC; X efectivo 19R+8Q+1C descargado sha12/12; 0 COMPLETE pendientes; kmap 7 ERROR solo lectura intacto
+git ls-remote OK: 6bb0247ae0cd817a37f28537a11e4a3e32b03d44 refs/heads/main (gw-lsremote.txt, recibo docs GV verificado); HEAD local bad object, docs GW por API GitHub
+GW4_DONE_LOG_EVIDENCE

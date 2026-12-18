@@ -1,0 +1,2 @@
+{"ts_utc": "2026-12-18T23:45:07.054188+00:00", "target": "desintel/voicebox-x-cpu", "lecturas": 1, "ok": false, "s": 81.2, "error": "ValueError: Cannot access kernel 'desintel/voicebox-x-cpu' (Permission 'kernels.get' was denied). The most likely cause is a wrong kernel slug. The benchmark_task_slug returned by get_benchmark_leaderboard differs from the actual kernel slug \u2014 use the slug from the notebook URL (kaggle.com/code/owner/KERNEL-SLU"}
+GW0_DONE
