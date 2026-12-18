@@ -1,0 +1,4 @@
+2026-12-18 06:07:44 FJ3 ANTES {'wav': 894, 'bytes_wav': 975584980, 'markers': 35, 'part': 0, 'riff_wave': 894, 'espera_descarga': 0} sha_destino (12, 0)
+2026-12-18 06:12:25 felipeoctavi0 voicebox-x-tpu DL {'intento': 1, 'dl_rc': 0, 'dl_s': 281.0, 'n_files': 27, 'n_wav': 18, 'riff_wave': 18, 'bytes_wav': 18060918, 'manifest_sha_ok': 12, 'manifest_sha_bad': 0, 'bad_names': [], 'dl_out_tail': '|██████████| 1.41M/1.41M [00:01<00:00, 893kB/s]\n100%|██████████| 1.41M/1.41M [00:01<00:00, 897kB/s]\n\n  0%|          | 0.00/1.26M [00:00<?, ?B/s]\n 79%|███████▉  | 1.00M/1.26M [00:01<00:00, 923kB/s]\n100%|██████████| 1.26M/1.26M [00:01<00:00, 933kB/s]\n100%|██████████| 1.26M/1.26M [00:01<00:00, 930kB/s]'}
+2026-12-18 06:12:31 FJ3 MOVIDO_Y_MARKER_ESCRITO_TRAS_RIFF_SHA256 {'wav': 894, 'bytes_wav': 975584980, 'markers': 36, 'part': 0, 'riff_wave': 893, 'espera_descarga': 0}
+FJ3_DONE

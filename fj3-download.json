@@ -1,0 +1,76 @@
+{
+  "ts_inicio": "2026-12-18 06:07:37",
+  "antes": {
+    "wav": 894,
+    "bytes_wav": 975584980,
+    "markers": 35,
+    "part": 0,
+    "riff_wave": 894,
+    "espera_descarga": 0
+  },
+  "destino_sha_antes": [
+    12,
+    0
+  ],
+  "intentos": [
+    {
+      "intento": 1,
+      "dl_rc": 0,
+      "dl_s": 281.0,
+      "n_files": 27,
+      "n_wav": 18,
+      "riff_wave": 18,
+      "bytes_wav": 18060918,
+      "manifest_sha_ok": 12,
+      "manifest_sha_bad": 0,
+      "bad_names": [],
+      "dl_out_tail": "|██████████| 1.41M/1.41M [00:01<00:00, 893kB/s]\n100%|██████████| 1.41M/1.41M [00:01<00:00, 897kB/s]\n\n  0%|          | 0.00/1.26M [00:00<?, ?B/s]\n 79%|███████▉  | 1.00M/1.26M [00:01<00:00, 923kB/s]\n100%|██████████| 1.26M/1.26M [00:01<00:00, 933kB/s]\n100%|██████████| 1.26M/1.26M [00:01<00:00, 930kB/s]"
+    }
+  ],
+  "final": {
+    "manifest_sha_ok": 12,
+    "manifest_sha_bad": 0,
+    "bad_names": [],
+    "files": [
+      ".ultimo-push",
+      "evidence-x.json",
+      "manifest-x.json",
+      "ref-alonso_latam_studio.opus",
+      "ref-alonso_latam_studio.wav",
+      "ref-bibi_bailas_pt.opus",
+      "ref-bibi_bailas_pt.wav",
+      "ref-daria_scione_ru.opus",
+      "ref-daria_scione_ru.wav",
+      "ref-gentleman_programming.opus",
+      "ref-gentleman_programming.wav",
+      "ref-lorenzo_chile_studio.opus",
+      "ref-lorenzo_chile_studio.wav",
+      "ref-shiyin_zh.opus",
+      "ref-shiyin_zh.wav",
+      "voicebox-x-tpu.log",
+      "x-tpu-x-motivadora-alonso_latam_studio.wav",
+      "x-tpu-x-motivadora-bibi_bailas_pt.wav",
+      "x-tpu-x-motivadora-daria_scione_ru.wav",
+      "x-tpu-x-motivadora-gentleman_programming.wav",
+      "x-tpu-x-motivadora-lorenzo_chile_studio.wav",
+      "x-tpu-x-motivadora-shiyin_zh.wav",
+      "x-tpu-x-resumen-alonso_latam_studio.wav",
+      "x-tpu-x-resumen-bibi_bailas_pt.wav",
+      "x-tpu-x-resumen-daria_scione_ru.wav",
+      "x-tpu-x-resumen-daria_scione_ru.wav.kaggle-partial",
+      "x-tpu-x-resumen-gentleman_programming.wav",
+      "x-tpu-x-resumen-lorenzo_chile_studio.wav",
+      "x-tpu-x-resumen-shiyin_zh.wav"
+    ]
+  },
+  "accion": "MOVIDO_Y_MARKER_ESCRITO_TRAS_RIFF_SHA256",
+  "despues": {
+    "wav": 894,
+    "bytes_wav": 975584980,
+    "markers": 36,
+    "part": 0,
+    "riff_wave": 893,
+    "espera_descarga": 0
+  },
+  "ts_fin": "2026-12-18 06:12:31"
+}
