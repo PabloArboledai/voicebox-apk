@@ -1,0 +1,23 @@
+parent aef08519ed9b1079f2b126cc2ad45605383dea56
+inline gj-push-docs.log 737
+inline ESTADO-GK.md 5835
+inline gk0-probe.py 1356
+inline gk0-probe.log 461
+inline gk0-probe.json 459
+inline gk1-censo.py 1989
+inline gk1-censo.log 1449
+inline gk1-censo.json 5623
+inline gk2-download.py 1646
+inline gk2-download.log 1689
+inline gk2-download.json 4849
+inline gk3-verify.py 2397
+inline gk3-verify.log 406
+inline gk3-verify.json 690
+inline gk4-status.log 807
+inline gk4-status.json 179
+inline gk-lsremote.txt 57
+inline gk-push-docs.py 2859
+commit 20a4a9a6eb4cec793c8bd9e549270b31444bd087
+ref_updated 20a4a9a6eb4cec793c8bd9e549270b31444bd087
+ref_verified 20a4a9a6eb4cec793c8bd9e549270b31444bd087
+GK_PUSH_DONE 20a4a9a6eb4cec793c8bd9e549270b31444bd087
