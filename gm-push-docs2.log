@@ -1,0 +1,23 @@
+parent 1a2c7503d05ac189affe16dd9d9832b30caded90
+inline gl-push-docs.log 737
+inline ESTADO-GM.md 6247
+inline gm0-probe.py 1356
+inline gm0-probe.log 461
+inline gm0-probe.json 459
+inline gm1-censo.py 1989
+inline gm1-censo.log 1449
+inline gm1-censo.json 5623
+inline gm2-download.py 1646
+inline gm2-download.log 1689
+inline gm2-download.json 4849
+inline gm3-verify.py 2397
+inline gm3-verify.log 406
+inline gm3-verify.json 690
+inline gm4-status.log 807
+inline gm4-status.json 677
+inline gm-lsremote.txt 57
+inline gm-push-docs.py 2859
+commit 2970e4ca069f17b0ea5d4084ed57074fb4eeb2d9
+ref_updated 2970e4ca069f17b0ea5d4084ed57074fb4eeb2d9
+ref_verified 2970e4ca069f17b0ea5d4084ed57074fb4eeb2d9
+GM_PUSH_DONE 2970e4ca069f17b0ea5d4084ed57074fb4eeb2d9

@@ -1,0 +1,6 @@
+GN4 estado puntual desde logs + probe GN0 (1 lectura 20:35:32 UTC, 8.2s, Permission kernels.get denied; API responde pero deniega, 401/403 desde 15:48 UTC):
+sin permiso: no censo 75 SDK ni relanzamiento desintel x-cpu (regla relevo GM); no se martilla
+loops vigilante pid7767 CICLO 1 20:37:20 UTC; repush pid10278 REPUSH 1 20:26:10 UTC PUSH_DONE 28 (401 SaveKernel / 403 GetKernelSessionStatus), ambos vivos unicos 20:39 UTC sin duplicar
+sin DL nuevos desde desintel x-cpu 15:34:51 UTC; X efectivo 19R+8Q+1C descargado sha12/12; 0 COMPLETE pendientes; kmap 7 ERROR solo lectura intacto
+git ls-remote OK: 2970e4ca069f17b0ea5d4084ed57074fb4eeb2d9 refs/heads/main (gn-lsremote.txt, recibo docs GM verificado); HEAD local bad object, docs GN por API GitHub
+GN4_DONE_LOG_EVIDENCE
