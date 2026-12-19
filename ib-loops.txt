@@ -1,0 +1,4 @@
+loops IB chequeo 2026-12-19T06:42:16Z: vigilante 16953 / repush 17647, sin duplicar ni relanzar
+    PID     ELAPSED CMD
+  16953       16:24 python3 fc-vigilante.py
+  17647       16:00 bash /home/hatch/workspace/voicebox-apk/fc-repush-loop.sh

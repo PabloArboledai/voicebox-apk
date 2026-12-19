@@ -1,0 +1,9 @@
+IB4 estado puntual desde logs + probe IB0 (1 lectura 2026-12-19T06:40:55.584459+00:00, 55.3s, ok=False; API deniega kernels.get, 401/403 desde 2026-12-18 15:48 UTC):
+sin permiso: no censo 75 SDK ni relanzamiento directo desintel x-cpu (regla relevo); no se martilla mas alla de loops existentes
+disco VM 96% usado, 5.6G libres de 150G - vigilar, sin borrado en este relevo
+loop pid16953 alive=True log_mtime=2026-12-19T06:37:03.748036+00:00
+loop pid17647 alive=True log_mtime=2026-12-19T06:33:16.196027+00:00
+loops vigilante 16953 / repush 17647 vivos al chequeo IB, sin duplicar ni relanzar
+X efectivo 19R+8Q+1C descargado sha12/12; 0 COMPLETE pendientes (ib2 32 candidatos, ib3 sha 12/12 x4, wav 894); kmap 7 ERROR solo lectura intacto
+git ls-remote IB OK: 95929ef35225bba46794af0e46d737b7edaffc16	refs/heads/main (ib-lsremote.txt), recibo docs IA 95929ef; HEAD local bad object, docs IB por API GitHub con parent verificado
+IB4_DONE_LOG_EVIDENCE
