@@ -1,0 +1,9 @@
+II4 estado puntual desde logs + probe II0 (1 lectura 2026-12-19T08:19:33.465285+00:00, 6.9s, ok=False; API deniega kernels.get, 401/403 desde 2026-12-18 15:48 UTC):
+sin permiso: no censo 75 SDK ni relanzamiento directo desintel x-cpu (regla relevo); no se martilla mas alla de loops existentes
+disco VM 96% usado, 5.2G libres de 150G - vigilar, sin borrado en este relevo
+loop pid3660 alive=True log_mtime=2026-12-19T08:21:25.778056+00:00
+loop pid3661 alive=True log_mtime=2026-12-19T08:21:23.698056+00:00
+loops vigilante 3660 / repush 3661 relanzados unicos setsid tras reinicio VM ~08:15 UTC (viejos 16953/17647 muertos, sin duplicar)
+X efectivo 19R+8Q+1C descargado sha12/12; 0 COMPLETE pendientes (ii2 32 candidatos, ii3 sha 12/12 x4, wav 894); kmap 7 ERROR solo lectura intacto
+git ls-remote II OK: 272c429fbdb4a1880454344e126fa1cf243d6138	refs/heads/main (ii-lsremote.txt), recibo docs IH 272c429; HEAD local bad object, docs II por API GitHub con parent verificado
+II4_DONE_LOG_EVIDENCE
