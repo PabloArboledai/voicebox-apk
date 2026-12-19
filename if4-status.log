@@ -1,0 +1,8 @@
+IF4 estado puntual desde logs + probe IF0 (1 lectura 2026-12-19T07:32:59.957558+00:00, 75.0s, ok=False; API deniega kernels.get, 401/403 desde 2026-12-18 15:48 UTC):
+sin permiso: no censo 75 SDK ni relanzamiento desintel x-cpu (regla relevo); no se martilla mas alla de loops existentes
+disco VM 97% usado, 4.4G libres de 150G - vigilar, sin borrado en este relevo
+loop pid16953 alive=True log_mtime=2026-12-19T07:34:55.815184+00:00
+loop pid17647 alive=True log_mtime=2026-12-19T07:18:11.007141+00:00
+X efectivo 19R+8Q+1C descargado sha12/12; 0 COMPLETE pendientes (if2 32 candidatos, if3 sha 12/12 x4, wav 894); kmap 7 ERROR solo lectura intacto
+git ls-remote IF OK: 6139c66f8ff6d5ed5c8e254db8dd38fccc25293e	refs/heads/main (if-lsremote.txt), recibo docs IE 6139c66; HEAD local bad object, docs IF por API GitHub con parent verificado
+IF4_DONE_LOG_EVIDENCE
