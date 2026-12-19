@@ -1,0 +1,7 @@
+HM4 estado puntual desde logs + probe HM0 (1 lectura 2026-12-19 02:43:57 UTC, 93.0s, Permission kernels.get denied; API responde pero deniega, 401/403 desde 2026-12-18 15:48 UTC):
+sin permiso: no censo 75 SDK ni relanzamiento desintel x-cpu (regla relevo); no se martilla mas alla de loops existentes
+disco VM 96% usado, 6.4G libres de 150G (02:46 UTC) - vigilar, sin borrado en este relevo
+loops vigilante pid13931 / repush pid15934 vivos 02:46 UTC sin duplicar ni reiniciar (logs vigilante mtime 02:41:11 UTC / repush 02:45:01 UTC, ciclos lentos por API denegada; repush 403 GetKernelSessionStatus, vigilante denied por kernel)
+sin DL nuevos desde desintel x-cpu 2026-12-18 15:34:51 UTC; X efectivo 19R+8Q+1C descargado sha12/12; 0 COMPLETE pendientes (hm2 32 candidatos, hm3 sha 12/12 x4, wav 894); kmap 7 ERROR solo lectura intacto
+git ls-remote HM OK rc=0: 44bbc15077567e50829d5256e24328b5ab9db2b5 refs/heads/main (hm-lsremote.txt), recibo independiente docs HL; HEAD local bad object, docs HM por API GitHub con parent verificado
+HM4_DONE_LOG_EVIDENCE
