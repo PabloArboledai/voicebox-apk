@@ -1,0 +1,11 @@
+HR4 estado puntual desde logs + probe HR0 (1 lectura 2026-12-19T04:09:31.630820+00:00, 7.8s, ok=False; API deniega kernels.get, 401/403 desde 2026-12-18 15:48 UTC):
+sin permiso: no censo 75 SDK ni relanzamiento directo desintel x-cpu (regla relevo); no se martilla mas alla de loops existentes
+disco VM 96% usado, 6.1G libres de 150G - vigilar, sin borrado en este relevo
+loop pid13931 alive=False log_mtime=2026-12-19T04:10:32.410915+00:00
+loop pid15934 alive=False log_mtime=2026-12-19T04:10:33.519915+00:00
+loop pid12815 alive=True log_mtime=2026-12-19T04:10:32.410915+00:00
+loop pid12818 alive=True log_mtime=2026-12-19T04:10:33.519915+00:00
+loops HQ 13931/15934 muertos por reinicio VM ~04:03 UTC; relanzados unicos vigilante 12815 / repush 12818, sin duplicar
+X efectivo 19R+8Q+1C descargado sha12/12; 0 COMPLETE pendientes (hr2 32 candidatos, hr3 sha 12/12 x4, wav 894); kmap 7 ERROR solo lectura intacto
+git ls-remote HR OK: daca4a335171ae8e77f73449500e0f834ff7ebe2	refs/heads/main (hr-lsremote.txt), recibo docs HQ; HEAD local bad object, docs HR por API GitHub con parent verificado
+HR4_DONE_LOG_EVIDENCE
