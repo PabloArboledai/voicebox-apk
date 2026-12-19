@@ -1,0 +1,38 @@
+{
+ "ts_utc": "2026-12-19T02:24:45+00:00",
+ "wav": 894,
+ "x": {
+  "RUNNING": 19,
+  "QUEUED": 8,
+  "COMPLETE": 1
+ },
+ "complete_pendientes_descarga": 0,
+ "censo_75": false,
+ "relanza_desintel_x_cpu": false,
+ "probe_hk0": {
+  "ok": false,
+  "s": 18.0,
+  "ts_utc": "2026-12-19T02:23:38.111187+00:00",
+  "error": "Permission kernels.get denied"
+ },
+ "loops": {
+  "vigilante_pid": 13931,
+  "repush_pid": 15934,
+  "duplicados": false,
+  "vivos": "2026-12-19T02:24:45Z",
+  "vigilante_log_mtime_utc": "2026-12-19T02:19:57Z",
+  "repush_log_mtime_utc": "2026-12-19T02:18:40Z"
+ },
+ "disco_vm": {
+  "total": "150G",
+  "usado": "142G",
+  "libre": "6.5G",
+  "pct": 96
+ },
+ "docs_hj": "eb3058e4dcc2827f5936cc4d7f4e1a29319e69be",
+ "lsremote_hk": "OK rc=0 eb3058e4dcc2827f5936cc4d7f4e1a29319e69be",
+ "kmap": {
+  "ERROR": 7,
+  "solo_lectura": true
+ }
+}
