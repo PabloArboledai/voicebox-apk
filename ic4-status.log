@@ -1,0 +1,9 @@
+IC4 estado puntual desde logs + probe IC0 (1 lectura 2026-12-19T06:55:42.142296+00:00, 110.8s, ok=False; API deniega kernels.get, 401/403 desde 2026-12-18 15:48 UTC):
+sin permiso: no censo 75 SDK ni relanzamiento directo desintel x-cpu (regla relevo); no se martilla mas alla de loops existentes
+disco VM 96% usado, 5.5G libres de 150G - vigilar, sin borrado en este relevo
+loop pid16953 alive=True log_mtime=2026-12-19T06:57:13.086088+00:00
+loop pid17647 alive=True log_mtime=2026-12-19T06:57:36.093089+00:00
+loops vigilante 16953 / repush 17647 vivos al chequeo IC, sin duplicar ni relanzar
+X efectivo 19R+8Q+1C descargado sha12/12; 0 COMPLETE pendientes (ic2 32 candidatos, ic3 sha 12/12 x4, wav 894); kmap 7 ERROR solo lectura intacto
+git ls-remote IC OK: 4834bc5326b11eb11d3144224af83fa37da11ae7	refs/heads/main (ic-lsremote.txt), recibo docs IB 4834bc5; HEAD local bad object, docs IC por API GitHub con parent verificado
+IC4_DONE_LOG_EVIDENCE
