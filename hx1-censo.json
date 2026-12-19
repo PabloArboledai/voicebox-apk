@@ -1,0 +1,226 @@
+{
+ "ts_utc": "2026-12-19T05:44:02.662296+00:00",
+ "probe_hx0": {
+  "ts_utc": "2026-12-19T05:42:17.238821+00:00",
+  "target": "desintel/voicebox-x-cpu",
+  "lecturas": 1,
+  "ok": false,
+  "s": 82.1,
+  "error": "ValueError: Cannot access kernel 'desintel/voicebox-x-cpu' (Permission 'kernels.get' was denied). The most likely cause is a wrong kernel slug. The benchmark_task_slug returned by get_benchmark_leaderboard differs from the actual kernel slug \u2014 use the slug from the notebook URL (kaggle.com/code/owner/KERNEL-SLU"
+ },
+ "api": "probe hx0 ok=False en 82.1s (2026-12-19T05:42:17.238821+00:00); 401/403 desde 2026-12-18 15:48 UTC segun repush; sin censo 75 SDK si deniega (solo si permiso), no se martilla",
+ "base_hw1": {
+  "ts_utc": "2026-12-19T05:30:25.220026+00:00",
+  "resumen_efectivo": {
+   "w": {
+    "COMPLETE": 21,
+    "QUEUED": 7
+   },
+   "x": {
+    "RUNNING": 19,
+    "QUEUED": 8,
+    "COMPLETE": 1
+   },
+   "y": {
+    "COMPLETE": 3,
+    "QUEUED": 1
+   },
+   "kmap": {
+    "ERROR": 7
+   },
+   "quota_ok": 8
+  }
+ },
+ "resumen_efectivo": {
+  "w": {
+   "COMPLETE": 21,
+   "QUEUED": 7
+  },
+  "x": {
+   "RUNNING": 19,
+   "QUEUED": 8,
+   "COMPLETE": 1
+  },
+  "y": {
+   "COMPLETE": 3,
+   "QUEUED": 1
+  },
+  "kmap": {
+   "ERROR": 7
+  },
+  "quota_ok": 8
+ },
+ "quota_8": {
+  "descargaintelectual": {
+   "fuente": "gd1 2026-12-18T15:41Z",
+   "ok": true,
+   "data": {
+    "quotaRefreshTime": "2026-12-19T00:00:00.000Z",
+    "gpuQuota": {
+     "timeUsed": "0s",
+     "timeReserved": "0s",
+     "totalTimeAllowed": "21600s",
+     "minimumTimeAllowed": "21600s",
+     "hasEverRun": true
+    },
+    "tpuQuota": {
+     "timeUsed": "0s",
+     "timeReserved": "0s",
+     "totalTimeAllowed": "72000s",
+     "minimumTimeAllowed": "72000s"
+    }
+   }
+  },
+  "felipeoctavi0": {
+   "fuente": "gd1 2026-12-18T15:41Z",
+   "ok": true,
+   "data": {
+    "quotaRefreshTime": "2026-12-19T00:00:00.000Z",
+    "gpuQuota": {
+     "timeUsed": "0s",
+     "timeReserved": "0s",
+     "totalTimeAllowed": "21600s",
+     "minimumTimeAllowed": "21600s",
+     "hasEverRun": true
+    },
+    "tpuQuota": {
+     "timeUsed": "0s",
+     "timeReserved": "0s",
+     "totalTimeAllowed": "72000s",
+     "minimumTimeAllowed": "72000s"
+    }
+   }
+  },
+  "eduardolicatero": {
+   "fuente": "gd1 2026-12-18T15:41Z",
+   "ok": true,
+   "data": {
+    "quotaRefreshTime": "2026-12-19T00:00:00.000Z",
+    "gpuQuota": {
+     "timeUsed": "0s",
+     "timeReserved": "0s",
+     "totalTimeAllowed": "21600s",
+     "minimumTimeAllowed": "21600s",
+     "hasEverRun": true
+    },
+    "tpuQuota": {
+     "timeUsed": "0s",
+     "timeReserved": "0s",
+     "totalTimeAllowed": "72000s",
+     "minimumTimeAllowed": "72000s"
+    }
+   }
+  },
+  "miguelmartinez119": {
+   "fuente": "gd1 2026-12-18T15:41Z",
+   "ok": true,
+   "data": {
+    "quotaRefreshTime": "2026-12-19T00:00:00.000Z",
+    "gpuQuota": {
+     "timeUsed": "0s",
+     "timeReserved": "0s",
+     "totalTimeAllowed": "21600s",
+     "minimumTimeAllowed": "21600s",
+     "hasEverRun": true
+    },
+    "tpuQuota": {
+     "timeUsed": "0s",
+     "timeReserved": "0s",
+     "totalTimeAllowed": "72000s",
+     "minimumTimeAllowed": "72000s"
+    }
+   }
+  },
+  "pabloalboreda": {
+   "fuente": "gd1 2026-12-18T15:41Z",
+   "ok": true,
+   "data": {
+    "quotaRefreshTime": "2026-12-19T00:00:00.000Z",
+    "gpuQuota": {
+     "timeUsed": "0s",
+     "timeReserved": "0s",
+     "totalTimeAllowed": "21600s",
+     "minimumTimeAllowed": "21600s",
+     "hasEverRun": true
+    },
+    "tpuQuota": {
+     "timeUsed": "0s",
+     "timeReserved": "0s",
+     "totalTimeAllowed": "72000s",
+     "minimumTimeAllowed": "72000s"
+    }
+   }
+  },
+  "descargaintelectual7": {
+   "fuente": "gd1 2026-12-18T15:41Z",
+   "ok": true,
+   "data": {
+    "quotaRefreshTime": "2026-12-19T00:00:00.000Z",
+    "gpuQuota": {
+     "timeUsed": "0s",
+     "timeReserved": "0s",
+     "totalTimeAllowed": "21600s",
+     "minimumTimeAllowed": "21600s",
+     "hasEverRun": true
+    },
+    "tpuQuota": {
+     "timeUsed": "0s",
+     "timeReserved": "0s",
+     "totalTimeAllowed": "72000s",
+     "minimumTimeAllowed": "72000s"
+    }
+   }
+  },
+  "fernandocarrerar": {
+   "fuente": "gd1 2026-12-18T15:41Z",
+   "ok": true,
+   "data": {
+    "quotaRefreshTime": "2026-12-19T00:00:00.000Z",
+    "gpuQuota": {
+     "timeUsed": "0s",
+     "timeReserved": "0s",
+     "totalTimeAllowed": "21600s",
+     "minimumTimeAllowed": "21600s",
+     "hasEverRun": true
+    },
+    "tpuQuota": {
+     "timeUsed": "0s",
+     "timeReserved": "0s",
+     "totalTimeAllowed": "72000s",
+     "minimumTimeAllowed": "72000s"
+    }
+   }
+  },
+  "desintel": {
+   "fuente": "gc1 2026-12-18T13:51Z (gd1 sin lectura, timeout+401/403)",
+   "ok": true,
+   "data": {
+    "quotaRefreshTime": "2026-12-19T00:00:00.000Z",
+    "gpuQuota": {
+     "timeUsed": "0s",
+     "timeReserved": "0s",
+     "totalTimeAllowed": "21600s",
+     "minimumTimeAllowed": "21600s",
+     "hasEverRun": true
+    },
+    "tpuQuota": {
+     "timeUsed": "0s",
+     "timeReserved": "0s",
+     "totalTimeAllowed": "72000s",
+     "minimumTimeAllowed": "72000s"
+    }
+   }
+  }
+ },
+ "wav": {
+  "count": 894,
+  "bytes": 975584980,
+  "riff": 894,
+  "markers": 35,
+  "espera": [
+   "desintel-voicebox-x-cpu"
+  ],
+  "part": 0,
+  "zero": 0
+ }
+}

@@ -1,0 +1,9 @@
+HX4 estado puntual desde logs + probe HX0 (1 lectura 2026-12-19T05:42:17.238821+00:00, 82.1s, ok=False; API deniega kernels.get, 401/403 desde 2026-12-18 15:48 UTC):
+sin permiso: no censo 75 SDK ni relanzamiento directo desintel x-cpu (regla relevo); no se martilla mas alla de loops existentes
+disco VM 96% usado, 5.7G libres de 150G - vigilar, sin borrado en este relevo
+loop pid12815 alive=True log_mtime=2026-12-19T05:39:25.795854+00:00
+loop pid12818 alive=True log_mtime=2026-12-19T05:40:43.359853+00:00
+loops vigilante 12815 / repush 12818 vivos, sin duplicar ni relanzar
+X efectivo 19R+8Q+1C descargado sha12/12; 0 COMPLETE pendientes (hx2 32 candidatos, hx3 sha 12/12 x4, wav 894); kmap 7 ERROR solo lectura intacto
+git ls-remote HX OK: 1ce5473a8ca934295ad3110590e1a8bab853de07	refs/heads/main (hx-lsremote.txt), recibo docs HW 1ce5473; HEAD local bad object, docs HX por API GitHub con parent verificado
+HX4_DONE_LOG_EVIDENCE
