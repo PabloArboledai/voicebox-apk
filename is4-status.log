@@ -1,0 +1,8 @@
+IS4 probe IS0 1 lectura 2026-12-19T10:19:12.949255+00:00, 39.0s, ok=False; API deniega kernels.get, 401/403 desde 2026-12-18 15:48 UTC
+sin permiso: no censo 75 SDK ni relanzamiento directo desintel x-cpu; loops 15705/15706 vivos setsid, sin duplicar ni reiniciar
+disco VM 96% usado, 5.6G libres de 150G - vigilar, sin borrado en este relevo
+loop vigilante pid15705 sid=15705 alive=True cmd=python3 fc-vigilante.py log_mtime=2026-12-19T10:17:26.570410+00:00
+loop repush pid15706 sid=15706 alive=True cmd=bash /home/hatch/workspace/voicebox-apk/fc-repush-loop.sh log_mtime=2026-12-19T10:15:55.952407+00:00
+X efectivo 19R+8Q+1C descargado sha12/12; 0 COMPLETE pendientes (is2 32 candidatos, is3 sha 12/12 x4, wav 894); kmap 7 ERROR solo lectura intacto
+git ls-remote IS antes de push: 32e1bc1630d7df72d206044997fb7c4d6790b8b4	refs/heads/main (is-lsremote.txt) = docs IR; docs IR 32e1bc1, push IS por API GitHub con parent verificado
+IS4_DONE

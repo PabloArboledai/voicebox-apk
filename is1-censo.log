@@ -1,0 +1,12 @@
+IS1 2026-12-19T10:20:07.967034+00:00 probe 39.0 s ok False
+RESUMEN_EFECTIVO {"w": {"COMPLETE": 21, "QUEUED": 7}, "x": {"RUNNING": 19, "QUEUED": 8, "COMPLETE": 1}, "y": {"COMPLETE": 3, "QUEUED": 1}, "kmap": {"ERROR": 7}, "quota_ok": 8}
+WAV {"count": 894, "bytes": 975584980, "riff": 894, "markers": 35, "espera": ["desintel-voicebox-x-cpu"], "part": 0, "zero": 0}
+descargaintelectual gd1 2026-12-18T15:41Z gpu_used 0s gpu_total 21600s tpu_used 0s tpu_total 72000s refresh 2026-12-19T00:00:00.000Z
+felipeoctavi0 gd1 2026-12-18T15:41Z gpu_used 0s gpu_total 21600s tpu_used 0s tpu_total 72000s refresh 2026-12-19T00:00:00.000Z
+eduardolicatero gd1 2026-12-18T15:41Z gpu_used 0s gpu_total 21600s tpu_used 0s tpu_total 72000s refresh 2026-12-19T00:00:00.000Z
+miguelmartinez119 gd1 2026-12-18T15:41Z gpu_used 0s gpu_total 21600s tpu_used 0s tpu_total 72000s refresh 2026-12-19T00:00:00.000Z
+pabloalboreda gd1 2026-12-18T15:41Z gpu_used 0s gpu_total 21600s tpu_used 0s tpu_total 72000s refresh 2026-12-19T00:00:00.000Z
+descargaintelectual7 gd1 2026-12-18T15:41Z gpu_used 0s gpu_total 21600s tpu_used 0s tpu_total 72000s refresh 2026-12-19T00:00:00.000Z
+fernandocarrerar gd1 2026-12-18T15:41Z gpu_used 0s gpu_total 21600s tpu_used 0s tpu_total 72000s refresh 2026-12-19T00:00:00.000Z
+desintel gc1 2026-12-18T13:51Z (gd1 sin lectura, timeout+401/403) gpu_used 0s gpu_total 21600s tpu_used 0s tpu_total 72000s refresh 2026-12-19T00:00:00.000Z
+IS1_DONE
