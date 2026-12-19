@@ -1,0 +1,8 @@
+HP4 estado puntual desde logs + probe HP0 (1 lectura 2026-12-19T03:26:30.045740+00:00, 65.9s, ok=False; API deniega kernels.get, 401/403 desde 2026-12-18 15:48 UTC):
+sin permiso: no censo 75 SDK ni relanzamiento desintel x-cpu (regla relevo); no se martilla mas alla de loops existentes
+disco VM 96% usado, 6.2G libres de 150G - vigilar, sin borrado en este relevo
+loop pid13931 alive=True log_mtime=2026-12-19T03:32:55.974404+00:00
+loop pid15934 alive=True log_mtime=2026-12-19T03:26:35.046406+00:00
+X efectivo 19R+8Q+1C descargado sha12/12; 0 COMPLETE pendientes (hp2 32 candidatos, hp3 sha 12/12 x4, wav 894); kmap 7 ERROR solo lectura intacto
+git ls-remote HP OK: 9fd765318a27542fc8d5287cf116b38f821f691e	refs/heads/main (hp-lsremote.txt), recibo docs HO; HEAD local bad object, docs HP por API GitHub con parent verificado
+HP4_DONE_LOG_EVIDENCE
