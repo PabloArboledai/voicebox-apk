@@ -1,0 +1,9 @@
+IK4 estado puntual desde logs + probe IK0 (1 lectura 2026-12-19T08:29:59.940607+00:00, 36.7s, ok=False; API deniega kernels.get, 401/403 desde 2026-12-18 15:48 UTC):
+sin permiso: no censo 75 SDK ni relanzamiento directo desintel x-cpu (regla relevo); no se martilla mas alla de loops existentes
+disco VM 97% usado, 5.1G libres de 150G - vigilar, sin borrado en este relevo
+loop pid3660 alive=True log_mtime=2026-12-19T08:23:02.301056+00:00
+loop pid3661 alive=True log_mtime=2026-12-19T08:21:35.810056+00:00
+loops vigilante 3660 / repush 3661 vivos desde II 08:19:50 UTC, sin duplicar en IK
+X efectivo 19R+8Q+1C descargado sha12/12; 0 COMPLETE pendientes (ik2 32 candidatos, ik3 sha 12/12 x4, wav 894); kmap 7 ERROR solo lectura intacto
+git ls-remote IK OK: 86dab72da3d0fc083a70f0b7519c73cedc8f31d0	refs/heads/main (ik-lsremote.txt), recibo docs IJ 86dab72; HEAD local bad object, docs IK por API GitHub con parent verificado
+IK4_DONE_LOG_EVIDENCE
