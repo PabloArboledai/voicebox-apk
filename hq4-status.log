@@ -1,0 +1,8 @@
+HQ4 estado puntual desde logs + probe HQ0 (1 lectura 2026-12-19T03:54:11.993555+00:00, 63.6s, ok=False; API deniega kernels.get, 401/403 desde 2026-12-18 15:48 UTC):
+sin permiso: no censo 75 SDK ni relanzamiento desintel x-cpu (regla relevo); no se martilla mas alla de loops existentes
+disco VM 96% usado, 6.1G libres de 150G - vigilar, sin borrado en este relevo
+loop pid13931 alive=True log_mtime=2026-12-19T03:48:29.756400+00:00
+loop pid15934 alive=True log_mtime=2026-12-19T03:47:37.220401+00:00
+X efectivo 19R+8Q+1C descargado sha12/12; 0 COMPLETE pendientes (hq2 32 candidatos, hq3 sha 12/12 x4, wav 894); kmap 7 ERROR solo lectura intacto
+git ls-remote HQ OK: bbf96543568e3c44461664d9d7f60f1b1e9790d2	refs/heads/main (hq-lsremote.txt), recibo docs HP; HEAD local bad object, docs HQ por API GitHub con parent verificado
+HQ4_DONE_LOG_EVIDENCE
