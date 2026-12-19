@@ -1,0 +1,9 @@
+IN4 estado puntual desde logs + probe IN0 (1 lectura 2026-12-19T09:14:44.916419+00:00, 84.6s, ok=False; API deniega kernels.get, 401/403 desde 2026-12-18 15:48 UTC):
+sin permiso: no censo 75 SDK ni relanzamiento directo desintel x-cpu (regla relevo); no se martilla mas alla de loops existentes
+disco VM 97% usado, 5.0G libres de 150G - vigilar, sin borrado en este relevo
+loop pid3660 alive=True log_mtime=2026-12-19T09:14:21.432043+00:00
+loop pid3661 alive=True log_mtime=2026-12-19T09:10:03.551044+00:00
+loops vigilante 3660 / repush 3661 vivos desde II 08:19:50 UTC, sin duplicar en IN
+X efectivo 19R+8Q+1C descargado sha12/12; 0 COMPLETE pendientes (in2 32 candidatos, in3 sha 12/12 x4, wav 894); kmap 7 ERROR solo lectura intacto
+git ls-remote IN OK: d5232b339c27ff88573f62943da038086804c402	refs/heads/main (in-lsremote.txt), recibo docs IM d5232b3; HEAD local bad object, docs IN por API GitHub con parent verificado
+IN4_DONE_LOG_EVIDENCE
