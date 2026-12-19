@@ -1,0 +1,103 @@
+{
+ "probe_hu0": {
+  "ts_utc": "2026-12-19T05:02:52.312065+00:00",
+  "target": "desintel/voicebox-x-cpu",
+  "lecturas": 1,
+  "ok": false,
+  "s": 79.3,
+  "error": "ValueError: Cannot access kernel 'desintel/voicebox-x-cpu' (Permission 'kernels.get' was denied). The most likely cause is a wrong kernel slug. The benchmark_task_slug returned by get_benchmark_leaderboard differs from the actual kernel slug \u2014 use the slug from the notebook URL (kaggle.com/code/owner/KERNEL-SLU"
+ },
+ "resumen": {
+  "w": {
+   "COMPLETE": 21,
+   "QUEUED": 7
+  },
+  "x": {
+   "RUNNING": 19,
+   "QUEUED": 8,
+   "COMPLETE": 1
+  },
+  "y": {
+   "COMPLETE": 3,
+   "QUEUED": 1
+  },
+  "kmap": {
+   "ERROR": 7
+  },
+  "quota_ok": 8
+ },
+ "wav": {
+  "count": 894,
+  "bytes": 975584980,
+  "riff": 894,
+  "markers": 35,
+  "espera": [
+   "desintel-voicebox-x-cpu"
+  ],
+  "part": 0,
+  "zero": 0
+ },
+ "download": {
+  "candidatos": 32,
+  "complete_sin_marker": 0,
+  "pendientes_reales": 0
+ },
+ "verify": {
+  "targets": {
+   "miguelmartinez119-voicebox-x-cpu2": {
+    "sha_ok": 12,
+    "sha_total": 12,
+    "marker": false,
+    "wav": 18,
+    "bad": []
+   },
+   "descargaintelectual7-voicebox-x-tpu": {
+    "sha_ok": 12,
+    "sha_total": 12,
+    "marker": false,
+    "wav": 18,
+    "bad": []
+   },
+   "descargaintelectual-voicebox-x-cpu2": {
+    "sha_ok": 12,
+    "sha_total": 12,
+    "marker": false,
+    "wav": 18,
+    "bad": []
+   },
+   "desintel-voicebox-x-cpu": {
+    "sha_ok": 12,
+    "sha_total": 12,
+    "marker": true,
+    "wav": 18,
+    "bad": []
+   }
+  },
+  "totals": {
+   "wav": 894,
+   "bytes": 975584980,
+   "riff": 894,
+   "markers": 35,
+   "espera": [
+    "desintel-voicebox-x-cpu"
+   ],
+   "part": 0,
+   "zero": 0
+  }
+ },
+ "loops": {
+  "12815": {
+   "alive": true,
+   "log": "/home/hatch/workspace/voicebox-apk/fc-vigilante.log",
+   "log_mtime_utc": "2026-12-19T04:58:44.719882+00:00"
+  },
+  "12818": {
+   "alive": true,
+   "log": "/home/hatch/fc-repush.log",
+   "log_mtime_utc": "2026-12-19T04:58:45.286881+00:00"
+  }
+ },
+ "disco_pct": 96,
+ "disco_libre_gib": 5.9,
+ "lsremote": "c0995cd273a6a200e2074f485e40e92a34482046\trefs/heads/main"
+}

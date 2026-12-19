@@ -1,0 +1,8 @@
+HU4 estado puntual desde logs + probe HU0 (1 lectura 2026-12-19T05:02:52.312065+00:00, 79.3s, ok=False; API deniega kernels.get, 401/403 desde 2026-12-18 15:48 UTC):
+sin permiso: no censo 75 SDK ni relanzamiento desintel x-cpu (regla relevo); no se martilla mas alla de loops existentes
+disco VM 96% usado, 5.9G libres de 150G - vigilar, sin borrado en este relevo
+loop pid12815 alive=True log_mtime=2026-12-19T04:58:44.719882+00:00
+loop pid12818 alive=True log_mtime=2026-12-19T04:58:45.286881+00:00
+X efectivo 19R+8Q+1C descargado sha12/12; 0 COMPLETE pendientes (hu2 32 candidatos, hu3 sha 12/12 x4, wav 894); kmap 7 ERROR solo lectura intacto
+git ls-remote HU OK: c0995cd273a6a200e2074f485e40e92a34482046	refs/heads/main (hu-lsremote.txt), recibo docs HT; HEAD local bad object, docs HU por API GitHub con parent verificado
+HU4_DONE_LOG_EVIDENCE
