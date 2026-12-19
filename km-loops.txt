@@ -1,0 +1,5 @@
+2026-12-19T18:41:34Z
+    PID    PPID     SID     ELAPSED CMD
+  16016       1   16016       22:19 python3 fc-vigilante.py
+  16018       1   16018       22:19 bash /home/hatch/workspace/voicebox-apk/fc-repush-loop.sh
+sin duplicar: no se relanza, pids KL vivos
