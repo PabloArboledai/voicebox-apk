@@ -1,0 +1,9 @@
+IM4 estado puntual desde logs + probe IM0 (1 lectura 2026-12-19T08:54:38.334122+00:00, 96.1s, ok=False; API deniega kernels.get, 401/403 desde 2026-12-18 15:48 UTC):
+sin permiso: no censo 75 SDK ni relanzamiento directo desintel x-cpu (regla relevo); no se martilla mas alla de loops existentes
+disco VM 97% usado, 4.0G libres de 150G - vigilar, sin borrado en este relevo
+loop pid3660 alive=True log_mtime=2026-12-19T08:59:53.040047+00:00
+loop pid3661 alive=True log_mtime=2026-12-19T08:49:09.044088+00:00
+loops vigilante 3660 / repush 3661 vivos desde II 08:19:50 UTC, sin duplicar en IM
+X efectivo 19R+8Q+1C descargado sha12/12; 0 COMPLETE pendientes (im2 32 candidatos, im3 sha 12/12 x4, wav 894); kmap 7 ERROR solo lectura intacto
+git ls-remote IM OK: 4ec978b46738b9ee43b7c7e14328dd3891bc24bc	refs/heads/main (im-lsremote.txt), recibo docs IL 4ec978b; HEAD local bad object, docs IM por API GitHub con parent verificado
+IM4_DONE_LOG_EVIDENCE
