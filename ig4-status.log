@@ -1,0 +1,8 @@
+IG4 estado puntual desde logs + probe IG0 (1 lectura 2026-12-19T07:48:21.188237+00:00, 104.4s, ok=False; API deniega kernels.get, 401/403 desde 2026-12-18 15:48 UTC):
+sin permiso: no censo 75 SDK ni relanzamiento desintel x-cpu (regla relevo); no se martilla mas alla de loops existentes
+disco VM 96% usado, 5.3G libres de 150G - vigilar, sin borrado en este relevo
+loop pid16953 alive=True log_mtime=2026-12-19T07:50:13.452223+00:00
+loop pid17647 alive=True log_mtime=2026-12-19T07:38:48.671194+00:00
+X efectivo 19R+8Q+1C descargado sha12/12; 0 COMPLETE pendientes (ig2 32 candidatos, ig3 sha 12/12 x4, wav 894); kmap 7 ERROR solo lectura intacto
+git ls-remote IG OK: 028f24ebfe24f76eab91d46583bad5eb3f2099f5	refs/heads/main (ig-lsremote.txt), recibo docs IF 028f24e; HEAD local bad object, docs IG por API GitHub con parent verificado
+IG4_DONE_LOG_EVIDENCE
