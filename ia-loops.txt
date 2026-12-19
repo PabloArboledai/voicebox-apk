@@ -1,0 +1,4 @@
+boot VM 2026-12-19 06:14 UTC; loops viejos 12815/12818 muertos (sin /proc), relanzados unicos setsid IA
+    PID     ELAPSED CMD
+  16953       00:44 python3 fc-vigilante.py
+  17647       00:20 bash /home/hatch/workspace/voicebox-apk/fc-repush-loop.sh

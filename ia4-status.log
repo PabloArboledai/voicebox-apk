@@ -1,0 +1,9 @@
+IA4 estado puntual desde logs + probe IA0 (1 lectura 2026-12-19T06:25:31.582547+00:00, 10.4s, ok=False; API deniega kernels.get, 401/403 desde 2026-12-18 15:48 UTC):
+sin permiso: no censo 75 SDK ni relanzamiento directo desintel x-cpu (regla relevo); no se martilla mas alla de loops existentes
+disco VM 96% usado, 5.6G libres de 150G - vigilar, sin borrado en este relevo
+loop pid16953 alive=True log_mtime=2026-12-19T06:26:59.055011+00:00
+loop pid17647 alive=True log_mtime=2026-12-19T06:26:16.710860+00:00
+loops vigilante 16953 / repush 17647 relanzados unicos setsid tras reboot VM 2026-12-19 06:14 UTC (viejos 12815/12818 sin /proc), sin duplicar
+X efectivo 19R+8Q+1C descargado sha12/12; 0 COMPLETE pendientes (ia2 32 candidatos, ia3 sha 12/12 x4, wav 894); kmap 7 ERROR solo lectura intacto
+git ls-remote IA OK: 4942f6398db8fc2ca3e23efcb9a8d16e84876ff5	refs/heads/main (ia-lsremote.txt), recibo docs HZ 4942f63; HEAD local bad object, docs IA por API GitHub con parent verificado
+IA4_DONE_LOG_EVIDENCE
