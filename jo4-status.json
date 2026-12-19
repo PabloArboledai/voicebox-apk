@@ -1,0 +1,11 @@
+{
+ "ts_utc": "2026-12-19T13:56:01.569992+00:00",
+ "loops_ps": "    PID    PPID     SID     ELAPSED CMD\n  26160       1   26160    01:35:10 python3 fc-vigilante.py\n  26161       1   26161    01:35:10 bash /home/hatch/workspace/voicebox-apk/fc-repush-loop.sh\n",
+ "disco": {
+  "total": 161042399232,
+  "used": 152117567488,
+  "free": 6636544000,
+  "pct_used": 94.5
+ },
+ "parent_lsremote": "dc251b419f80bb20383501937debb14e2b97cb96"
+}
