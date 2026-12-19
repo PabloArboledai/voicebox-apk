@@ -1,0 +1,8 @@
+JB4 estado puntual desde logs + probe JB0 (1 lectura 2026-12-19T12:19:45.048962+00:00, 32.7s, ok=False; API deniega kernels.get, 401/403 desde 2026-12-18 15:48 UTC):
+sin permiso: no censo 75 SDK ni relanzamiento directo desintel x-cpu (regla relevo); loops relanzados unicos setsid 26160/26161 tras muerte 15705/15706
+disco VM 97% usado, 5.2G libres de 150G - vigilar, sin borrado en este relevo
+loop pid26160 alive=True log_mtime=2026-12-19T12:20:51.212224+00:00
+loop pid26161 alive=True log_mtime=2026-12-19T12:20:52.447707+00:00
+X efectivo 19R+8Q+1C descargado sha12/12; 0 COMPLETE pendientes (jb2 32 candidatos, jb3 sha 12/12 x4, wav 894); kmap 7 ERROR solo lectura intacto
+git ls-remote JB OK: 8167672b36027bbb8b6009122e344d4c604b4182	refs/heads/main (jb-lsremote.txt), recibo docs JA 8167672; docs JB por API GitHub con parent verificado
+JB4_DONE_LOG_EVIDENCE
