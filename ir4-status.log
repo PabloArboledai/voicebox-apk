@@ -1,0 +1,8 @@
+IR4 probe IR0 1 lectura 2026-12-19T10:12:45.970917+00:00, 8.2s, ok=False; API deniega kernels.get, 401/403 desde 2026-12-18 15:48 UTC
+sin permiso: no censo 75 SDK ni relanzamiento directo desintel x-cpu; loops relanzados setsid unicos tras restart (3660/3661 muertos)
+disco VM 96% usado, 5.6G libres de 150G - vigilar, sin borrado en este relevo
+loop vigilante pid15705 sid=15705 alive=True cmd=python3 fc-vigilante.py log_mtime=2026-12-19T10:14:12.720404+00:00
+loop repush pid15706 sid=15706 alive=True cmd=bash /home/hatch/workspace/voicebox-apk/fc-repush-loop.sh log_mtime=2026-12-19T10:14:14.617404+00:00
+X efectivo 19R+8Q+1C descargado sha12/12; 0 COMPLETE pendientes (ir2 32 candidatos, ir3 sha 12/12 x4, wav 894); kmap 7 ERROR solo lectura intacto
+git ls-remote IR antes de push: b351aebe5e36013300cbb728e6bd01d2eb89c499	refs/heads/main (ir-lsremote.txt) = docs IP; IQ sin commit en remoto, push IQ+IR por API GitHub con parent verificado
+IR4_DONE

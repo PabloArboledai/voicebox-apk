@@ -1,0 +1,9 @@
+IQ4 estado puntual desde logs + probe IQ0 (1 lectura 2026-12-19T09:52:41.751799+00:00, 120.4s, ok=False; API deniega kernels.get, 401/403 desde 2026-12-18 15:48 UTC):
+sin permiso: no censo 75 SDK ni relanzamiento directo desintel x-cpu (regla relevo); no se martilla mas alla de loops existentes
+disco VM 96% usado, 5.6G libres de 150G - vigilar, sin borrado en este relevo
+loop pid3660 alive=True log_mtime=2026-12-19T09:55:01.967034+00:00
+loop pid3661 alive=True log_mtime=2026-12-19T09:52:24.685035+00:00
+loops vigilante 3660 / repush 3661 vivos desde II 08:19:50 UTC, sin duplicar en IQ
+X efectivo 19R+8Q+1C descargado sha12/12; 0 COMPLETE pendientes (iq2 32 candidatos, iq3 sha 12/12 x4, wav 894); kmap 7 ERROR solo lectura intacto
+git ls-remote IQ OK: b351aebe5e36013300cbb728e6bd01d2eb89c499	refs/heads/main (iq-lsremote.txt), recibo docs IP b351aeb; HEAD local bad object, docs IQ por API GitHub con parent verificado
+IQ4_DONE_LOG_EVIDENCE
