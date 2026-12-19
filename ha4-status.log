@@ -1,0 +1,7 @@
+HA4 estado puntual desde logs + probe HA0 (1 lectura 2026-12-19 00:17:52 UTC, 38.1s, Permission kernels.get denied; API responde pero deniega, 401/403 desde 2026-12-18 15:48 UTC):
+sin permiso: no censo 75 SDK ni relanzamiento desintel x-cpu (regla relevo); no se martilla mas alla de loops existentes
+disco VM 96% usado, 6.8G libres de 150G (00:19 UTC) - vigilar, sin borrado en este relevo
+loops vigilante pid7151 / repush pid8005 vivos 00:19 UTC (elapsed 14:02 / 13:24), sin duplicar ni relanzar; vigilante ultima linea 00:09:59 UTC, repush PUSH_DONE 28 con 401/403
+sin DL nuevos desde desintel x-cpu 2026-12-18 15:34:51 UTC; X efectivo 19R+8Q+1C descargado sha12/12; 0 COMPLETE pendientes (ha2 32 candidatos); kmap 7 ERROR solo lectura intacto
+git ls-remote OK: c284a39b99c56fd7c87d6be2fe433ffa190d9713 refs/heads/main (ha-lsremote.txt, recibo docs GX verificado); GZ incompleto bootstrap DB sin archivos propios; HEAD local bad object, docs HA por API GitHub
+HA4_DONE_LOG_EVIDENCE
