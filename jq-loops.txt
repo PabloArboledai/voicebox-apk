@@ -1,0 +1,8 @@
+vigilante_pid=16074
+repush_pid=16075
+16074 python3 fc-vigilante.py
+16075 bash /home/hatch/workspace/voicebox-apk/fc-repush-loop.sh
+    PID    PPID     SID     ELAPSED CMD
+  16074   16071   16074       00:05 python3 fc-vigilante.py
+  16075   16071   16075       00:05 bash /home/hatch/workspace/voicebox-apk/fc-repush-loop.sh
+JQ_LOOPS_RELAUNCHED 2026-12-19T14:13:05Z
