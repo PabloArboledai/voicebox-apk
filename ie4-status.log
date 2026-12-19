@@ -1,0 +1,8 @@
+IE4 estado puntual desde logs + probe IE0 (1 lectura 2026-12-19T07:20:03.820050+00:00, 54.6s, ok=False; API deniega kernels.get, 401/403 desde 2026-12-18 15:48 UTC):
+sin permiso: no censo 75 SDK ni relanzamiento desintel x-cpu (regla relevo); no se martilla mas alla de loops existentes
+disco VM 96% usado, 5.4G libres de 150G - vigilar, sin borrado en este relevo
+loop pid16953 alive=True log_mtime=2026-12-19T07:21:15.400149+00:00
+loop pid17647 alive=True log_mtime=2026-12-19T07:18:11.007141+00:00
+X efectivo 19R+8Q+1C descargado sha12/12; 0 COMPLETE pendientes (ie2 32 candidatos, ie3 sha 12/12 x4, wav 894); kmap 7 ERROR solo lectura intacto
+git ls-remote IE OK: 6aacf87448c03ae817bc09dca46bdc112ae830af	refs/heads/main (ie-lsremote.txt), recibo docs ID 6aacf87; HEAD local bad object, docs IE por API GitHub con parent verificado
+IE4_DONE_LOG_EVIDENCE
