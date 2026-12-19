@@ -1,0 +1,8 @@
+KK4 estado puntual desde logs + probe KK0 (1 lectura 2026-12-19T18:18:35.549121+00:00, 22.3s, ok=False; API deniega kernels.get, 401/403 desde 2026-12-18 15:48 UTC):
+sin permiso: no censo 75 SDK ni relanzamiento directo desintel x-cpu (regla relevo); loops 16016/16018 vivos PPID1 sin duplicar
+disco VM 97% usado, 5.0G libres de 150G - vigilar, sin borrado en este relevo
+loop pid16016 alive=True log_mtime=2026-12-19T18:19:16.472063+00:00
+loop pid16018 alive=True log_mtime=2026-12-19T18:19:17.086623+00:00
+X efectivo 19R+8Q+1C descargado sha12/12; 0 COMPLETE pendientes (kk2 32 candidatos, kk3 sha 12/12 x4, wav 894); kmap 7 ERROR solo lectura intacto
+git ls-remote KK OK: 5e1fc429b341df3f7d452e782f61f9a517c4125a	refs/heads/main (kk-lsremote.txt), recibo docs KI 5e1fc42; docs KK por API GitHub con parent verificado
+KK4_DONE_LOG_EVIDENCE
