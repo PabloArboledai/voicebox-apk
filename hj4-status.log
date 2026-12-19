@@ -1,0 +1,7 @@
+HJ4 estado puntual desde logs + probe HJ0 (1 lectura 2026-12-19 02:14:52 UTC, 12.1s, Permission kernels.get denied; API responde pero deniega, 401/403 desde 2026-12-18 15:48 UTC):
+sin permiso: no censo 75 SDK ni relanzamiento desintel x-cpu (regla relevo); no se martilla mas alla de loops existentes
+disco VM 96% usado, 6.5G libres de 150G (02:17 UTC) - vigilar, sin borrado en este relevo
+loops ex-vigilante pid7151 / ex-repush pid8005 muertos al verificar 02:13 UTC (sin procesos; logs parados 02:01/01:56 UTC); relanzados setsid unicos sin duplicar: vigilante pid13931 CICLO 0 02:15:41 UTC, repush pid15934 REPUSH 1 02:16:22 UTC (primer intento repush fallo por ruta relativa, relanzado con ruta absoluta); vivos 02:17 UTC, repush con 401 SaveKernel / 403 GetKernelSessionStatus
+sin DL nuevos desde desintel x-cpu 2026-12-18 15:34:51 UTC; X efectivo 19R+8Q+1C descargado sha12/12; 0 COMPLETE pendientes (hj2 32 candidatos, hj3 sha 12/12 x4, wav 894); kmap 7 ERROR solo lectura intacto
+git ls-remote HJ OK rc=0: 7bddb307d9420a28f60be40d701532b80816e1a0 refs/heads/main (hj-lsremote.txt), recibo independiente docs HI (parent HH d69a833); HEAD local bad object, docs HJ por API GitHub con parent verificado
+HJ4_DONE_LOG_EVIDENCE
