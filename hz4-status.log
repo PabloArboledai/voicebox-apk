@@ -1,0 +1,8 @@
+HZ4 estado puntual desde logs + probe HZ0 (1 lectura 2026-12-19T06:13:00.711707+00:00, 36.2s, ok=False; API deniega kernels.get, 401/403 desde 2026-12-18 15:48 UTC):
+sin permiso: no censo 75 SDK ni relanzamiento desintel x-cpu (regla relevo); no se martilla mas alla de loops existentes
+disco VM 96% usado, 5.7G libres de 150G - vigilar, sin borrado en este relevo
+loop pid12815 alive=True log_mtime=2026-12-19T06:06:48.691835+00:00
+loop pid12818 alive=True log_mtime=2026-12-19T06:01:37.458838+00:00
+X efectivo 19R+8Q+1C descargado sha12/12; 0 COMPLETE pendientes (hz2 32 candidatos, hz3 sha 12/12 x4, wav 894); kmap 7 ERROR solo lectura intacto
+git ls-remote HZ OK: 5b3d1effad781fe64c4d8d4eeb75574b43fd1e0f	refs/heads/main (hz-lsremote.txt), recibo docs HY; HEAD local bad object, docs HZ por API GitHub con parent verificado
+HZ4_DONE_LOG_EVIDENCE
