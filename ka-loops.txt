@@ -1,0 +1,4 @@
+vigilante_pid=2461
+repush_pid=2462
+verificado_utc=2026-12-19T16:22:22Z
+nota=loops JZ vivos unicos, no duplicados en KA
