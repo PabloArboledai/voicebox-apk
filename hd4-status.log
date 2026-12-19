@@ -1,0 +1,7 @@
+HD4 estado puntual desde logs + probe HD0 (1 lectura 2026-12-19 00:56:43 UTC, 69.9s, Permission kernels.get denied; API responde pero deniega, 401/403 desde 2026-12-18 15:48 UTC):
+sin permiso: no censo 75 SDK ni relanzamiento desintel x-cpu (regla relevo); no se martilla mas alla de loops existentes
+disco VM 96% usado, 6.7G libres de 150G (00:58 UTC) - vigilar, sin borrado en este relevo
+loops vigilante pid7151 / repush pid8005 vivos 00:58 UTC (elapsed 52:49 / 52:11), sin duplicar ni relanzar; vigilante ultima linea 00:54:37 UTC (kernels.get denied), repush PUSH_DONE 28 con 401 SaveKernel / 403 GetKernelSessionStatus
+sin DL nuevos desde desintel x-cpu 2026-12-18 15:34:51 UTC; X efectivo 19R+8Q+1C descargado sha12/12; 0 COMPLETE pendientes (hd2 32 candidatos, hd3 sha 12/12 x4, wav 894); kmap 7 ERROR solo lectura intacto
+git ls-remote HD OK rc=0: a522db7c32ff216b603fe9967151b1bebe431d6e refs/heads/main (hd-lsremote.txt), recibo independiente docs HC; HEAD local bad object, docs HD por API GitHub con parent verificado
+HD4_DONE_LOG_EVIDENCE
